@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC/FCHX - Interaktivní vizualizace fyzikální chemie (ZS2026)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- KaTeX (Loaded synchronously for instant equation rendering) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+
+  <style>
+    body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .tab-active { border-color: #2563eb; color: #1d4ed8; background-color: #eff6ff; font-weight: 600; }
+    input[type=range] { accent-color: #2563eb; }
+    .chem-eq { background: #f8fafc; border-left: 4px solid #3b82f6; padding: 8px 14px; border-radius: 0 10px 10px 0; margin: 6px 0; }
+    .katex-display { margin: 0.3em 0 !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white shadow-xl py-6 px-8 border-b border-indigo-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="bg-blue-600/40 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-blue-400/30 text-blue-200">KFC/FCHX • ZS2026</span>
+          <span class="text-xs bg-emerald-500/20 text-emerald-300 font-medium px-2.5 py-0.5 rounded-full border border-emerald-400/30 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Interaktivní vizualizace & Rovnice
+          </span>
+        </div>
+        <h1 class="text-3xl font-extrabold mt-1 tracking-tight">Přehled fyzikální chemie</h1>
+        <p class="text-blue-200/80 text-sm mt-1">Katedra fyzikální chemie PřF UP Olomouc • Karel Berka</p>
+      </div>
+      <div class="flex items-center gap-3 text-xs bg-white/10 backdrop-blur-md p-3.5 rounded-2xl border border-white/15 shadow-inner">
+        <i class="fa-solid fa-square-root-variable text-3xl text-amber-300"></i>
+        <div>
+          <p class="font-bold text-white text-sm">ZS2026 Výukový portál</p>
+          <p class="text-blue-200">KaTeX typografie & fyzikálně-chemické moduly</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 flex-1">
+    
+    <!-- Navigation Tabs -->
+    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-2 mb-8 overflow-x-auto">
+      <nav class="flex space-x-1 min-w-max" id="nav-tabs">
+        <button onclick="switchTab('tab-mb', this)" class="tab-btn tab-active px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent transition-all flex items-center gap-2">
+          <i class="fa-solid fa-wind"></i> 02. Maxwell-Boltzmann
+        </button>
+        <button onclick="switchTab('tab-vdw', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-compress"></i> 02. van der Waals \(p-V\)
+        </button>
+        <button onclick="switchTab('tab-pv', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-fire"></i> 03. Práce & \(p-V\) Děje
+        </button>
+        <button onclick="switchTab('tab-boltz', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-layer-group"></i> 04. Boltzmannovo rozdělení
+        </button>
+        <button onclick="switchTab('tab-clapeyron', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-water"></i> 05. Clausius-Clapeyron
+        </button>
+        <button onclick="switchTab('tab-raoult', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-flask"></i> 06. Fázové diagramy (\(T-x-y\) / Na-K)
+        </button>
+        <button onclick="switchTab('tab-equil', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-scale-balanced"></i> 07. Chemická rovnováha \(K(T)\)
+        </button>
+        <button onclick="switchTab('tab-titration', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-vial"></i> 08. Titrace & Pufry
+        </button>
+        <button onclick="switchTab('tab-nernst', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-bolt"></i> 09. Nernst & Články
+        </button>
+        <button onclick="switchTab('tab-kinetics', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-stopwatch"></i> 10. Reakční kinetika
+        </button>
+        <button onclick="switchTab('tab-dlvo', this)" class="tab-btn px-4 py-2.5 text-sm font-medium rounded-xl border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2">
+          <i class="fa-solid fa-circle-nodes"></i> 11. DLVO Stabilita
+        </button>
+      </nav>
+    </div>
+
+    <!-- MODULE 02: Maxwell-Boltzmann -->
+    <div id="tab-mb" class="tab-content grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-blue-100 text-blue-700 rounded-lg flex items-center justify-center text-sm font-bold">02</span>
+            Maxwell-Boltzmannovo rozdělení
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$f(v) = 4\pi \left(\frac{M}{2\pi R T}\right)^{3/2} v^2 \exp\left(-\frac{M v^2}{2 R T}\right)$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Teplota plynu \(T\):</span>
+                <span id="mb-t-val" class="text-blue-600 font-bold font-mono">300 K</span>
+              </div>
+              <input type="range" id="mb-t" min="50" max="1500" step="25" value="300" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600" oninput="updateMB()">
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Plyn (molární hmotnost \(M\)):</label>
+              <select id="mb-gas" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-blue-500 focus:border-blue-500 font-medium" onchange="updateMB()">
+                <option value="0.002">Vodík (H₂, 2 g/mol)</option>
+                <option value="0.004">Helium (He, 4 g/mol)</option>
+                <option value="0.028" selected>Dusík (N₂, 28 g/mol)</option>
+                <option value="0.032">Kyslík (O₂, 32 g/mol)</option>
+                <option value="0.044">Oxid uhličitý (CO₂, 44 g/mol)</option>
+                <option value="0.131">Xenon (Xe, 131 g/mol)</option>
+              </select>
+            </div>
+
+            <div class="pt-2 border-t border-slate-100">
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Zobrazit srovnávací rychlosti:</label>
+              <div class="grid grid-cols-2 gap-2 text-xs">
+                <label class="flex items-center gap-1.5 cursor-pointer text-slate-700">
+                  <input type="checkbox" id="mb-show-walk" checked onchange="updateMB()" class="rounded text-blue-600"> 🚶 Chůze (1.4 m/s)
+                </label>
+                <label class="flex items-center gap-1.5 cursor-pointer text-slate-700">
+                  <input type="checkbox" id="mb-show-car" checked onchange="updateMB()" class="rounded text-blue-600"> 🚗 Auto (36 m/s)
+                </label>
+                <label class="flex items-center gap-1.5 cursor-pointer text-slate-700">
+                  <input type="checkbox" id="mb-show-f1" checked onchange="updateMB()" class="rounded text-blue-600"> 🏎️ F1 (100 m/s)
+                </label>
+                <label class="flex items-center gap-1.5 cursor-pointer text-slate-700">
+                  <input type="checkbox" id="mb-show-plane" checked onchange="updateMB()" class="rounded text-blue-600"> ✈️ Letadlo (250 m/s)
+                </label>
+              </div>
+              <div class="mt-2.5 p-2 bg-amber-50 rounded-lg border border-amber-200 text-[11px] text-amber-800 flex items-center justify-between">
+                <span>🚀 <strong>Úniková rychlost Země:</strong></span>
+                <span class="font-mono font-bold">11 200 m/s (11.2 km/s)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-blue-50/80 p-4 rounded-xl border border-blue-100 mt-5 text-xs space-y-1.5">
+          <div class="flex justify-between items-center"><span class="text-slate-600 font-medium">Nejpravděpodobnější \(v_p = \sqrt{2RT/M}\):</span> <strong id="mb-vp" class="text-blue-700 font-mono font-bold">422 m/s</strong></div>
+          <div class="flex justify-between items-center"><span class="text-slate-600 font-medium">Střední rychlost \(\langle v \rangle = \sqrt{8RT/\pi M}\):</span> <strong id="mb-vmean" class="text-indigo-700 font-mono font-bold">476 m/s</strong></div>
+          <div class="flex justify-between items-center"><span class="text-slate-600 font-medium">Střední kvadratická \(v_{rms} = \sqrt{3RT/M}\):</span> <strong id="mb-vrms" class="text-purple-700 font-mono font-bold">517 m/s</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2 flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <h3 class="text-base font-semibold text-slate-800">Křivka rozdělení rychlostí částic & Čárkované rychlosti</h3>
+            <span class="text-xs text-slate-500 bg-slate-100 px-2 py-1 rounded-md">Všechny rychlosti v m/s</span>
+          </div>
+          <div class="h-80">
+            <canvas id="chartMB"></canvas>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 mt-3 text-center">
+          Všimněte si, že i při pokojové teplotě se molekuly plynu pohybují rychleji než dopravní letadlo!
+        </p>
+      </div>
+    </div>
+
+    <!-- MODULE 02: Van der Waals p-V -->
+    <div id="tab-vdw" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-indigo-100 text-indigo-700 rounded-lg flex items-center justify-center text-sm font-bold">02</span>
+            van der Waalsovy izotermy
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$\left(p + \frac{a}{V_m^2}\right)(V_m - b) = RT$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Koeficient přitažlivosti \(a\) [\(\text{bar}\cdot\text{L}^2/\text{mol}^2\)]:</span>
+                <span id="vdw-a-val" class="text-indigo-600 font-bold font-mono">3.64</span>
+              </div>
+              <input type="range" id="vdw-a" min="0" max="8" step="0.1" value="3.64" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-indigo-600" oninput="updateVDW()">
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Vlastní objem molekul \(b\) [\(\text{L}/\text{mol}\)]:</span>
+                <span id="vdw-b-val" class="text-indigo-600 font-bold font-mono">0.0427</span>
+              </div>
+              <input type="range" id="vdw-b" min="0.01" max="0.1" step="0.005" value="0.0427" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-indigo-600" oninput="updateVDW()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-indigo-50/70 p-4 rounded-xl border border-indigo-100 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Kritická teplota \(T_c = \frac{8a}{27Rb}\):</span> <strong id="vdw-tc" class="text-indigo-900 font-mono font-bold">304.2 K</strong></div>
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Kritický tlak \(p_c = \frac{a}{27b^2}\):</span> <strong id="vdw-pc" class="text-indigo-900 font-mono font-bold">73.8 bar</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Diagram \(p-V_m\) pro různé teploty (\(T \lt T_c\), \(T = T_c\), \(T \gt T_c\))</h3>
+        <div class="h-80">
+          <canvas id="chartVDW"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 03: Práce & p-V Děje -->
+    <div id="tab-pv" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-amber-100 text-amber-700 rounded-lg flex items-center justify-center text-sm font-bold">03</span>
+            Termodynamické děje & Práce
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$W = -\int_{V_1}^{V_2} p\,dV, \quad \Delta U = Q + W$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Typ děje:</label>
+              <select id="pv-process" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-amber-500 font-medium" onchange="updatePV()">
+                <option value="isothermal" selected>Izotermický vratný (T = konst)</option>
+                <option value="isobaric">Izobarický (p = konst)</option>
+                <option value="isochoric">Izochorický (V = konst ➔ vertikální čára!)</option>
+                <option value="adiabatic">Adiabatický (Q = 0)</option>
+              </select>
+            </div>
+
+            <div id="pv-v-controls">
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span id="pv-v1-label">Počáteční objem \(V_1\):</span>
+                <span id="pv-v1-val" class="text-amber-600 font-bold font-mono">10 L</span>
+              </div>
+              <input type="range" id="pv-v1" min="5" max="25" step="1" value="10" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-amber-600" oninput="updatePV()">
+            </div>
+
+            <div id="pv-v2-container">
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Koncový objem \(V_2\):</span>
+                <span id="pv-v2-val" class="text-amber-600 font-bold font-mono">30 L</span>
+              </div>
+              <input type="range" id="pv-v2" min="10" max="50" step="1" value="30" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-amber-600" oninput="updatePV()">
+            </div>
+
+            <div id="pv-p2-container" class="hidden">
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Koncový tlak \(p_2\) (pro izochoru):</span>
+                <span id="pv-p2-val" class="text-amber-600 font-bold font-mono">4.0 bar</span>
+              </div>
+              <input type="range" id="pv-p2" min="0.5" max="6" step="0.5" value="4.0" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-amber-600" oninput="updatePV()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-amber-50/80 p-4 rounded-xl border border-amber-100 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Objemová práce \(W\):</span> <strong id="pv-w" class="text-amber-900 font-mono font-bold">-2.74 kJ</strong></div>
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Dodané / odebrané teplo \(Q\):</span> <strong id="pv-q" class="text-amber-900 font-mono font-bold">+2.74 kJ</strong></div>
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Změna vnitřní energie \(\Delta U\):</span> <strong id="pv-du" class="text-amber-900 font-mono font-bold">0.00 kJ</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">\(p-V\) Diagram (u izochorického děje jako vertikální přímka)</h3>
+        <div class="h-80">
+          <canvas id="chartPV"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 04: Boltzmann Distribution -->
+    <div id="tab-boltz" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-purple-100 text-purple-700 rounded-lg flex items-center justify-center text-sm font-bold">04</span>
+            Boltzmannovo rozdělení
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$p_i = \frac{e^{-\varepsilon_i / k_B T}}{q}, \quad q = \sum_{j} e^{-\varepsilon_j / k_B T}$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Předvolby teploty:</label>
+              <div class="grid grid-cols-3 gap-2">
+                <button onclick="setBoltzPreset('zero')" class="px-2.5 py-2 bg-blue-50 hover:bg-blue-100 text-blue-700 rounded-xl text-xs font-bold border border-blue-200 transition-all flex flex-col items-center">
+                  <span>❄️ 0 K</span>
+                  <span class="text-[10px] font-normal text-blue-600">Základní stav</span>
+                </button>
+                <button onclick="setBoltzPreset('room')" class="px-2.5 py-2 bg-slate-50 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold border border-slate-200 transition-all flex flex-col items-center">
+                  <span>🌡️ 300 K</span>
+                  <span class="text-[10px] font-normal text-slate-500">Pokojová T</span>
+                </button>
+                <button onclick="setBoltzPreset('inf')" class="px-2.5 py-2 bg-amber-50 hover:bg-amber-100 text-amber-700 rounded-xl text-xs font-bold border border-amber-200 transition-all flex flex-col items-center">
+                  <span>🔥 ∞ K</span>
+                  <span class="text-[10px] font-normal text-amber-600">Rovnoměrně</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Plynulá teplota \(T\):</span>
+                <span id="boltz-t-val" class="text-purple-600 font-bold font-mono">300 K</span>
+              </div>
+              <input type="range" id="boltz-t" min="1" max="1500" step="20" value="300" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-purple-600" oninput="updateBoltz()">
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Rozestup hladin \(\Delta\varepsilon\) [kJ/mol]:</span>
+                <span id="boltz-gap-val" class="text-purple-600 font-bold font-mono">2.5 kJ/mol</span>
+              </div>
+              <input type="range" id="boltz-gap" min="0.5" max="10" step="0.5" value="2.5" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-purple-600" oninput="updateBoltz()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-purple-50/80 p-4 rounded-xl border border-purple-100 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Partiční funkce \(q = \sum e^{-\varepsilon_i/RT}\):</span> <strong id="boltz-q" class="text-purple-900 font-mono font-bold">1.58</strong></div>
+          <div class="flex justify-between"><span class="text-slate-600 font-medium">Entropie soustavy \(S/k_B = -\sum p_i \ln p_i\):</span> <strong id="boltz-s" class="text-purple-900 font-mono font-bold">0.82</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Populace jednotlivých energetických hladin \(N_i / N\) [%]</h3>
+        <div class="h-80">
+          <canvas id="chartBoltz"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 05: Clausius-Clapeyron -->
+    <div id="tab-clapeyron" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-cyan-100 text-cyan-700 rounded-lg flex items-center justify-center text-sm font-bold">05</span>
+            Clausius-Clapeyronova rovnice
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$\ln\left(\frac{p_2}{p_1}\right) = -\frac{\Delta_{vap} H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right)$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Kapalina (rovnováha kapalina-pára):</label>
+              <select id="cc-liquid" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-cyan-500 font-medium" onchange="updateCC()">
+                <option value="water" selected>Voda (H₂O, ΔHvap = 40.7 kJ/mol, Tb = 100 °C)</option>
+                <option value="ethanol">Ethanol (C₂H₅OH, ΔHvap = 38.6 kJ/mol, Tb = 78.3 °C)</option>
+                <option value="acetone">Aceton (CH₃COCH₃, ΔHvap = 29.1 kJ/mol, Tb = 56.1 °C)</option>
+                <option value="ether">Diethylether ((C₂H₅)₂O, ΔHvap = 26.5 kJ/mol, Tb = 34.6 °C)</option>
+              </select>
+            </div>
+
+            <div class="p-3 bg-cyan-50/50 rounded-xl border border-cyan-100 space-y-3">
+              <div>
+                <div class="flex justify-between text-xs font-bold text-cyan-900 mb-1">
+                  <span>Bod 1 (\(T_1\)):</span>
+                  <span id="cc-t1-val" class="font-mono">20 °C (293.15 K)</span>
+                </div>
+                <input type="range" id="cc-t1" min="0" max="110" step="5" value="20" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-cyan-600" oninput="updateCC()">
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold text-cyan-900 mb-1">
+                  <span>Bod 2 (\(T_2\)):</span>
+                  <span id="cc-t2-val" class="font-mono">60 °C (333.15 K)</span>
+                </div>
+                <input type="range" id="cc-t2" min="0" max="110" step="5" value="60" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-cyan-600" oninput="updateCC()">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-cyan-50/90 p-4 rounded-xl border border-cyan-200 mt-5 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Tlak par v bodě 1 (\(p_1\)):</span> <strong id="cc-p1-disp" class="text-cyan-900 font-mono font-bold">0.023 bar</strong></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Tlak par v bodě 2 (\(p_2\)):</span> <strong id="cc-p2-disp" class="text-cyan-900 font-mono font-bold">0.198 bar</strong></div>
+          <div class="pt-2 border-t border-cyan-200 flex justify-between items-center text-sm">
+            <span class="text-cyan-950 font-bold">Poměr tlaků \(p_2 / p_1\):</span>
+            <strong id="cc-ratio-disp" class="text-emerald-700 font-mono font-extrabold bg-white px-2.5 py-1 rounded-lg border border-cyan-300">8.61× vyšší</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Křivka nasycených par \(p(T)\) s vyznačením obou bodů</h3>
+        <div class="h-80">
+          <canvas id="chartCC"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 06: Fázové diagramy -->
+    <div id="tab-raoult" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center text-sm font-bold">06</span>
+            Fázové rovnováhy & Diagramy
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4" id="phase-eq-box">
+            $$p_A = x_A \cdot p_A^\circ, \quad y_A = \frac{p_A}{p_{total}}$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Typ fázového systému:</label>
+              <select id="phase-system" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-emerald-500 font-medium" onchange="updatePhaseDiagram()">
+                <option value="raoult" selected>Kapalina - Pára: Benzen / Toluen (Raoult)</option>
+                <option value="nak">Pevná látka - Kapalina: Slitina Sodík - Draslík (Na - K eutektikum)</option>
+              </select>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span id="phase-comp-label">Molární zlomek těkavější složky \(x_A\):</span>
+                <span id="phase-x-val" class="text-emerald-600 font-bold font-mono">0.40</span>
+              </div>
+              <input type="range" id="phase-x" min="0" max="1" step="0.02" value="0.4" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600" oninput="updatePhaseDiagram()">
+            </div>
+          </div>
+        </div>
+
+        <div id="phase-info-box" class="bg-emerald-50/80 p-4 rounded-xl border border-emerald-200 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium" id="phase-t-label">Teplota varu směsi:</span> <strong id="phase-temp" class="text-emerald-900 font-mono font-bold">92.5 °C</strong></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium" id="phase-eq-label">Rovnovážná pára \(y_A\):</span> <strong id="phase-eq-val" class="text-emerald-900 font-mono font-bold">0.63</strong></div>
+          <div class="pt-2 border-t border-emerald-200 text-[11px] text-slate-600" id="phase-note">
+            Pákové pravidlo: Poměr délky ramen spojnice určuje podíl kapalné a plynné fáze.
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4" id="phase-chart-title">Binární diagram \(T-x-y\) (Kapalina - Pára)</h3>
+        <div class="h-80">
+          <canvas id="chartPhase"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 07: Chemická rovnováha -->
+    <div id="tab-equil" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-rose-100 text-rose-700 rounded-lg flex items-center justify-center text-sm font-bold">07</span>
+            Chemická rovnováha \(K(T)\)
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$\frac{d\ln K}{dT} = \frac{\Delta_r H^\circ}{R T^2}, \quad \Delta_r G^\circ = -RT \ln K$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Konkrétní chemická reakce:</label>
+              <select id="equil-reaction" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-rose-500 font-medium" onchange="updateEquil()">
+                <option value="nh3" selected>N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) (Haber-Bosch, ΔrH° = -92.2 kJ/mol)</option>
+                <option value="no2">N₂O₄(g) ⇌ 2 NO₂(g) (Dimerizace, ΔrH° = +57.2 kJ/mol)</option>
+                <option value="so3">2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) (Kontaktní výroba, ΔrH° = -197.8 kJ/mol)</option>
+                <option value="caco3">CaCO₃(s) ⇌ CaO(s) + CO₂(g) (Rozklad vápence, ΔrH° = +178.3 kJ/mol)</option>
+              </select>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Zvolená teplota \(T\):</span>
+                <span id="equil-t-val" class="text-rose-600 font-bold font-mono">298 K (25 °C)</span>
+              </div>
+              <input type="range" id="equil-t" min="200" max="900" step="25" value="298" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-rose-600" oninput="updateEquil()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-rose-50/80 p-4 rounded-xl border border-rose-200 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Reakční entalpie \(\Delta_r H^\circ\):</span> <strong id="equil-dh" class="text-rose-900 font-mono font-bold">-92.2 kJ/mol</strong></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Rovnovážná konstanta \(K(T)\):</span> <strong id="equil-k-val" class="text-rose-900 font-mono font-bold">5.8 × 10⁵</strong></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Gibbsova energie \(\Delta_r G^\circ\):</span> <strong id="equil-dg-val" class="text-rose-900 font-mono font-bold">-33.0 kJ/mol</strong></div>
+          <div class="pt-2 border-t border-rose-200 text-rose-900 font-semibold" id="equil-trend-text">
+            Exotermní reakce: Zvýšením teploty se rovnováha posouvá doleva k reaktantům (K klesá).
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Závislost rovnovážné konstanty \(\ln K\) na teplotě \(T\) (van 't Hoffova izobara)</h3>
+        <div class="h-80">
+          <canvas id="chartEquil"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 08: Titrace & Pufry -->
+    <div id="tab-titration" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-teal-100 text-teal-700 rounded-lg flex items-center justify-center text-sm font-bold">08</span>
+            Titrační reakce & Pufry
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-3">
+            $$\text{CH}_3\text{COOH} + \text{OH}^- \longrightarrow \text{CH}_3\text{COO}^- + \text{H}_2\text{O}$$
+            $$pH = pK_a + \log\left(\frac{[\text{CH}_3\text{COO}^-]}{[\text{CH}_3\text{COOH}]}\right)$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Přídavek 0.1 M NaOH [mL]:</span>
+                <span id="titr-v-val" class="text-teal-600 font-bold font-mono">12.5 mL</span>
+              </div>
+              <input type="range" id="titr-v" min="0" max="30" step="0.5" value="12.5" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-600" oninput="updateTitration()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-teal-50/80 p-4 rounded-xl border border-teal-200 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Aktuální hodnota pH:</span> <strong id="titr-ph" class="text-teal-950 font-mono text-sm font-bold">4.75 (Pufr)</strong></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Složení roztoku:</span> <span id="titr-species" class="text-teal-900 font-mono">[HA] = [A⁻]</span></div>
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Bod ekvivalence:</span> <strong class="text-slate-700 font-mono">25.0 mL (pH = 8.72)</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Titrační křivka slabé kyseliny silnou zásadou s vyznačením pufru</h3>
+        <div class="h-80">
+          <canvas id="chartTitration"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 09: Nernst & Elektrody -->
+    <div id="tab-nernst" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-yellow-100 text-yellow-700 rounded-lg flex items-center justify-center text-sm font-bold">09</span>
+            Elektrochemické reakce & Články
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-3">
+            $$\text{Anoda (-): } \text{Zn}(s) \longrightarrow \text{Zn}^{2+}(aq) + 2e^-$$
+            $$\text{Katoda (+): } \text{Cu}^{2+}(aq) + 2e^- \longrightarrow \text{Cu}(s)$$
+            $$E = E^\circ - \frac{RT}{2F} \ln\left(\frac{[\text{Zn}^{2+}]}{[\text{Cu}^{2+}]}\right)$$
+          </div>
+
+          <div class="space-y-3">
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                <span>Koncentrace \([\text{Zn}^{2+}]\):</span>
+                <span id="nernst-zn-val" class="text-yellow-700 font-bold font-mono">0.010 M</span>
+              </div>
+              <input type="range" id="nernst-zn" min="-3" max="1" step="0.2" value="-2" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-yellow-600" oninput="updateNernst()">
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                <span>Koncentrace \([\text{Cu}^{2+}]\):</span>
+                <span id="nernst-cu-val" class="text-yellow-700 font-bold font-mono">1.000 M</span>
+              </div>
+              <input type="range" id="nernst-cu" min="-3" max="1" step="0.2" value="0" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-yellow-600" oninput="updateNernst()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-yellow-50/80 p-4 rounded-xl border border-yellow-200 mt-5 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Standardní napětí článku \(E^\circ\):</span> <strong class="text-slate-800 font-mono">+1.100 V</strong></div>
+          <div class="flex justify-between items-center"><span class="text-slate-700 font-medium">Aktuální elektromotorické napětí \(E\):</span> <strong id="nernst-e" class="text-yellow-950 font-mono text-sm font-extrabold bg-white px-2 py-0.5 rounded border border-yellow-300">+1.159 V</strong></div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2 flex flex-col justify-center items-center">
+        <h3 class="text-base font-semibold text-slate-800 mb-4 self-start">Schéma zapojení Daniellova článku</h3>
+        <div class="w-full max-w-lg bg-slate-50 p-6 rounded-2xl border border-slate-200 flex justify-around items-center text-center">
+          <div class="bg-blue-100 p-4 rounded-xl border border-blue-300 w-40">
+            <span class="font-bold text-blue-900 text-sm">Anoda (-)</span>
+            <p class="text-xs text-blue-700 mt-1 font-mono">Zn → Zn²⁺ + 2e⁻</p>
+            <p id="anode-conc" class="text-[11px] font-mono text-blue-800 mt-2 font-bold">[Zn²⁺] = 0.010 M</p>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="text-xs font-bold text-slate-500 mb-1">e⁻ tok ➔</span>
+            <div class="w-20 h-9 bg-amber-200 rounded-md border border-amber-400 flex items-center justify-center text-[10px] font-bold text-amber-900 shadow-sm">Solný můstek (KCl)</div>
+            <span id="nernst-cell-disp" class="text-sm font-extrabold text-emerald-600 mt-2 font-mono bg-emerald-50 px-2 py-1 rounded border border-emerald-300">1.159 V</span>
+          </div>
+          <div class="bg-rose-100 p-4 rounded-xl border border-rose-300 w-40">
+            <span class="font-bold text-rose-900 text-sm">Katoda (+)</span>
+            <p class="text-xs text-rose-700 mt-1 font-mono">Cu²⁺ + 2e⁻ → Cu</p>
+            <p id="cathode-conc" class="text-[11px] font-mono text-rose-800 mt-2 font-bold">[Cu²⁺] = 1.000 M</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 10: Reakční kinetika -->
+    <div id="tab-kinetics" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-orange-100 text-orange-700 rounded-lg flex items-center justify-center text-sm font-bold">10</span>
+            Reakční kinetika & Mechanismy
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-3" id="kin-eq-box">
+            $$-\frac{d[A]}{dt} = k_1 [A], \quad [A](t) = [A]_0 e^{-k_1 t}$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Reakční řád / Mechanismus:</label>
+              <select id="kin-order" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-2.5 focus:ring-orange-500 font-medium" onchange="updateKinetics()">
+                <option value="0">0. řád (např. rozklad 2 NH₃ na W katalyzátoru)</option>
+                <option value="1" selected>1. řád (např. rozklad 2 N₂O₅ → 4 NO₂ + O₂)</option>
+                <option value="2">2. řád (např. zmýdelnění esteru CH₃COOC₂H₅ + OH⁻)</option>
+                <option value="consecutive">Následná reakce A ➔ B ➔ C (meziprodukt)</option>
+                <option value="reversible">Zvratná reakce A ⇌ B (ustavení dynamické rovnováhy)</option>
+              </select>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Rychlostní konstanta \(k\) (resp. \(k_1\)):</span>
+                <span id="kin-k-val" class="text-orange-600 font-bold font-mono">0.05 s⁻¹</span>
+              </div>
+              <input type="range" id="kin-k" min="0.01" max="0.2" step="0.01" value="0.05" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-orange-600" oninput="updateKinetics()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-orange-50/80 p-4 rounded-xl border border-orange-200 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Poločas reakce \(t_{1/2}\):</span> <strong id="kin-t12" class="text-orange-950 font-mono font-bold">13.86 s</strong></div>
+          <div class="text-[11px] text-slate-600 pt-2 border-t border-orange-200" id="kin-note">
+            Kinetická rovnice 1. řádu: poločas je nezávislý na počáteční koncentraci (\(t_{1/2} = \ln 2 / k\)).
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4" id="kin-chart-title">Časový vývoj koncentrací reaktantů a produktů</h3>
+        <div class="h-80">
+          <canvas id="chartKinetics"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 11: DLVO Stabilita -->
+    <div id="tab-dlvo" class="tab-content hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-1 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+            <span class="w-7 h-7 bg-violet-100 text-violet-700 rounded-lg flex items-center justify-center text-sm font-bold">11</span>
+            DLVO Teorie stability koloidů
+          </h2>
+          <div class="chem-eq text-xs text-slate-700 mb-4">
+            $$V_{total}(r) = V_{vdW}(r) + V_{EDL}(r) = -\frac{A_H}{12\pi r^2} + 2\pi\varepsilon\psi_0^2 e^{-\kappa r}$$
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-1">
+                <span>Iontová síla elektrolytu (\(\kappa\)):</span>
+                <span id="dlvo-i-val" class="text-violet-600 font-bold font-mono">Střední (stabilní sol)</span>
+              </div>
+              <input type="range" id="dlvo-i" min="1" max="5" step="1" value="2" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-violet-600" oninput="updateDLVO()">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-violet-50/80 p-4 rounded-xl border border-violet-200 mt-6 text-xs space-y-2">
+          <div class="flex justify-between"><span class="text-slate-700 font-medium">Stav koloidního roztoku:</span> <strong id="dlvo-status" class="text-violet-950 font-bold">Stabilní koloidní sol</strong></div>
+          <div class="text-[11px] text-slate-600 pt-2 border-t border-violet-200">
+            Při vysoké iontové síle dochází ke stlačení elektrické dvojvrstvy a neutralizační koagulaci (Schulze-Hardyho pravidlo).
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 lg:col-span-2">
+        <h3 class="text-base font-semibold text-slate-800 mb-4">Celkový interakční potenciál \(V_{total}(r)\) koloidních částic</h3>
+        <div class="h-80">
+          <canvas id="chartDLVO"></canvas>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-8 mt-auto border-t border-slate-800 text-center">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <p>© 2026 Katedra fyzikální chemie • Přírodovědecká fakulta Univerzity Palackého v Olomouci</p>
+      <p class="text-slate-400">Podpůrný web předmětu <strong>KFC/FCHX Přehled fyzikální chemie</strong></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    let charts = {};
+
+    function renderAllKaTeX() {
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '\\[', right: '\\]', display: true},
+            {left: '\\(', right: '\\)', display: false},
+            {left: '$', right: '$', display: false}
+          ],
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+          throwOnError: false
+        });
+      }
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.getElementById(tabId).classList.remove('hidden');
+      
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('tab-active', 'text-blue-700');
+        b.classList.add('text-slate-600');
+      });
+      btn.classList.add('tab-active');
+      btn.classList.remove('text-slate-600');
+
+      window.dispatchEvent(new Event('resize'));
+      setTimeout(renderAllKaTeX, 50);
+    }
+
+    // 1. MAXWELL-BOLTZMANN
+    function updateMB() {
+      const T = parseFloat(document.getElementById('mb-t').value);
+      const M = parseFloat(document.getElementById('mb-gas').value);
+      document.getElementById('mb-t-val').innerText = `${T} K`;
+
+      const R = 8.314;
+      const vp = Math.sqrt(2 * R * T / M);
+      const vmean = Math.sqrt(8 * R * T / (Math.PI * M));
+      const vrms = Math.sqrt(3 * R * T / M);
+
+      document.getElementById('mb-vp').innerText = `${Math.round(vp)} m/s`;
+      document.getElementById('mb-vmean').innerText = `${Math.round(vmean)} m/s`;
+      document.getElementById('mb-vrms').innerText = `${Math.round(vrms)} m/s`;
+
+      const maxV = Math.max(1600, vrms * 2.2);
+      const step = maxV / 100;
+      const points = [];
+      let maxFv = 0;
+
+      for (let v = 0; v <= maxV; v += step) {
+        const fv = 4 * Math.PI * Math.pow(M / (2 * Math.PI * R * T), 1.5) * v * v * Math.exp(-M * v * v / (2 * R * T)) * 1000;
+        points.push({ x: v, y: fv });
+        if (fv > maxFv) maxFv = fv;
+      }
+
+      const datasets = [
+        {
+          label: `f(v) · 10³ (${document.getElementById('mb-gas').options[document.getElementById('mb-gas').selectedIndex].text.split('(')[0].trim()})`,
+          data: points,
+          borderColor: '#2563eb',
+          backgroundColor: 'rgba(37, 99, 235, 0.12)',
+          fill: true,
+          tension: 0.3,
+          pointRadius: 0,
+          borderWidth: 2.5
+        },
+        { label: `vp = ${Math.round(vp)} m/s`, data: [{ x: vp, y: 0 }, { x: vp, y: maxFv * 1.05 }], borderColor: '#1d4ed8', borderDash: [6, 4], borderWidth: 2, pointRadius: 0, fill: false },
+        { label: `<v> = ${Math.round(vmean)} m/s`, data: [{ x: vmean, y: 0 }, { x: vmean, y: maxFv * 1.05 }], borderColor: '#4338ca', borderDash: [4, 4], borderWidth: 2, pointRadius: 0, fill: false },
+        { label: `vrms = ${Math.round(vrms)} m/s`, data: [{ x: vrms, y: 0 }, { x: vrms, y: maxFv * 1.05 }], borderColor: '#7e22ce', borderDash: [2, 2], borderWidth: 2, pointRadius: 0, fill: false }
+      ];
+
+      if (document.getElementById('mb-show-walk').checked) datasets.push({ label: '🚶 Chůze (1.4 m/s)', data: [{ x: 1.4, y: 0 }, { x: 1.4, y: maxFv * 0.8 }], borderColor: '#10b981', borderDash: [5, 5], borderWidth: 1.5, pointRadius: 0 });
+      if (document.getElementById('mb-show-car').checked) datasets.push({ label: '🚗 Auto dálnice (36 m/s)', data: [{ x: 36.1, y: 0 }, { x: 36.1, y: maxFv * 0.8 }], borderColor: '#f59e0b', borderDash: [5, 5], borderWidth: 1.5, pointRadius: 0 });
+      if (document.getElementById('mb-show-f1').checked) datasets.push({ label: '🏎️ Formule 1 (100 m/s)', data: [{ x: 100, y: 0 }, { x: 100, y: maxFv * 0.8 }], borderColor: '#ef4444', borderDash: [5, 5], borderWidth: 1.5, pointRadius: 0 });
+      if (document.getElementById('mb-show-plane').checked) datasets.push({ label: '✈️ Letadlo (250 m/s)', data: [{ x: 250, y: 0 }, { x: 250, y: maxFv * 0.8 }], borderColor: '#06b6d4', borderDash: [5, 5], borderWidth: 1.5, pointRadius: 0 });
+
+      if (charts.mb) charts.mb.destroy();
+      charts.mb = new Chart(document.getElementById('chartMB'), {
+        type: 'scatter',
+        data: { datasets: datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          showLine: true,
+          scales: {
+            x: { type: 'linear', title: { display: true, text: 'Rychlost v [m/s]', font: { weight: 'bold' } }, min: 0, max: maxV },
+            y: { title: { display: true, text: 'Hustota f(v) · 10³', font: { weight: 'bold' } }, min: 0, max: maxFv * 1.15 }
+          },
+          plugins: { legend: { position: 'top', labels: { boxWidth: 14, font: { size: 11 } } } }
+        }
+      });
+    }
+
+    // 2. VDW
+    function updateVDW() {
+      const a = parseFloat(document.getElementById('vdw-a').value);
+      const b = parseFloat(document.getElementById('vdw-b').value);
+      document.getElementById('vdw-a-val').innerText = a.toFixed(2);
+      document.getElementById('vdw-b-val').innerText = b.toFixed(4);
+
+      const R = 0.08314;
+      const Tc = (8 * a) / (27 * R * b);
+      const pc = a / (27 * b * b);
+
+      document.getElementById('vdw-tc').innerText = `${Tc.toFixed(1)} K`;
+      document.getElementById('vdw-pc').innerText = `${pc.toFixed(1)} bar`;
+
+      const temps = [Tc * 0.85, Tc, Tc * 1.2];
+      const colors = ['#dc2626', '#4f46e5', '#059669'];
+      const datasets = [];
+
+      temps.forEach((T, idx) => {
+        const pts = [];
+        for (let v = b * 1.12; v <= 0.6; v += 0.005) {
+          const p = (R * T) / (v - b) - a / (v * v);
+          if (p > -20 && p < 180) pts.push({ x: v, y: p });
+        }
+        datasets.push({
+          label: `T = ${Math.round(T)} K ${idx===1 ? '(Kritická Tc)' : ''}`,
+          data: pts,
+          borderColor: colors[idx],
+          pointRadius: 0,
+          borderWidth: idx === 1 ? 3.5 : 2,
+          showLine: true
+        });
+      });
+
+      if (charts.vdw) charts.vdw.destroy();
+      charts.vdw = new Chart(document.getElementById('chartVDW'), {
+        type: 'scatter',
+        data: { datasets: datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { type: 'linear', title: { display: true, text: 'Molární objem Vm [L/mol]', font: { weight: 'bold' } }, min: 0, max: 0.6 },
+            y: { title: { display: true, text: 'Tlak p [bar]', font: { weight: 'bold' } }, min: 0, max: 150 }
+          }
+        }
+      });
+    }
+
+    // 3. PV
+    function updatePV() {
+      const type = document.getElementById('pv-process').value;
+      const v1 = parseFloat(document.getElementById('pv-v1').value);
+      const v2 = parseFloat(document.getElementById('pv-v2').value);
+      const p2_isochoric = parseFloat(document.getElementById('pv-p2').value);
+      
+      document.getElementById('pv-v1-val').innerText = `${v1} L`;
+      document.getElementById('pv-v2-val').innerText = `${v2} L`;
+      document.getElementById('pv-p2-val').innerText = `${p2_isochoric.toFixed(1)} bar`;
+
+      if (type === 'isochoric') {
+        document.getElementById('pv-v2-container').classList.add('hidden');
+        document.getElementById('pv-p2-container').classList.remove('hidden');
+        document.getElementById('pv-v1-label').innerText = 'Konstantní objem V:';
+      } else {
+        document.getElementById('pv-v2-container').classList.remove('hidden');
+        document.getElementById('pv-p2-container').classList.add('hidden');
+        document.getElementById('pv-v1-label').innerText = 'Počáteční objem V1:';
+      }
+
+      const p1 = 2.0;
+      const nRT = p1 * v1;
+      let W = 0, Q = 0, dU = 0;
+      let pts = [];
+
+      if (type === 'isochoric') {
+        pts = [{ x: v1, y: p1 }, { x: v1, y: p2_isochoric }];
+        W = 0.0;
+        dU = 2.5 * (p2_isochoric - p1) * v1 * 0.1;
+        Q = dU;
+      } else if (type === 'isothermal') {
+        const vStart = Math.min(v1, v2);
+        const vEnd = Math.max(v1, v2);
+        for (let v = vStart; v <= vEnd; v += 0.5) pts.push({ x: v, y: nRT / v });
+        W = -nRT * Math.log(v2 / v1) * 0.1;
+        Q = -W;
+        dU = 0;
+      } else if (type === 'isobaric') {
+        pts = [{ x: v1, y: p1 }, { x: v2, y: p1 }];
+        W = -p1 * (v2 - v1) * 0.1;
+        dU = 2.5 * p1 * (v2 - v1) * 0.1;
+        Q = dU - W;
+      } else if (type === 'adiabatic') {
+        const gamma = 1.4;
+        const k = p1 * Math.pow(v1, gamma);
+        const vStart = Math.min(v1, v2);
+        const vEnd = Math.max(v1, v2);
+        for (let v = vStart; v <= vEnd; v += 0.5) pts.push({ x: v, y: k / Math.pow(v, gamma) });
+        const p2 = k / Math.pow(v2, gamma);
+        W = (p2 * v2 - p1 * v1) / (gamma - 1) * 0.1;
+        dU = W;
+        Q = 0;
+      }
+
+      document.getElementById('pv-w').innerText = `${W >= 0 ? '+' : ''}${W.toFixed(2)} kJ`;
+      document.getElementById('pv-q').innerText = `${Q >= 0 ? '+' : ''}${Q.toFixed(2)} kJ`;
+      document.getElementById('pv-du').innerText = `${dU >= 0 ? '+' : ''}${dU.toFixed(2)} kJ`;
+
+      if (charts.pv) charts.pv.destroy();
+      charts.pv = new Chart(document.getElementById('chartPV'), {
+        type: 'scatter',
+        data: {
+          datasets: [{
+            label: type === 'isochoric' ? 'Izochorická vertikální linie (W = 0)' : 'Průběh děje p(V)',
+            data: pts,
+            borderColor: '#d97706',
+            backgroundColor: type === 'isochoric' ? 'transparent' : 'rgba(217, 119, 6, 0.15)',
+            fill: type !== 'isochoric',
+            pointRadius: 4,
+            borderWidth: 3,
+            showLine: true
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { type: 'linear', title: { display: true, text: 'Objem V [L]', font: { weight: 'bold' } }, min: 0, max: 55 },
+            y: { title: { display: true, text: 'Tlak p [bar]', font: { weight: 'bold' } }, min: 0, max: 6.5 }
+          }
+        }
+      });
+    }
+
+    // 4. BOLTZMANN
+    function setBoltzPreset(preset) {
+      if (preset === 'zero') {
+        document.getElementById('boltz-t').value = 1;
+        updateBoltz(0);
+      } else if (preset === 'room') {
+        document.getElementById('boltz-t').value = 300;
+        updateBoltz(300);
+      } else if (preset === 'inf') {
+        updateBoltz(Infinity);
+      }
+    }
+
+    function updateBoltz(forcedT = null) {
+      let T = forcedT !== null ? forcedT : parseFloat(document.getElementById('boltz-t').value);
+      const gap = parseFloat(document.getElementById('boltz-gap').value) * 1000;
+      
+      if (T === 0) document.getElementById('boltz-t-val').innerText = '0 K (Absolutní nula)';
+      else if (T === Infinity) document.getElementById('boltz-t-val').innerText = '∞ K (Nekonečná teplota)';
+      else document.getElementById('boltz-t-val').innerText = `${T} K`;
+      document.getElementById('boltz-gap-val').innerText = `${(gap/1000).toFixed(1)} kJ/mol`;
+
+      const R = 8.314;
+      const levels = 6;
+      let probs = [];
+      let q = 0;
+      let S = 0;
+
+      if (T === 0) {
+        probs = [100, 0, 0, 0, 0, 0];
+        q = 1.00;
+        S = 0.00;
+      } else if (T === Infinity) {
+        const pInf = 100 / levels;
+        probs = [pInf, pInf, pInf, pInf, pInf, pInf];
+        q = levels;
+        S = Math.log(levels);
+      } else {
+        const unnorm = [];
+        for (let i = 0; i < levels; i++) {
+          const energy = i * gap;
+          const boltz = Math.exp(-energy / (R * T));
+          unnorm.push(boltz);
+          q += boltz;
+        }
+        probs = unnorm.map(u => (u / q) * 100);
+        probs.forEach(p => {
+          if (p > 0) {
+            const pr = p / 100;
+            S -= pr * Math.log(pr);
+          }
+        });
+      }
+
+      document.getElementById('boltz-q').innerText = q.toFixed(2);
+      document.getElementById('boltz-s').innerText = S.toFixed(2);
+
+      if (charts.boltz) charts.boltz.destroy();
+      charts.boltz = new Chart(document.getElementById('chartBoltz'), {
+        type: 'bar',
+        data: {
+          labels: ['Hladina ε₀ (0)', 'Hladina ε₁ (Δε)', 'Hladina ε₂ (2Δε)', 'Hladina ε₃ (3Δε)', 'Hladina ε₄ (4Δε)', 'Hladina ε₅ (5Δε)'],
+          datasets: [{
+            label: `Obsazení hladiny [%]`,
+            data: probs,
+            backgroundColor: probs.map((_, i) => i === 0 ? '#7c3aed' : '#a855f7'),
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { title: { display: true, text: 'Relativní populace [%]', font: { weight: 'bold' } }, min: 0, max: 100 }
+          }
+        }
+      });
+    }
+
+    // 5. CLAUSIUS-CLAPEYRON
+    function updateCC() {
+      const liquid = document.getElementById('cc-liquid').value;
+      const t1_c = parseFloat(document.getElementById('cc-t1').value);
+      const t2_c = parseFloat(document.getElementById('cc-t2').value);
+
+      document.getElementById('cc-t1-val').innerText = `${t1_c} °C (${(t1_c + 273.15).toFixed(1)} K)`;
+      document.getElementById('cc-t2-val').innerText = `${t2_c} °C (${(t2_c + 273.15).toFixed(1)} K)`;
+
+      let dH = 40.7, Tb = 373.15, name = "Voda";
+      if (liquid === 'ethanol') { dH = 38.6; Tb = 351.4; name = "Ethanol"; }
+      if (liquid === 'acetone') { dH = 29.1; Tb = 329.2; name = "Aceton"; }
+      if (liquid === 'ether') { dH = 26.5; Tb = 307.7; name = "Diethylether"; }
+
+      const R = 8.314;
+      const pts = [];
+
+      for (let tc = 0; tc <= 120; tc += 2) {
+        const T = tc + 273.15;
+        const p = 1.0 * Math.exp(-(dH * 1000 / R) * (1/T - 1/Tb));
+        pts.push({ x: tc, y: p });
+      }
+
+      const T1 = t1_c + 273.15;
+      const T2 = t2_c + 273.15;
+      const p1 = 1.0 * Math.exp(-(dH * 1000 / R) * (1/T1 - 1/Tb));
+      const p2 = 1.0 * Math.exp(-(dH * 1000 / R) * (1/T2 - 1/Tb));
+      const ratio = p2 / p1;
+
+      document.getElementById('cc-p1-disp').innerText = `${p1.toFixed(3)} bar`;
+      document.getElementById('cc-p2-disp').innerText = `${p2.toFixed(3)} bar`;
+      document.getElementById('cc-ratio-disp').innerText = `${ratio >= 1 ? ratio.toFixed(2) + '× vyšší' : (1/ratio).toFixed(2) + '× nižší'}`;
+
+      if (charts.cc) charts.cc.destroy();
+      charts.cc = new Chart(document.getElementById('chartCC'), {
+        type: 'scatter',
+        data: {
+          datasets: [
+            { label: `Tlak par ${name} [bar]`, data: pts, borderColor: '#0891b2', backgroundColor: 'rgba(8, 145, 178, 0.1)', fill: true, pointRadius: 0, borderWidth: 2.5, showLine: true },
+            { label: `Bod 1: ${t1_c} °C (p1 = ${p1.toFixed(3)} bar)`, data: [{ x: t1_c, y: p1 }], pointRadius: 7, pointBackgroundColor: '#0284c7' },
+            { label: `Bod 2: ${t2_c} °C (p2 = ${p2.toFixed(3)} bar)`, data: [{ x: t2_c, y: p2 }], pointRadius: 7, pointBackgroundColor: '#e11d48' }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { type: 'linear', title: { display: true, text: 'Teplota [°C]', font: { weight: 'bold' } }, min: 0, max: 120 },
+            y: { title: { display: true, text: 'Tlak par p [bar]', font: { weight: 'bold' } }, min: 0, max: Math.max(2.0, p2 * 1.2) }
+          }
+        }
+      });
+    }
+
+    // 6. PHASE DIAGRAM
+    function updatePhaseDiagram() {
+      const sys = document.getElementById('phase-system').value;
+      const xVal = parseFloat(document.getElementById('phase-x').value);
+      document.getElementById('phase-x-val').innerText = xVal.toFixed(2);
+
+      if (sys === 'raoult') {
+        document.getElementById('phase-chart-title').innerText = 'Binární diagram T-x-y (Kapalina - Pára: Benzen / Toluen)';
+        document.getElementById('phase-comp-label').innerText = 'Molární zlomek benzenu x_A:';
+        document.getElementById('phase-t-label').innerText = 'Teplota varu směsi:';
+        document.getElementById('phase-eq-label').innerText = 'Složení rovnovážné páry y_A:';
+        document.getElementById('phase-note').innerText = 'Pákové pravidlo: Poměr délky ramen spojnice určuje podíl kapalné a plynné fáze.';
+        document.getElementById('phase-eq-box').innerHTML = '$$p_A = x_A \\cdot p_A^\\circ, \\quad y_A = \\frac{p_A}{p_{total}}$$';
+
+        const TbA = 80.1;
+        const TbB = 110.6;
+        const bubblePts = [];
+        const dewPts = [];
+
+        for (let x = 0; x <= 1.0; x += 0.02) {
+          const tb = TbB - (TbB - TbA) * x;
+          const td = TbB - (TbB - TbA) * Math.pow(x, 0.65);
+          bubblePts.push({ x: x, y: tb });
+          dewPts.push({ x: x, y: td });
+        }
+
+        const curT = TbB - (TbB - TbA) * xVal;
+        const curY = Math.min(1.0, Math.pow(xVal, 0.65));
+        document.getElementById('phase-temp').innerText = `${curT.toFixed(1)} °C`;
+        document.getElementById('phase-eq-val').innerText = `${curY.toFixed(2)} (obohaceno o benzen)`;
+
+        if (charts.phase) charts.phase.destroy();
+        charts.phase = new Chart(document.getElementById('chartPhase'), {
+          type: 'scatter',
+          data: {
+            datasets: [
+              { label: 'Křivka varu (kapalina)', data: bubblePts, borderColor: '#059669', pointRadius: 0, borderWidth: 2.5, showLine: true },
+              { label: 'Křivka rosného bodu (pára)', data: dewPts, borderColor: '#34d399', borderDash: [5, 5], pointRadius: 0, borderWidth: 2.5, showLine: true },
+              { label: `Pracovní bod: x = ${xVal.toFixed(2)}`, data: [{ x: xVal, y: curT }, { x: curY, y: curT }], borderColor: '#e11d48', borderDash: [2, 2], pointRadius: 6, pointBackgroundColor: '#e11d48', showLine: true }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+              x: { type: 'linear', title: { display: true, text: 'Molární zlomek x_benzen, y_benzen', font: { weight: 'bold' } }, min: 0, max: 1.0 },
+              y: { title: { display: true, text: 'Teplota T [°C]', font: { weight: 'bold' } }, min: 75, max: 115 }
+            }
+          }
+        });
+      } else {
+        document.getElementById('phase-chart-title').innerText = 'Fázový diagram T-x pevná látka - kapalina (Slitina Na - K)';
+        document.getElementById('phase-comp-label').innerText = 'Molární zlomek draslíku x_K:';
+        document.getElementById('phase-t-label').innerText = 'Teplota likvidu (tání):';
+        document.getElementById('phase-eq-label').innerText = 'Eutektický bod NaK:';
+        document.getElementById('phase-note').innerText = 'Eutektická slitina NaK (77 mol % K) taje při -12.6 °C a je za pokojové teploty kapalná!';
+        document.getElementById('phase-eq-box').innerHTML = '$$\\text{Fázové pravidlo: } v = s - f + 1, \\quad \\text{Eutektikum: } f = 3 \\implies v = 0$$';
+
+        const T_melt_Na = 97.8;
+        const T_melt_K = 63.5;
+        const T_eutectic = -12.6;
+        const x_eutectic = 0.77;
+
+        const liquidusNa = [];
+        const liquidusK = [];
+        const solidus = [];
+
+        for (let x = 0; x <= x_eutectic; x += 0.02) {
+          const t = T_melt_Na - (T_melt_Na - T_eutectic) * Math.pow(x / x_eutectic, 0.75);
+          liquidusNa.push({ x: x, y: t });
+        }
+        for (let x = x_eutectic; x <= 1.0; x += 0.02) {
+          const t = T_eutectic + (T_melt_K - T_eutectic) * Math.pow((x - x_eutectic) / (1 - x_eutectic), 0.85);
+          liquidusK.push({ x: x, y: t });
+        }
+        for (let x = 0; x <= 1.0; x += 0.05) solidus.push({ x: x, y: T_eutectic });
+
+        let curT_melt = xVal <= x_eutectic 
+          ? T_melt_Na - (T_melt_Na - T_eutectic) * Math.pow(xVal / x_eutectic, 0.75)
+          : T_eutectic + (T_melt_K - T_eutectic) * Math.pow((xVal - x_eutectic) / (1 - x_eutectic), 0.85);
+
+        document.getElementById('phase-temp').innerText = `${curT_melt.toFixed(1)} °C`;
+        document.getElementById('phase-eq-val').innerText = `-12.6 °C (při x_K = 0.77)`;
+
+        if (charts.phase) charts.phase.destroy();
+        charts.phase = new Chart(document.getElementById('chartPhase'), {
+          type: 'scatter',
+          data: {
+            datasets: [
+              { label: 'Likvidus (Krystalizace Na)', data: liquidusNa, borderColor: '#2563eb', pointRadius: 0, borderWidth: 3, showLine: true },
+              { label: 'Likvidus (Krystalizace K)', data: liquidusK, borderColor: '#7c3aed', pointRadius: 0, borderWidth: 3, showLine: true },
+              { label: 'Solidus (Te = -12.6 °C)', data: solidus, borderColor: '#dc2626', borderDash: [5, 5], pointRadius: 0, borderWidth: 2, showLine: true },
+              { label: `Stavový bod: x_K = ${xVal.toFixed(2)}`, data: [{ x: xVal, y: curT_melt }], pointRadius: 7, pointBackgroundColor: '#f59e0b' }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+              x: { type: 'linear', title: { display: true, text: 'Molární zlomek draslíku x_K', font: { weight: 'bold' } }, min: 0, max: 1.0 },
+              y: { title: { display: true, text: 'Teplota T [°C]', font: { weight: 'bold' } }, min: -25, max: 110 }
+            }
+          }
+        });
+      }
+      renderAllKaTeX();
+    }
+
+    // 7. EQUILIBRIUM
+    function updateEquil() {
+      const rxn = document.getElementById('equil-reaction').value;
+      const T_sel = parseFloat(document.getElementById('equil-t').value);
+      document.getElementById('equil-t-val').innerText = `${T_sel} K (${(T_sel - 273.15).toFixed(0)} °C)`;
+
+      let dH = -92200, dS = -198.7, K298 = 5.8e5, label = 'N₂ + 3 H₂ ⇌ 2 NH₃';
+      if (rxn === 'no2') { dH = 57200; dS = 175.8; K298 = 0.14; label = 'N₂O₄ ⇌ 2 NO₂'; }
+      if (rxn === 'so3') { dH = -197800; dS = -187.9; K298 = 2.5e24; label = '2 SO₂ + O₂ ⇌ 2 SO₃'; }
+      if (rxn === 'caco3') { dH = 178300; dS = 160.5; K298 = 1.4e-23; label = 'CaCO₃ ⇌ CaO + CO₂'; }
+
+      const R = 8.314;
+      document.getElementById('equil-dh').innerText = `${(dH / 1000).toFixed(1)} kJ/mol`;
+
+      const temps = [];
+      const lnKVals = [];
+
+      for (let T = 200; T <= 1000; T += 20) {
+        temps.push(T);
+        const lnK = -dH / (R * T) + dS / R;
+        lnKVals.push({ x: T, y: lnK });
+      }
+
+      const curLnK = -dH / (R * T_sel) + dS / R;
+      const curK = Math.exp(curLnK);
+      const curDG = (dH - T_sel * dS) / 1000;
+
+      let kFormatted = curK > 1e4 || curK < 1e-3 ? curK.toExponential(2) : curK.toFixed(3);
+      document.getElementById('equil-k-val').innerText = kFormatted;
+      document.getElementById('equil-dg-val').innerText = `${curDG.toFixed(1)} kJ/mol`;
+
+      if (dH < 0) {
+        document.getElementById('equil-trend-text').innerText = 'Exotermní reakce: S rostoucí teplotou se rovnováha posouvá doleva k výchozím látkám (K klesá).';
+      } else {
+        document.getElementById('equil-trend-text').innerText = 'Endotermní reakce: S rostoucí teplotou se rovnováha posouvá doprava k produktům (K roste).';
+      }
+
+      if (charts.equil) charts.equil.destroy();
+      charts.equil = new Chart(document.getElementById('chartEquil'), {
+        type: 'scatter',
+        data: {
+          datasets: [
+            {
+              label: `ln K(T) pro ${label}`,
+              data: lnKVals,
+              borderColor: dH < 0 ? '#e11d48' : '#059669',
+              backgroundColor: dH < 0 ? 'rgba(225, 29, 72, 0.08)' : 'rgba(5, 150, 105, 0.08)',
+              fill: true,
+              pointRadius: 0,
+              borderWidth: 2.5,
+              showLine: true
+            },
+            {
+              label: `Aktuální T = ${T_sel} K (ln K = ${curLnK.toFixed(2)})`,
+              data: [{ x: T_sel, y: curLnK }],
+              pointRadius: 7,
+              pointBackgroundColor: '#e11d48'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { type: 'linear', title: { display: true, text: 'Teplota T [K]', font: { weight: 'bold' } }, min: 200, max: 1000 },
+            y: { title: { display: true, text: 'Přirozený logaritmus ln K', font: { weight: 'bold' } } }
+          }
+        }
+      });
+    }
+
+    // 8. TITRATION
+    function updateTitration() {
+      const Vadded = parseFloat(document.getElementById('titr-v').value);
+      document.getElementById('titr-v-val').innerText = `${Vadded.toFixed(1)} mL`;
+
+      const pKa = 4.75;
+      const Veq = 25.0;
+      const vList = [];
+      const phList = [];
+
+      for (let v = 0; v <= 30; v += 0.5) {
+        vList.push(v.toFixed(1));
+        let ph = 0;
+        if (v < 0.1) ph = 2.87;
+        else if (v < Veq) ph = pKa + Math.log10(v / (Veq - v));
+        else if (Math.abs(v - Veq) <= 0.2) ph = 8.72;
+        else ph = 14 + Math.log10((v - Veq) * 0.1 / (50 + v));
+        phList.push(Math.min(13.5, Math.max(1, ph)));
+      }
+
+      let curPh = 0;
+      if (Vadded < 0.1) {
+        curPh = 2.87;
+        document.getElementById('titr-species').innerText = 'Pouze CH₃COOH (počátek)';
+      } else if (Vadded < Veq) {
+        curPh = pKa + Math.log10(Vadded / (Veq - Vadded));
+        const ratio = (Vadded / (Veq - Vadded)).toFixed(2);
+        document.getElementById('titr-species').innerText = `[CH₃COO⁻]/[CH₃COOH] = ${ratio} (Pufr)`;
+      } else if (Math.abs(Vadded - Veq) <= 0.2) {
+        curPh = 8.72;
+        document.getElementById('titr-species').innerText = 'Pouze CH₃COONa (hydrolýza soli)';
+      } else {
+        curPh = 14 + Math.log10((Vadded - Veq) * 0.1 / (50 + Vadded));
+        document.getElementById('titr-species').innerText = 'Přebytek silné zásady NaOH';
+      }
+
+      document.getElementById('titr-ph').innerText = `${curPh.toFixed(2)} ${Vadded >= 5 && Vadded <= 20 ? '(Pufrační oblast)' : ''}`;
+
+      if (charts.titration) charts.titration.destroy();
+      charts.titration = new Chart(document.getElementById('chartTitration'), {
+        type: 'line',
+        data: {
+          labels: vList,
+          datasets: [{
+            label: 'pH titrační křivka CH₃COOH + NaOH',
+            data: phList,
+            borderColor: '#0d9488',
+            pointRadius: 0,
+            borderWidth: 2.5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { title: { display: true, text: 'Objem přidaného 0.1 M NaOH [mL]', font: { weight: 'bold' } } },
+            y: { title: { display: true, text: 'pH roztoku', font: { weight: 'bold' } }, min: 0, max: 14 }
+          }
+        }
+      });
+    }
+
+    // 9. NERNST
+    function updateNernst() {
+      const logZn = parseFloat(document.getElementById('nernst-zn').value);
+      const logCu = parseFloat(document.getElementById('nernst-cu').value);
+      const cZn = Math.pow(10, logZn);
+      const cCu = Math.pow(10, logCu);
+
+      document.getElementById('nernst-zn-val').innerText = `${cZn.toFixed(3)} M`;
+      document.getElementById('nernst-cu-val').innerText = `${cCu.toFixed(3)} M`;
+      document.getElementById('anode-conc').innerText = `[Zn²⁺] = ${cZn.toFixed(3)} M`;
+      document.getElementById('cathode-conc').innerText = `[Cu²⁺] = ${cCu.toFixed(3)} M`;
+
+      const E0 = 1.100;
+      const E = E0 - (0.0592 / 2) * Math.log10(cZn / cCu);
+      document.getElementById('nernst-e').innerText = `${E >= 0 ? '+' : ''}${E.toFixed(3)} V`;
+      document.getElementById('nernst-cell-disp').innerText = `${E.toFixed(3)} V`;
+    }
+
+    // 10. KINETICS
+    function updateKinetics() {
+      const mechanism = document.getElementById('kin-order').value;
+      const k1 = parseFloat(document.getElementById('kin-k').value);
+      document.getElementById('kin-k-val').innerText = `${k1.toFixed(2)} s⁻¹`;
+
+      const times = [];
+      const concA = [];
+      const concB = [];
+      const concC = [];
+      const c0 = 1.0;
+      let t12_text = '';
+
+      if (mechanism === '0') {
+        document.getElementById('kin-eq-box').innerHTML = '$$-\\frac{d[A]}{dt} = k_0, \\quad [A](t) = [A]_0 - k_0 t$$';
+        for (let t = 0; t <= 50; t += 1) {
+          times.push(t);
+          const a = Math.max(0, c0 - k1 * t);
+          concA.push(a);
+          concB.push(c0 - a);
+        }
+        t12_text = `${(c0 / (2 * k1)).toFixed(1)} s`;
+        document.getElementById('kin-note').innerText = '0. řád: Rychlost je konstantní, reakce probíhá na nasyceném povrchu katalyzátoru.';
+      } else if (mechanism === '1') {
+        document.getElementById('kin-eq-box').innerHTML = '$$-\\frac{d[A]}{dt} = k_1 [A], \\quad [A](t) = [A]_0 e^{-k_1 t}$$';
+        for (let t = 0; t <= 50; t += 1) {
+          times.push(t);
+          const a = c0 * Math.exp(-k1 * t);
+          concA.push(a);
+          concB.push(c0 - a);
+        }
+        t12_text = `${(Math.log(2) / k1).toFixed(1)} s`;
+        document.getElementById('kin-note').innerText = '1. řád: Poločas reakce t1/2 = ln 2 / k1 nezávisí na výchozí koncentraci.';
+      } else if (mechanism === '2') {
+        document.getElementById('kin-eq-box').innerHTML = '$$-\\frac{d[A]}{dt} = k_2 [A]^2, \\quad \\frac{1}{[A](t)} = \\frac{1}{[A]_0} + k_2 t$$';
+        for (let t = 0; t <= 50; t += 1) {
+          times.push(t);
+          const a = c0 / (1 + c0 * k1 * t);
+          concA.push(a);
+          concB.push(c0 - a);
+        }
+        t12_text = `${(1 / (k1 * c0)).toFixed(1)} s`;
+        document.getElementById('kin-note').innerText = '2. řád: Poločas reakce t1/2 = 1 / (k2 [A]0) je nepřímo úměrný výchozí koncentraci.';
+      } else if (mechanism === 'consecutive') {
+        const k2 = k1 * 0.6;
+        document.getElementById('kin-eq-box').innerHTML = '$$A \\xrightarrow{k_1} B \\xrightarrow{k_2} C, \\quad [B](t) = [A]_0 \\frac{k_1}{k_2 - k_1} (e^{-k_1 t} - e^{-k_2 t})$$';
+        for (let t = 0; t <= 50; t += 1) {
+          times.push(t);
+          const a = c0 * Math.exp(-k1 * t);
+          const b = (k1 === k2) ? c0 * k1 * t * Math.exp(-k1 * t) : c0 * (k1 / (k2 - k1)) * (Math.exp(-k1 * t) - Math.exp(-k2 * t));
+          const c = c0 - a - b;
+          concA.push(a);
+          concB.push(b);
+          concC.push(c);
+        }
+        const tmax = Math.log(k2 / k1) / (k2 - k1);
+        t12_text = `Max [B] v t = ${tmax.toFixed(1)} s`;
+        document.getElementById('kin-note').innerText = `Následné reakce: Meziprodukt B dosahuje maxima v čase t_max = ${tmax.toFixed(1)} s a dále se rozpadá na C.`;
+      } else if (mechanism === 'reversible') {
+        const km = k1 * 0.4;
+        const Keq = k1 / km;
+        document.getElementById('kin-eq-box').innerHTML = '$$A \\underset{k_{-1}}{\\overset{k_1}{\\rightleftharpoons}} B, \\quad K = \\frac{k_1}{k_{-1}} = ' + Keq.toFixed(2) + '$$';
+        for (let t = 0; t <= 50; t += 1) {
+          times.push(t);
+          const a_eq = c0 * km / (k1 + km);
+          const a = a_eq + (c0 - a_eq) * Math.exp(-(k1 + km) * t);
+          concA.push(a);
+          concB.push(c0 - a);
+        }
+        t12_text = `Rovnováha K = ${Keq.toFixed(2)}`;
+        document.getElementById('kin-note').innerText = `Zvratná reakce: Koncentrace konvergují k rovnovážnému poměru [B]/[A] = K = ${Keq.toFixed(2)}.`;
+      }
+
+      document.getElementById('kin-t12').innerText = t12_text;
+
+      const datasets = [
+        { label: 'Reaktant [A]', data: concA, borderColor: '#ea580c', borderWidth: 2.5, pointRadius: 0 }
+      ];
+
+      if (mechanism === 'consecutive') {
+        datasets.push({ label: 'Meziprodukt [B]', data: concB, borderColor: '#3b82f6', borderWidth: 2.5, pointRadius: 0 });
+        datasets.push({ label: 'Konečný produkt [C]', data: concC, borderColor: '#16a34a', borderWidth: 2.5, borderDash: [4, 4], pointRadius: 0 });
+      } else {
+        datasets.push({ label: mechanism === 'reversible' ? 'Produkt [B] (v rovnováze)' : 'Produkt [P]', data: concB, borderColor: '#16a34a', borderWidth: 2.5, borderDash: [4, 4], pointRadius: 0 });
+      }
+
+      if (charts.kinetics) charts.kinetics.destroy();
+      charts.kinetics = new Chart(document.getElementById('chartKinetics'), {
+        type: 'line',
+        data: { labels: times, datasets: datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { title: { display: true, text: 'Čas t [s]', font: { weight: 'bold' } } },
+            y: { title: { display: true, text: 'Koncentrace [mol/L]', font: { weight: 'bold' } }, min: 0, max: 1.1 }
+          }
+        }
+      });
+
+      renderAllKaTeX();
+    }
+
+    // 11. DLVO
+    function updateDLVO() {
+      const val = parseInt(document.getElementById('dlvo-i').value);
+      const labels = ['Velmi nízká', 'Nízká (stabilní)', 'Střední', 'Kritická (CCC)', 'Vysoká (koagulace)'];
+      document.getElementById('dlvo-i-val').innerText = labels[val - 1];
+
+      const rList = [];
+      const vList = [];
+
+      for (let r = 1; r <= 30; r += 0.5) {
+        rList.push(r.toFixed(1));
+        const Vatt = -50 / (r * r);
+        const Vrep = (120 / val) * Math.exp(-0.2 * val * r);
+        vList.push(Vatt + Vrep);
+      }
+
+      document.getElementById('dlvo-status').innerText = val >= 4 ? 'Rychlá koagulace (nestabilní sol)' : 'Stabilní koloidní sol';
+
+      if (charts.dlvo) charts.dlvo.destroy();
+      charts.dlvo = new Chart(document.getElementById('chartDLVO'), {
+        type: 'line',
+        data: {
+          labels: rList,
+          datasets: [{
+            label: 'Celkový potenciál V_total [kT]',
+            data: vList,
+            borderColor: '#7c3aed',
+            pointRadius: 0,
+            borderWidth: 2.5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { title: { display: true, text: 'Vzdálenost částic r [nm]', font: { weight: 'bold' } } },
+            y: { title: { display: true, text: 'Energie V [kT]', font: { weight: 'bold' } }, min: -20, max: 25 }
+          }
+        }
+      });
+    }
+
+    // Initial render
+    window.addEventListener('DOMContentLoaded', () => {
+      updateMB();
+      updateVDW();
+      updatePV();
+      updateBoltz();
+      updateCC();
+      updatePhaseDiagram();
+      updateEquil();
+      updateTitration();
+      updateNernst();
+      updateKinetics();
+      updateDLVO();
+
+      renderAllKaTeX();
+      setTimeout(renderAllKaTeX, 100);
+      setTimeout(renderAllKaTeX, 400);
+    });
+  </script>
+</body>
+</html>
