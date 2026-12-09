@@ -211,15 +211,13 @@ CORRECT: B) ΔU
   - phase transitions
   - chemical reactions
 
-<!-- Source: Wikimedia Commons (CC BY-SA) -->
-![](img/03_thermodynamics_i/s07_img03.webp)
+![](img/03_thermodynamics_i/s07_heat_engine_work.png)
 
 - 7
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/03_thermodynamics_i/s07_img04.webp)
+![](img/03_thermodynamics_i/s07_exothermic_reaction.png)
 
-![](img/03_thermodynamics_i/s07_img05.webp)
+![](img/03_thermodynamics_i/s07_boiling_heat_transfer.png)
 
 ---
 
@@ -250,7 +248,7 @@ CORRECT: B) ΔU
 
 - 9
 
-![](img/03_thermodynamics_i/s09_img07.webp)
+![](img/03_thermodynamics_i/s09_thermo_vs_kinetics.png)
 
 ---
 
@@ -331,9 +329,9 @@ CORRECT: B) ΔU
 - Liquid nitrogen
 - Liquid helium
 
-![](img/03_thermodynamics_i/s15_img10.webp)
+![](img/03_thermodynamics_i/s15_freezing_mixture.png)
 
-![](img/03_thermodynamics_i/s15_img11.webp)
+![](img/03_thermodynamics_i/s15_cryogenic_temperatures.png)
 
 - ~1000 ˚C
 - ~200 ˚C
@@ -356,7 +354,7 @@ CORRECT: B) ΔU
 - Only for systems in equilibrium
 - Kinetic interpretation of temperature
 
-![](img/03_thermodynamics_i/s16_img13.webp)
+![](img/03_thermodynamics_i/s16_celsius_kelvin_scale.png)
 
 - Celsius Kelvin
 
@@ -426,11 +424,11 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 
 - surface
 
-![](img/03_thermodynamics_i/s21_img18.webp)
+![](img/03_thermodynamics_i/s21_surface_tension_work.png)
 
-![](img/03_thermodynamics_i/s21_img19.webp)
+![](img/03_thermodynamics_i/s21_bubble_surface_work.png)
 
-![](img/03_thermodynamics_i/s21_img20.png)
+![](img/03_thermodynamics_i/s21_mechanical_flow_work.png)
 
 - volume
 
@@ -444,7 +442,7 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 
 - electrical
 
-![](img/03_thermodynamics_i/s21_img22.webp)
+![](img/03_thermodynamics_i/s21_electrical_work.png)
 
 - Atkins 2.1
 
@@ -463,7 +461,7 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 
 ## Calculating volume work
 
-![](img/03_thermodynamics_i/s22_img23.png)
+![](img/03_thermodynamics_i/s22_piston_volume_work.png)
 
 - 22
 
@@ -485,7 +483,7 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 
 ![](img/03_thermodynamics_i/s23_img27.png)
 
-![](img/03_thermodynamics_i/s23_img28.png)
+![](img/03_thermodynamics_i/s23_refrigerator_cycle.png)
 
 <!-- Source: Wikimedia Commons (CC BY-SA) -->
 ![](img/03_thermodynamics_i/s23_img29.webp)
@@ -661,7 +659,7 @@ standard states
 - ΔHsp (ΔHc)
 - ΔrH = ΔHsl,prod - ΔHsl,reac = - ΔHsp,prod - (- ΔHsp,reac)
 
-![](img/03_thermodynamics_i/s30_img33.webp)
+![](img/03_thermodynamics_i/s30_hess_law_cycle.png)
 
 - 30
 
@@ -935,7 +933,7 @@ $$\Delta c_p = \sum_{\text{prod}} (c_p)_{\text{prod}} - \sum_{\text{react}} (c_p
   - Cp = ΔrH / ΔT
   - ΔT = ΔrH / ΣCp, prod
 
-![](img/03_thermodynamics_i/s41_img40.webp)
+![](img/03_thermodynamics_i/s41_bunsen_flames.png)
 
 - 1 – 700 °C
 - 2 – 1000 °C
@@ -959,11 +957,11 @@ $$\Delta c_p = \sum_{\text{prod}} (c_p)_{\text{prod}} - \sum_{\text{react}} (c_p
 
 ## Calorimetry
 
-![](img/03_thermodynamics_i/s42_img41.webp)
+![](img/03_thermodynamics_i/s42_calorimeter_schematic.png)
 
-![](img/03_thermodynamics_i/s42_img42.webp)
+![](img/03_thermodynamics_i/s42_bomb_calorimeter.png)
 
-![](img/03_thermodynamics_i/s42_img43.webp)
+![](img/03_thermodynamics_i/s42_adiabatic_calorimeter.png)
 
 - 42
 
@@ -1021,7 +1019,7 @@ $$\Delta H = \int_{T_1}^{T_2} C_{p,\mathrm{ex}}\,\mathrm{d}T$$
 
 ![](img/03_thermodynamics_i/s44_itc_overview.png)
 
-![](img/03_thermodynamics_i/s44_img50.webp)
+![](img/03_thermodynamics_i/s44_itc_instrument_schematic.png)
 
 ---
 

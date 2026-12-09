@@ -985,11 +985,9 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
 ![](img/04_thermodynamics_ii_iii/s51_img47.png)
 
 
-<!-- Source: original lab photo (UPOL) -->
-![](img/04_thermodynamics_ii_iii/s51_img48.png)
+![](img/04_thermodynamics_ii_iii/s51_nmr_magnet_exterior.png)
 
-<!-- Source: original lab photo (UPOL) -->
-![](img/04_thermodynamics_ii_iii/s51_img49.png)
+![](img/04_thermodynamics_ii_iii/s51_nmr_magnet_cutaway.png)
 
 ---
 

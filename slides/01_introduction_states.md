@@ -226,7 +226,7 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - uzavřený – nevyměňuje hmotu, vyměňuje energii
 - otevřený – vyměňuje hmotu i energii
 
-![](img/01_introduction_states/s11_img06.png)
+![](img/01_introduction_states/s11_thermodynamic_systems.png)
 
 - výměna energie:
   - teplo (Q) – na základě teplotního rozdílu mezi systémem a okolím
@@ -604,8 +604,7 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 <!-- Source: Wikimedia Commons (CC BY-SA 3.0) -->
 ![](img/01_introduction_states/s26_img09.webp)
 
-<!-- Source: CC BY 4.0, Samantha et al., Crystals 2020 -->
-![](img/01_introduction_states/s26_img10.webp)
+![](img/01_introduction_states/s26_ice_polymorphs.png)
 
 - Samantha PK et al. Crystals 2020, 10(1),40; https://doi.org/10.3390/cryst10010040
 

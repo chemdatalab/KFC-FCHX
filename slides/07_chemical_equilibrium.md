@@ -246,8 +246,7 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 3
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/07_chemical_equilibrium/s07_img04.webp)
+![](img/07_chemical_equilibrium/s07_separatory_funnel.png)
 
 ---
 
@@ -976,12 +975,11 @@ Continuation of the group tasks — the full solutions and organizational notes 
 - For a system away from equilibrium and the thermodynamics of irreversible processes
 - => introduces a flux (heat, particle, …)
 
+> **Linear Non-Equilibrium Thermodynamics:** Near equilibrium, thermodynamic fluxes $J_i$ (heat, mass, charge) respond linearly to thermodynamic forces $X_k$: $J_i = \sum_k L_{ik} X_k$, with symmetric coupling coefficients $L_{ik} = L_{ki}$.
+
 - 11.01.2025
 
 - 26
-
-<!-- Source: Public Domain (Nobel Foundation / Wikimedia Commons) -->
-![](img/07_chemical_equilibrium/s41_img14.webp)
 
 ---
 
@@ -1084,8 +1082,7 @@ $$d\mu = RT\,d\ln f$$
 <!-- Source: Wikimedia Commons (CC/PD) -->
 ![](img/07_chemical_equilibrium/s49_img21.webp)
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/07_chemical_equilibrium/s49_img22.webp)
+![](img/07_chemical_equilibrium/s49_counterion_screening.png)
 
 - dimensionless
 
@@ -1247,8 +1244,7 @@ CORRECT: A) Hot darker (brown), ice water lighter
 
 - 41
 
-<!-- Source: Wikimedia Commons (CC BY-SA) -->
-![](img/07_chemical_equilibrium/s58_img29.webp)
+![](img/07_chemical_equilibrium/s58_reaction_coordinate.png)
 
 ---
 

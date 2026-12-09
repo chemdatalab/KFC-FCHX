@@ -603,9 +603,9 @@ $$\eta \propto e^{E_A / RT}$$
 
 ![](img/02_gases_and_structure/s34_water_viscosity.png)
 
-![](img/02_gases_and_structure/s34_img36.webp)
+![](img/02_gases_and_structure/s34_capillary_viscometer.png)
 
-![](img/02_gases_and_structure/s34_img37.webp)
+![](img/02_gases_and_structure/s34_rotational_viscometer.png)
 
 - Ubbelohde viscometer
 
@@ -642,8 +642,7 @@ A rheometer is a laboratory device used to measure the way in which a liquid, 
 
 ![](img/02_gases_and_structure/s36_space_lattice_unit_cell.png)
 
-<!-- Source: Wikimedia Commons (PD/CC) -->
-![](img/02_gases_and_structure/s36_img41.webp)
+![](img/02_gases_and_structure/s36_quasicrystal_tiling.png)
 
 ---
 
@@ -654,8 +653,7 @@ A rheometer is a laboratory device used to measure the way in which a liquid, 
 
 - crystal
 
-<!-- Source: CC BY 3.0, Barandiarán et al., J. Phys.: Conf. Ser. 663 (2015) 012014 -->
-![](img/02_gases_and_structure/s37_img42.webp)
+![](img/02_gases_and_structure/s37_xray_vs_neutron_diffraction.png)
 
 - J M Barandiarán et al 2015 J. Phys.: Conf. Ser. 663 012014
 

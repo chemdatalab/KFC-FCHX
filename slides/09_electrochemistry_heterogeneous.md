@@ -272,8 +272,7 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - Daniell cell
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/09_electrochemistry_heterogeneous/s10_img05.webp)
+![](img/09_electrochemistry_heterogeneous/s10_daniell_cell.png)
 
 - half-cell reactions
 - $\mathrm{Zn^0} \rightleftharpoons \mathrm{Zn^{2+}} + 2e^-$
@@ -771,11 +770,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 
 - The electric double layer
 
-<!-- Source: Wikimedia Commons (PD) -->
-![](img/09_electrochemistry_heterogeneous/s26_img20.webp)
+![](img/09_electrochemistry_heterogeneous/s26_electric_double_layer.png)
 
-<!-- Source: Wikimedia Commons (PD) -->
-![](img/09_electrochemistry_heterogeneous/s26_img21.webp)
+![](img/09_electrochemistry_heterogeneous/s26_zeta_potential_profile.png)
 
 -  = the zeta (electrokinetic) potential – responsible for electrokinetic phenomena (electrophoresis)
 
@@ -803,11 +800,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
     - ε0 is the permittivity of vacuum
     - η is the viscosity of the medium
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/09_electrochemistry_heterogeneous/s28_img22.webp)
+![](img/09_electrochemistry_heterogeneous/s28_gel_electrophoresis_setup.png)
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/09_electrochemistry_heterogeneous/s28_img23.png)
+![](img/09_electrochemistry_heterogeneous/s28_electrophoresis_steps.png)
 
 ---
 
@@ -941,8 +936,7 @@ Continuation of the answer explanations — see the speaker notes on the previou
   - patent on a device for charging particles and then collecting them through electrostatic attraction - electrostatic precipitator.
 - E.g. capturing fly ash in an electric field
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/09_electrochemistry_heterogeneous/s33_img26.webp)
+![](img/09_electrochemistry_heterogeneous/s33_electrostatic_precipitator_industrial.png)
 
 <!-- Source: Wikimedia Commons (CC/PD) -->
 ![](img/09_electrochemistry_heterogeneous/s33_img27.png)

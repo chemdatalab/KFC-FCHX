@@ -368,13 +368,11 @@ $$f_i(\ln d_i) = \frac{1}{\ln\sigma_g\sqrt{2\pi}} \exp\left[-\frac{1}{2}\left(\f
   - The Einstein equation
   - Einstein–Smoluchowski
 
-<!-- Source: Own schematic (molecular collisions) -->
-![](img/11_colloidal_systems/s14_img12.png)
+![](img/11_colloidal_systems/s14_brownian_collisions.png)
 
 $$\frac{dn}{dt} = -S\,D\,\frac{dc}{dx}$$
 
-<!-- Source: Own schematic (Brownian random walk) -->
-![](img/11_colloidal_systems/s14_img14.png)
+![](img/11_colloidal_systems/s14_brownian_random_walk.png)
 
 $$D = \frac{kT}{B}, \qquad \bar{\Delta} = \sqrt{\frac{kT\,\Delta t}{3\pi\eta r}}, \qquad B = 6\pi\eta r$$
 
@@ -557,11 +555,9 @@ $$v_{\text{dif}} = -\frac{D}{c}\frac{dc}{dx}, \qquad \ln\frac{c_2}{c_1} = \frac{
   - Used e.g. to find polymer M
 
 
-<!-- Source: Own schematic (laminar flow cylinders) -->
-![](img/11_colloidal_systems/s22_img26.png)
+![](img/11_colloidal_systems/s22_poiseuille_cylindrical_layers.png)
 
-<!-- Source: Own schematic (laminar velocity profile) -->
-![](img/11_colloidal_systems/s22_img27.png)
+![](img/11_colloidal_systems/s22_laminar_velocity_profile.png)
 
 $$F = -\eta \cdot S \cdot \frac{dv}{dx}, \qquad \eta_{\text{rel}} = \frac{\eta}{\eta_0}, \qquad [\eta] = \lim_{w_2 \to 0}\eta_{\text{red}} = \lim_{w_2 \to 0}\eta_{\text{inh}} = K\,(M_{\text{rel}})^a$$
 
@@ -608,8 +604,7 @@ $$dU = T\,dS - p\,dV + \gamma\,dA, \qquad \gamma = \left(\frac{\partial U}{\part
 
 where $\gamma$ is surface tension.
 
-<!-- Source: Own schematic (surface vs. bulk intermolecular forces) -->
-![](img/11_colloidal_systems/s25_img40.png)
+![](img/11_colloidal_systems/s25_surface_tension_forces.png)
 
 ---
 

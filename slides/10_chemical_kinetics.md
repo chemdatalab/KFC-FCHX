@@ -259,14 +259,12 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 5
 
-<!-- Source: Wikimedia Commons (CC BY-SA) -->
-![](img/10_chemical_kinetics/s09_img03.webp)
+![](img/10_chemical_kinetics/s09_slow_corrosion_passivation.png)
 
 - Iron Pillar of Delhi
 - 6 t, 400 CE
 
-<!-- Source: UPOL / RCPTM (own institutional photo) -->
-![](img/10_chemical_kinetics/s09_img04.webp)
+![](img/10_chemical_kinetics/s09_fast_thermite_reaction.png)
 
 - Iron nanoparticles
 - RCPTM
@@ -284,8 +282,7 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 6
 
-<!-- Source: Own MD simulation plot -->
-![](img/10_chemical_kinetics/s10_img05.webp)
+![](img/10_chemical_kinetics/s10_fast_kinetics_trace.png)
 
 - KFC/KFCH – kinetics
 
@@ -896,8 +893,7 @@ Continuation of the group tasks — the full solutions and organizational notes 
 
 
 
-<!-- Source: Wikimedia Commons (Briggs-Rauscher reaction) -->
-![](img/10_chemical_kinetics/s37_img46.png)
+![](img/10_chemical_kinetics/s37_iodine_clock_schematic.png)
 
 $$\mathrm{IO_3^- + 2\,H_2O_2 + CH_2(COOH)_2 + H^+ \longrightarrow ICH(COOH)_2 + 2\,O_2 + 3\,H_2O}$$
 
@@ -926,8 +922,7 @@ $$\begin{aligned}
 
 - 26
 
-<!-- Source: Wikimedia Commons (CC BY 2.0, Rogers & Morris) -->
-![](img/10_chemical_kinetics/s38_img49.png)
+![](img/10_chemical_kinetics/s38_bz_spiral_waves.png)
 
 - process A: → Br2 (red)
 - process B: Br2 → Br- (white)

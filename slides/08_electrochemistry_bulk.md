@@ -223,8 +223,7 @@ CORRECT: B) 193,000 C
 
 - 6
 
-<!-- Source: Wikimedia Commons (CC BY-SA) -->
-![](img/08_electrochemistry_bulk/s06_img02.webp)
+![](img/08_electrochemistry_bulk/s06_reaction_coordinate.png)
 
 ---
 
@@ -290,8 +289,7 @@ CORRECT: B) 193,000 C
 - weakening of electrostatic interaction (Coulomb)
 - solvation
 
-<!-- Source: Original lecture schematic -->
-![](img/08_electrochemistry_bulk/s11_img07.webp)
+![](img/08_electrochemistry_bulk/s11_solvation_shells.png)
 
 | Solvent | Dielectric Constant (20 °C) | Dipole Moment (25 °C) (Debye) |
 | --- | --- | --- |
@@ -312,8 +310,7 @@ CORRECT: B) 193,000 C
 
 ## Conductivity of electrolyte solutions
 
-<!-- Source: Original lecture schematic -->
-![](img/08_electrochemistry_bulk/s13_img11.webp)
+![](img/08_electrochemistry_bulk/s13_conductivity_cells.png)
 
 ![](img/08_electrochemistry_bulk/s13_conductivity_concentration.png)
 
@@ -473,8 +470,7 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 
 - ionic strength
 
-<!-- Source: Original lecture plot -->
-![](img/08_electrochemistry_bulk/s18_img15.webp)
+![](img/08_electrochemistry_bulk/s18_debye_huckel_activity_curves.png)
 
 ---
 
@@ -522,8 +518,7 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 <!-- Source: Wikimedia Commons (CC/PD) -->
 ![](img/08_electrochemistry_bulk/s22_img19.webp)
 
-<!-- Source: Wikimedia Commons (CC/PD) -->
-![](img/08_electrochemistry_bulk/s22_img20.webp)
+![](img/08_electrochemistry_bulk/s22_counterion_screening.png)
 
 - dimensionless
 
@@ -837,8 +832,7 @@ CORRECT: B) 3.38
 - electrolyte – potentiometric
 - determination of pK’
 
-<!-- Source: Original lecture schematic -->
-![](img/08_electrochemistry_bulk/s40_img40.webp)
+![](img/08_electrochemistry_bulk/s40_weak_acid_titration.png)
 
 ---
 
@@ -852,11 +846,9 @@ CORRECT: B) 3.38
 - where b is the concentration of the added base
 - s is the initial concentration of the acid
 
-<!-- Source: Original lecture schematic -->
-![](img/08_electrochemistry_bulk/s41_img42.webp)
+![](img/08_electrochemistry_bulk/s41_buffer_capacity_vs_base.png)
 
-<!-- Source: Original lecture schematic -->
-![](img/08_electrochemistry_bulk/s41_img43.webp)
+![](img/08_electrochemistry_bulk/s41_buffer_capacity_vs_ph.png)
 
 - Universal buffers
 
