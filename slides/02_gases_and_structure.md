@@ -28,11 +28,9 @@ Karel Berka
 - We double the thermodynamic temperature of a gas. The root-mean-square speed of the molecules changes by a factor of:
 
 
-
 - A
 
 - 2
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - √2 ≈ 1.41
 
 
-
 - C
 
 - 4
-
 
 
 - D
@@ -88,6 +84,9 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 
 ## Kinetic theory of gases
 
+<div class="cols">
+<div>
+
 - attempts to explain macroscopic gas behavior based on the behavior of individual molecules -> translational motion
 - Ideal gas - assumptions:
 - gas = particles in random motion
@@ -97,20 +96,37 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - all energy is kinetic - Ek
 
 <!-- Source: PD (Wikimedia Commons) -->
+
+</div>
+<div>
+
 ![](img/02_gases_and_structure/s07_img03.webp)
+
+</div>
+</div>
 
 ---
 
 ## Pressure of a gas
+
+<div class="cols">
+<div>
 
 - molecular collisions with the container walls
 - force of rebound from the container wall
 - because the motions along x,y,z are independent and equivalent
 
 <!-- Source: PD (Wikimedia Commons) -->
+
+</div>
+<div>
+
 ![](img/02_gases_and_structure/s08_img04.webp)
 
 ![](img/02_gases_and_structure/s08_img05.png)
+
+</div>
+</div>
 
 ---
 
@@ -124,15 +140,25 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 
 ## Maxwell speed distribution
 
+<div class="cols">
+<div>
+
 - the speed (both magnitude and direction) of individual molecules keeps changing,
 - BUT the distribution of speeds does not depend on time,
 - the velocity of motion in three-dimensional (3D) space can be resolved into 3 translational components along the x, y, z axes
 - Maxwell (1860):
 
 <!-- Source: PD (Wikimedia Commons) -->
+
+</div>
+<div>
+
 ![](img/02_gases_and_structure/s10_img06.webp)
 
 ![](img/02_gases_and_structure/s10_maxwell_characteristic_speeds.png)
+
+</div>
+</div>
 
 ---
 
@@ -160,13 +186,23 @@ $$f(E_k) = 2\sqrt{\frac{E_k}{\pi}} \left(\frac{1}{k_B T}\right)^{3/2} \exp\left(
 
 ## Ideal gas
 
+<div class="cols">
+<div>
+
 - a hypothetical system, a simplified model
 - a system of particles with negligible intrinsic volume (can be compressed to zero volume)
 - No interactions between gas particles, only elastic collisions
 - 1834 – Clapeyron, incorporates the results of the studies of Boyle, Gay-Lussac and Avogadro, and possibly Charles
 
 <!-- Source: PD (Wikimedia Commons) -->
+
+</div>
+<div>
+
 ![](img/02_gases_and_structure/s12_img15.webp)
+
+</div>
+</div>
 
 ---
 
@@ -245,11 +281,9 @@ the ideal-gas equation of state has its widest range of validity around this tem
 - A vessel holds 1 mol He and 1 mol N₂ at 300 K. Which statement is true?
 
 
-
 - A
 
 - The partial pressures are equal, and so are the mean speeds
-
 
 
 - B
@@ -257,11 +291,9 @@ the ideal-gas equation of state has its widest range of validity around this tem
 - The partial pressures are equal, but He is faster
 
 
-
 - C
 
 - He has the higher partial pressure because it's lighter
-
 
 
 - D
@@ -318,7 +350,8 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 
 ---
 
-![](img/02_gases_and_structure/s25_vdw_subcritical_isotherm.png)
+<div class="cols">
+<div>
 
 - isotherms of RG (described by van der Waals eq.) – more complicated shape than for IG
 - description of metastable states:
@@ -327,6 +360,14 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 
 
 - Condensation of gases III
+
+</div>
+<div>
+
+![](img/02_gases_and_structure/s25_vdw_subcritical_isotherm.png)
+
+</div>
+</div>
 
 ---
 
@@ -338,11 +379,9 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - For a gas we measure a compressibility factor Z = pVm/RT = 0.85. What does this mean?
 
 
-
 - A
 
 - Repulsion dominates — the gas compresses worse than an ideal gas
-
 
 
 - B
@@ -350,11 +389,9 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - Attraction dominates — the gas compresses more easily than an ideal gas
 
 
-
 - C
 
 - The gas is above its critical temperature
-
 
 
 - D
@@ -400,11 +437,9 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - Four groups, four gas-law calculations. Each group writes its result on the board plus one sentence on what it implies for the validity of the ideal-gas model.
 
 
-
 - S1 — When kinetic theory holds
 
 - Calculate the mean free path of N₂ (d = 0.37 nm) at 101 kPa and at 10⁻³ Pa, 25 °C. Compare it with a 30 cm vessel.
-
 
 
 - S2 — Critical parameters from vdW
@@ -414,11 +449,9 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - Set up the groups beforehand. Each group writes its working on the board, not just the result — the final oral exam asks specifically about the working.
 
 
-
 - S3 — Airbag
 
 - How many grams of NaN₃ (M = 65.01) are needed to fill a 60 L airbag at 25 °C and 101 kPa? 2 NaN₃ → 2 Na + 3 N₂.
-
 
 
 - S4 — Speed vs. diffusion
@@ -591,11 +624,9 @@ A rheometer is a laboratory device used to measure the way in which a liquid, 
 - Two suspensions of CdSe quantum dots: one 2 nm in diameter, the other 6 nm. Which one glows blue?
 
 
-
 - A
 
 - The smaller one (2 nm)
-
 
 
 - B
@@ -603,11 +634,9 @@ A rheometer is a laboratory device used to measure the way in which a liquid, 
 - The larger one (6 nm)
 
 
-
 - C
 
 - Both the same — the color depends only on the material
-
 
 
 - D
@@ -658,17 +687,14 @@ Procedure: vote first, without calculating (30 s), write the vote tally on the b
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - In one sentence: how does the “ideal gas” model differ from a real gas at low pressure?
 
 
-
 - 2
 
 - Name one phenomenon where the ideal-gas model fails, and say which assumption broke down.
-
 
 
 - 3

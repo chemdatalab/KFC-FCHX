@@ -28,11 +28,9 @@ Karel Berka
 - We dissolve sugar in water. What happens to the vapor pressure above the solution and to the boiling point?
 
 
-
 - A
 
 - Vapor pressure rises, boiling point falls
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - Vapor pressure falls, boiling point rises
 
 
-
 - C
 
 - Vapor pressure doesn't change, boiling point rises
-
 
 
 - D
@@ -79,19 +75,16 @@ The next slide explains every option (colors match the voting cards).
 - We dissolve sugar in water. What happens to the vapor pressure above the solution and to the boiling point?
 
 
-
 - A
 
 - Vapor pressure rises, boiling point falls
 - WRONG. Both signs reversed. Confuses “we added something” with “we added vapor”.
 
 
-
 - B
 
 - Vapor pressure falls, boiling point rises
 - CORRECT. p = x(H₂O)·p*(H₂O) < p*, so a higher temperature is needed to reach atmospheric pressure.
-
 
 
 - C
@@ -113,7 +106,6 @@ CORRECT: B) Vapor pressure falls, boiling point rises
 - 2/2
 
 - We dissolve sugar in water. What happens to the vapor pressure above the solution and to the boiling point?
-
 
 
 - D
@@ -153,12 +145,21 @@ $$\mu_i = \mu_i^\ominus + RT \ln a_i$$
 
 ## Raoult's law
 
-![](img/06_solutions_systems/raoult_vapor_pressure.png)
+<div class="cols">
+<div>
 
 - Partial pressure of a gas equals the vapor pressure multiplied by the mole fraction of that component
 - This lowers the pressure above the solution for every non-volatile component => steam distillation
 
 $$p_i = p_i^\star x_i$$
+
+</div>
+<div>
+
+![](img/06_solutions_systems/raoult_vapor_pressure.png)
+
+</div>
+</div>
 
 ---
 
@@ -225,13 +226,22 @@ Graphs for both p and T — not by hand!
 ## Partially miscible
 
 
+<div class="cols">
+<div>
+
 - 27.10.2026
 
 - KFC/KFCH - VII - spectroscopy
 
 - 13
 
+</div>
+<div>
+
 ![](img/06_solutions_systems/binary_solid_liquid_diagrams.png)
+
+</div>
+</div>
 
 ---
 
@@ -270,11 +280,9 @@ $$\Pi = RT \sum_i c_i$$
 - We put a red blood cell into distilled water. What happens, and why?
 
 
-
 - A
 
 - It shrinks, water flows out of it into the surroundings
-
 
 
 - B
@@ -282,11 +290,9 @@ $$\Pi = RT \sum_i c_i$$
 - It bursts, water flows into it across the membrane
 
 
-
 - C
 
 - Nothing, the membrane is impermeable to water
-
 
 
 - D
@@ -321,12 +327,10 @@ The next slide explains every option (colors match the voting cards).
 - We put a red blood cell into distilled water. What happens, and why?
 
 
-
 - A
 
 - It shrinks, water flows out of it into the surroundings
 - WRONG. Wrong direction of flow. Water goes where there are more dissolved particles — that is, into the cell.
-
 
 
 - B
@@ -335,12 +339,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Correct (hemolysis). Inside is ≈ 290 mOsm, outside 0 → Π ≈ 7.5 bar pushes water in.
 
 
-
 - C
 
 - Nothing, the membrane is impermeable to water
 - WRONG. The membrane is quite permeable to water (aquaporins). It's impermeable to ions and large molecules.
-
 
 
 - D
@@ -497,7 +499,6 @@ $$K_{12} = \frac{c_1}{c_2}$$
 - Partition coefficients
 
 
-
 ![](img/06_solutions_systems/partition_coefficients_cycle.png)
 
 - Coefficient, constant, factor…
@@ -534,11 +535,9 @@ Units: most partition coefficients are dimensionless ratios of concentrations in
 - You extract a substance from 100 mL of water into ether, KD = 5. Which pulls out more?
 
 
-
 - A
 
 - 100 mL of ether once
-
 
 
 - B
@@ -546,11 +545,9 @@ Units: most partition coefficients are dimensionless ratios of concentrations in
 - 50 mL of ether, twice
 
 
-
 - C
 
 - Both the same, the total volume is the same
-
 
 
 - D
@@ -585,12 +582,10 @@ The next slide explains every option (colors match the voting cards).
 - You extract a substance from 100 mL of water into ether, KD = 5. Which pulls out more?
 
 
-
 - A
 
 - 100 mL of ether once
 - WRONG. The intuition that “more solvent at once is better”. But what decides it is the number of times equilibrium is established, not the one-off volume.
-
 
 
 - B
@@ -599,12 +594,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Once: 1/(1+5) = 16.7% remains. Twice with half: (1/(1+2.5))² = 8.2%. You pull out 91.8% instead of 83.3%.
 
 
-
 - C
 
 - Both the same, the total volume is the same
 - WRONG. The volume is the same, but equilibrium is established twice. Each time takes the same fraction of what's left.
-
 
 
 - D
@@ -663,11 +656,9 @@ $$a = K p^{1/n}$$
 - Four groups work with solutions. Each writes the result on the board plus one practical application.
 
 
-
 - S1 — Cryoscopy and molar mass
 
 - 1.00 g of an unknown substance in 50.0 g of benzene lowered the freezing point by 0.80 K (Kk = 5.12 K kg mol⁻¹). Determine M. What if the substance dimerizes in benzene?
-
 
 
 - S2 — Osmotic pressure and infusions
@@ -675,11 +666,9 @@ $$a = K p^{1/n}$$
 - Calculate Π for 0.15 M NaCl and for 0.30 M glucose at 37 °C. Why is 0.9% NaCl specifically used for infusions?
 
 
-
 - S3 — Split extraction
 
 - Derive the general relation for the fraction of a substance remaining in water after n extractions with volume V/n at a given KD. Calculate it for KD = 5, Vorg = Vwater, n = 1, 2, 4.
-
 
 
 - S4 — The Langmuir isotherm from data
@@ -716,17 +705,14 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - In one sentence: what's the difference between Raoult's law and Henry's law, and where does each apply?
 
 
-
 - 2
 
 - Name one colligative property and say what it depends on, and what it doesn't.
-
 
 
 - 3

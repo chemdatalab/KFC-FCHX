@@ -28,11 +28,9 @@ Karel Berka
 - In a closed vessel at 25 °C, liquid water is in equilibrium with water vapor. What has the same value in both phases?
 
 
-
 - A
 
 - The concentration of water
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - The chemical potential of water
 
 
-
 - C
 
 - The molar entropy of water
-
 
 
 - D
@@ -79,12 +75,10 @@ The next slide explains every option (colors match the voting cards).
 - In a closed vessel at 25 °C, liquid water is in equilibrium with water vapor. What has the same value in both phases?
 
 
-
 - A
 
 - The concentration of water
 - WRONG. The concentrations differ by three orders of magnitude (55 mol/dm³ vs ≈ 10⁻³). Equilibrium isn't about equal amounts.
-
 
 
 - B
@@ -93,12 +87,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. μ(l) = μ(g) is the entire condition for phase equilibrium. Everything else differs.
 
 
-
 - C
 
 - The molar entropy of water
 - WRONG. The molar entropy of the vapor is higher by ΔSvap ≈ 119 J K⁻¹ mol⁻¹. That's exactly why ΔG = 0 and not ΔS = 0.
-
 
 
 - D
@@ -128,7 +120,6 @@ CORRECT: B) The chemical potential of water
   - Relation to equilibrium
     - ΔrG° = - RT ln K
 
-- 6
 
 ---
 
@@ -142,7 +133,6 @@ CORRECT: B) The chemical potential of water
   - defined by chemical composition and atomic arrangement
   - as temperature, pressure and composition change, phases can form and disappear, and transform into one another
 
-- 7
 
 ---
 
@@ -155,11 +145,6 @@ CORRECT: B) The chemical potential of water
 ## Chemical potential – the effect of composition
 
 
-
-
-
-
-
 - Chemical work
 
 - Atkins 5.1.1
@@ -168,7 +153,6 @@ CORRECT: B) The chemical potential of water
 - = the potential for chemical work
 
 ---
-
 
 
 - Dependence on pressure
@@ -188,8 +172,6 @@ CORRECT: B) The chemical potential of water
   - in equilibrium and kinetics, what matters is not just the amount of substance, but also its surroundings – non-ideal behavior of solutions
 - Activity coefficient
 - Gases – fugacity (effective pressure)
-
-
 
 
 - Atkins 5.4
@@ -231,10 +213,7 @@ CORRECT: B) The chemical potential of water
 - Equilibrium of temperature
 
 
-
-
 ![](img/05_phase_equilibria/maxwell_demon_static_equilibrium.png)
-
 
 
 - total
@@ -248,6 +227,9 @@ CORRECT: B) The chemical potential of water
 
 ## Dynamic equilibria
 
+<div class="cols">
+<div>
+
 - Chemical equilibria
   - Reversible chemical reactions
 - Physicochemical equilibria
@@ -259,8 +241,13 @@ CORRECT: B) The chemical potential of water
 
 - B
 
+</div>
+<div>
+
 ![](img/05_phase_equilibria/dynamic_equilibrium_precipitation.png)
 
+</div>
+</div>
 
 
 ---
@@ -272,7 +259,7 @@ CORRECT: B) The chemical potential of water
 
 - Conditions for thermodynamic equilibrium
 
-- Closed system [ni], which can do only volume (pV) work (δw = pdV)
+- Closed system [ni], which can do only volume (pV) work (δw = −pdV)
 
 - J. Leitner VŠCHT
 
@@ -310,12 +297,12 @@ CORRECT: B) The chemical potential of water
 
 - v =
 - the number of all intensive variables –
-- – the number of mathematical relations they must satisfy
+- the number of mathematical relations they must satisfy
 
 - Consider a system consisting of F phases, each of which contains N components
-- The number of variables (T, p, xiφ) = 2 + F  (N – 1)
-- The number of equations (equilibrium conditions — equality of the chemical potentials) = N  (F – 1)
-- v = 2 + F  (N – 1) – N  (F – 1) = N – F + 2
+- The number of variables (T, p, xiφ) = 2 + F × (N – 1)
+- The number of equations (equilibrium conditions — equality of the chemical potentials) = N × (F – 1)
+- v = 2 + F × (N – 1) – N × (F – 1) = N – F + 2
 
 - J. Leitner VŠCHT
 
@@ -368,7 +355,6 @@ CORRECT: B) The chemical potential of water
   - C – the number of components
   - P – the number of phases
 
-- 25
 
 <!--
 The basis for the rule (Atkins and de Paula,[2] justification 6.1) is that equilibrium between phases places a constraint on the intensive variables. More rigorously, since the phases are in thermodynamic equilibrium with each other, the chemical potentials of the phases must be equal. The number of equality relationships determines the number of degrees of freedom. For example, if the chemical potentials of a liquid and of its vapour depend on temperature (T) and pressure (p), the equality of chemical potentials will mean that each of those variables will be dependent on the other. Mathematically, the equation μliq(T, p) = μvap(T, p), where μ = chemical potential, defines temperature as a function of pressure or vice versa. (Caution: do not confuse p = pressure with P = number of phases.)
@@ -386,11 +372,9 @@ The rule is valid provided the equilibrium between phases is not influenced by g
 - How many degrees of freedom does the system ice + liquid water + water vapor have?
 
 
-
 - A
 
 - 0
-
 
 
 - B
@@ -398,11 +382,9 @@ The rule is valid provided the equilibrium between phases is not influenced by g
 - 1
 
 
-
 - C
 
 - 2
-
 
 
 - D
@@ -435,12 +417,10 @@ The next slide explains every option (colors match the voting cards).
 - How many degrees of freedom does the system ice + liquid water + water vapor have?
 
 
-
 - A
 
 - 0
 - CORRECT. F = C − P + 2 = 1 − 3 + 2 = 0. The triple point is a single pair (T, p) — nothing can be changed.
-
 
 
 - B
@@ -449,12 +429,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Forgets one phase, or counts only one interface. F = 1 corresponds to two phases (a curve).
 
 
-
 - C
 
 - 2
 - WRONG. F = 2 is a single-phase region of the diagram, where both T and p can be chosen independently.
-
 
 
 - D
@@ -483,9 +461,6 @@ CORRECT: A) 0
 - solid
 
 
-
-
-
 - sublimation
 
 - condensation
@@ -499,11 +474,6 @@ CORRECT: A) 0
 - condensation
 
 
-
-
-
-
-
 - ±DHV
 
 - ±DHT
@@ -513,7 +483,6 @@ CORRECT: A) 0
 - DH [kJ.mol-1] – the heat needed for the phase change – the latent heat (melting, evaporation, sublimation)
 
 
-
 - is always equal to the heat released in the reverse phase change — they differ only in sign
 
 - M. Zgarbová
@@ -521,6 +490,9 @@ CORRECT: A) 0
 ---
 
 ## Gibbs' phase rule for one-component systems
+
+<div class="cols">
+<div>
 
 - F = C – P + 2
   - F – the number of degrees of freedom
@@ -534,7 +506,13 @@ CORRECT: A) 0
 - 3) P = 3 -> F = 0
   - Triple point
 
+</div>
+<div>
+
 ![](img/05_phase_equilibria/phase_diagrams_h2o_co2.png)
+
+</div>
+</div>
 
 ---
 
@@ -546,11 +524,9 @@ CORRECT: A) 0
 - How does the Gibbs energy of pure liquid water change when, at 25 °C, we raise the pressure from 1 to 100 bar?
 
 
-
 - A
 
 - It increases, because (∂G/∂p)T = V > 0
-
 
 
 - B
@@ -558,11 +534,9 @@ CORRECT: A) 0
 - It decreases, because compression stabilizes the system
 
 
-
 - C
 
 - It doesn't change, a liquid is incompressible
-
 
 
 - D
@@ -595,12 +569,10 @@ The next slide explains every option (colors match the voting cards).
 - How does the Gibbs energy of pure liquid water change when, at 25 °C, we raise the pressure from 1 to 100 bar?
 
 
-
 - A
 
 - It increases, because (∂G/∂p)T = V > 0
 - CORRECT. ΔG ≈ Vm Δp = 18·10⁻⁶ · 99·10⁵ ≈ +178 J mol⁻¹. Small, but positive.
-
 
 
 - B
@@ -609,12 +581,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Swaps in mechanical intuition instead: the volume is always positive, so G always increases with pressure.
 
 
-
 - C
 
 - It doesn't change, a liquid is incompressible
 - WRONG. Incompressibility means constant V, not zero V. That's exactly why the relationship is linear.
-
 
 
 - D
@@ -669,11 +639,9 @@ $$\frac{\mathrm{d}\ln p^\circ}{\mathrm{d}T} = \frac{\Delta H_{\mathrm{m}}}{\Delt
 - You want to determine the enthalpy of vaporization from vapor-pressure data by a graphical method. Which graph is a straight line?
 
 
-
 - A
 
 - p vs T
-
 
 
 - B
@@ -681,11 +649,9 @@ $$\frac{\mathrm{d}\ln p^\circ}{\mathrm{d}T} = \frac{\Delta H_{\mathrm{m}}}{\Delt
 - ln p vs T
 
 
-
 - C
 
 - ln p vs 1/T
-
 
 
 - D
@@ -720,12 +686,10 @@ The next slide explains every option (colors match the voting cards).
 - You want to determine the enthalpy of vaporization from vapor-pressure data by a graphical method. Which graph is a straight line?
 
 
-
 - A
 
 - p vs T
 - WRONG. Vapor pressure increases with temperature exponentially, not linearly. That's also why the evaporation curve ends so steeply.
-
 
 
 - B
@@ -734,12 +698,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. A semi-log graph still doesn't give a straight line; the exponent contains 1/T, not T.
 
 
-
 - C
 
 - ln p vs 1/T
 - CORRECT. The integrated Clausius–Clapeyron equation: ln p = −ΔHvap/(RT) + const. Slope = −ΔHvap/R.
-
 
 
 - D
@@ -767,11 +729,9 @@ CORRECT: C) ln p vs 1/T
 - In a pressure cooker, water boils at 120 °C. What is the absolute pressure inside it?
 
 
-
 - A
 
 - 120 kPa
-
 
 
 - B
@@ -779,11 +739,9 @@ CORRECT: C) ln p vs 1/T
 - 150 kPa
 
 
-
 - C
 
 - 200 kPa
-
 
 
 - D
@@ -813,12 +771,10 @@ The next slide explains every option (colors match the voting cards).
 - In a pressure cooker, water boils at 120 °C. What is the absolute pressure inside it?
 
 
-
 - A
 
 - 120 kPa
 - WRONG. Too low. 120 kPa corresponds to a boiling point of only ≈ 105 °C. For 120 °C you need roughly twice atmospheric pressure.
-
 
 
 - B
@@ -827,12 +783,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Closer, but still too low: at 150 kPa water boils at ≈ 111 °C.
 
 
-
 - C
 
 - 200 kPa
 - CORRECT. Clausius–Clapeyron gives p ≈ 197 kPa, i.e. about 2 bar absolute (roughly 1 bar gauge).
-
 
 
 - D
@@ -889,6 +843,9 @@ Graphs for both p and T — not by hand!
 
 ## 2 Fully miscible liquids
 
+<div class="cols">
+<div>
+
 - Gas – Dalton's law p = x1p1o + x2p2o
 - y – gas
 - x – liquid
@@ -900,12 +857,22 @@ Graphs for both p and T — not by hand!
 - 40
 
 <!-- Source: UPOL Physical Chemistry lecture notes (own diagram) -->
+
+</div>
+<div>
+
 ![](img/05_phase_equilibria/s40_img18.webp)
+
+</div>
+</div>
 
 ---
 
 ## Partially miscible
 
+
+<div class="cols">
+<div>
 
 - 20.10.2026
 
@@ -913,7 +880,13 @@ Graphs for both p and T — not by hand!
 
 - 41
 
+</div>
+<div>
+
 ![](img/05_phase_equilibria/binary_solid_liquid_diagrams.png)
+
+</div>
+</div>
 
 ---
 
@@ -925,11 +898,9 @@ Graphs for both p and T — not by hand!
 - Four groups, four tasks working with phase diagrams and data. The diagrams stay on the board — when presenting, point things out on them rather than just reading off the result.
 
 
-
 - S1 — ΔHvap from vapor pressure
 
 - Vapor pressure of water: 2.34 kPa at 20 °C, 19.93 kPa at 60 °C. Calculate ΔHvap and compare it with the tabulated value of 40.7 kJ/mol. Explain the difference.
-
 
 
 - S2 — The lever rule
@@ -937,11 +908,9 @@ Graphs for both p and T — not by hand!
 - A benzene/toluene mixture with an overall x(benzene) = 0.40. At a given temperature, liquid x = 0.30 and vapor y = 0.60 coexist. What is the ratio n(l)/n(g)? How many theoretical distillation stages do you need to reach 99% benzene?
 
 
-
 - S3 — Azeotrope
 
 - Ethanol/water forms an azeotrope at 95.6 wt% ethanol at 78.2 °C. Draw the T–x–y diagram, mark the azeotrope, and explain why distillation won't give you absolute ethanol. Propose two solutions.
-
 
 
 - S4 — The phase rule in practice
@@ -976,17 +945,14 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Four groups, four tasks working with phase diagrams and data. The diagrams stay on the board — when presenting, point things out on them rather than just reading off the result. (2/2)
 
 
-
 - S1 — ΔHvap from vapor pressure
 
 - ΔH = R ln(p₂/p₁)/(1/T₁ − 1/T₂) = 8.314·2.142/4.095·10⁻⁴ = 43.5 kJ/mol. The tabulated value holds at 100 °C; ΔHvap decreases with temperature and is zero at the critical point. So what you found is an average over the 20–60 °C interval.
 
 
-
 - S2 — The lever rule
 
 - n(l)/n(g) = (0.60 − 0.40)/(0.40 − 0.30) = 2. Distillation stages: each step increases the enrichment according to the relative volatility α ≈ 2.4; going from 0.4 to 0.99 needs ≈ 5–6 stages (the Fenske equation). That's why columns are used, not simple distillation.
-
 
 
 - S3 — Azeotrope
@@ -998,7 +964,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 -->
 
 ---
-
 
 
 - S4 — The phase rule in practice
@@ -1020,17 +985,14 @@ Continuation of the group tasks — the full solutions and organizational notes 
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - Write down the condition for phase equilibrium as a symbol, and in one sentence in words.
 
 
-
 - 2
 
 - How many degrees of freedom does a saturated sugar solution with crystals and vapor have? Show the calculation.
-
 
 
 - 3

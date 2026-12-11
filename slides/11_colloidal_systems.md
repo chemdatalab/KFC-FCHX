@@ -28,11 +28,9 @@ Karel Berka
 - Why is the sky blue and the sunset red?
 
 
-
 - A
 
 - Air molecules absorb red light
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - Scattering grows as 1/λ⁴, blue scatters the most; at sunset the longer path removes the blue
 
 
-
 - C
 
 - Water vapor refracts light like a prism
-
 
 
 - D
@@ -79,19 +75,16 @@ The next slide explains every option (colors match the voting cards).
 - Why is the sky blue and the sunset red?
 
 
-
 - A
 
 - Air molecules absorb red light
 - WRONG. Absorption would color the sky a fixed hue regardless of viewing direction. Scattering, on the other hand, also explains why the sun itself looks yellow.
 
 
-
 - B
 
 - Scattering grows as 1/λ⁴, blue scatters the most; at sunset the longer path removes the blue
 - CORRECT. Rayleigh: I ∝ 1/λ⁴, so (650/450)⁴ = 4.4 times more for blue. At sunset the optical path is 10–40 times longer, and the blue is scattered out of the line of sight.
-
 
 
 - C
@@ -113,7 +106,6 @@ CORRECT: B) Scattering grows as 1/λ⁴, blue scatters the most; at sunset the l
 - 2/2
 
 - Why is the sky blue and the sunset red?
-
 
 
 - D
@@ -167,7 +159,7 @@ $$k = A e^{-\frac{E_a}{RT}}, \qquad k = \left(\frac{k_B T}{h}\right) e^{-\frac{\
 ## Colloidal dispersions
 
 - For a particle around 1 nm, approximately 30% of the molecules are on the surface
-- – distinctive behavior of surface phenomena (adsorption, kinetics).
+- distinctive behavior of surface phenomena (adsorption, kinetics).
 - Discrete arrangement of electronic levels (absorption, scattering, luminescence)
 
 | $r$ (m) | $N$ | $V_1$ ($\text{m}^3$) | $V_{\text{total}} = \sum V_1$ ($\text{m}^3$) | $S_1$ ($\text{m}^2$) | $S_{\text{total}} = \sum S_1$ ($\text{m}^2$) |
@@ -250,14 +242,23 @@ $$f_i(\ln d_i) = \frac{1}{\ln\sigma_g\sqrt{2\pi}} \exp\left[-\frac{1}{2}\left(\f
 
 ## Classification of dispersion systems by the structure of the disperse phase
 
+<div class="cols">
+<div>
+
 - Sols
   - systems with the disperse phase in the form of particles
 - Gels
   - systems with a continuous spatial network
 
+</div>
+<div>
+
 ![](img/11_colloidal_systems/gel_structures.png)
 
 ![](img/11_colloidal_systems/agi_double_layer.png)
+
+</div>
+</div>
 
 ---
 
@@ -317,11 +318,9 @@ $$\frac{\pi_1}{\pi_2} = \frac{\nu_1}{\nu_2} = \frac{c / \left(\frac{4}{3}\pi r_1
 - We add 1 M NaCl dropwise to a stable gold sol (ruby red). What happens, and why?
 
 
-
 - A
 
 - Nothing, NaCl doesn't react with colloidal gold
-
 
 
 - B
@@ -329,11 +328,9 @@ $$\frac{\pi_1}{\pi_2} = \frac{\nu_1}{\nu_2} = \frac{c / \left(\frac{4}{3}\pi r_1
 - The sol coagulates, because the electrolyte compresses the electric double layer
 
 
-
 - C
 
 - The sol stabilizes, ions coat the particles
-
 
 
 - D
@@ -368,19 +365,16 @@ The next slide explains every option (colors match the voting cards).
 - We add 1 M NaCl dropwise to a stable gold sol (ruby red). What happens, and why?
 
 
-
 - A
 
 - Nothing, NaCl doesn't react with colloidal gold
 - WRONG. It really doesn't react chemically — and yet it destroys the sol. That's the point: stability here is physical, not chemical.
 
 
-
 - B
 
 - The sol coagulates, because the electrolyte compresses the electric double layer
 - CORRECT. The Debye length falls as 1/√I; the DLVO repulsive barrier drops and the van der Waals attraction wins. The color shifts to blue (aggregates) or gray.
-
 
 
 - C
@@ -402,7 +396,6 @@ CORRECT: B) The sol coagulates, because the electrolyte compresses the electric 
 - 2/2
 
 - We add 1 M NaCl dropwise to a stable gold sol (ruby red). What happens, and why?
-
 
 
 - D
@@ -496,6 +489,9 @@ $$A = -\log\frac{I}{I_0} = \varepsilon c d, \qquad -\log\frac{I}{I_0} = \tau d$$
 
 ## Thermodynamics of colloidal systems – surface tension
 
+<div class="cols">
+<div>
+
 - Units: J m-2 = N m-1
 - Surface tension
   - work needed to transport molecules to the surface of a liquid.
@@ -506,7 +502,13 @@ $$dU = T\,dS - p\,dV + \gamma\,dA, \qquad \gamma = \left(\frac{\partial U}{\part
 
 where $\gamma$ is surface tension.
 
+</div>
+<div>
+
 ![](img/11_colloidal_systems/s25_surface_tension_forces.png)
+
+</div>
+</div>
 
 ---
 
@@ -562,11 +564,9 @@ $$\Delta p = \frac{2\gamma}{r}, \qquad \ln\frac{p_r}{p_\infty} = \frac{2\,V_m(\e
 - Four groups, each with a number to calculate and a question about why it matters.
 
 
-
 - S1 — Why colloids don't sediment
 
 - Calculate the Stokes sedimentation velocity and the time to fall 10 cm for a particle 1 µm and 1 mm in diameter (Δρ = 1000 kg m⁻³, η = 10⁻³ Pa s). Compare with Brownian motion.
-
 
 
 - S2 — DLS: size from diffusion
@@ -574,11 +574,9 @@ $$\Delta p = \frac{2\gamma}{r}, \qquad \ln\frac{p_r}{p_\infty} = \frac{2\,V_m(\e
 - DLS measures D = 4.4·10⁻¹¹ m² s⁻¹ in water at 25 °C. Determine the hydrodynamic radius from the Einstein–Stokes equation. What all does “hydrodynamic” mean here?
 
 
-
 - S3 — Mayonnaise
 
 - Mayonnaise is an oil-in-water emulsion, ≈ 75% oil. Propose what stabilizes it and why it breaks if you pour in the oil too fast. How does HLB relate to the type of emulsion?
-
 
 
 - S4 — How a sequoia pulls water up 100 m
@@ -626,11 +624,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - We add a surfactant to water. Above the critical micelle concentration (CMC), adding more:
 
 
-
 - A
 
 - keeps lowering the surface tension, linearly
-
 
 
 - B
@@ -638,11 +634,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - forms micelles; the surface tension barely changes anymore
 
 
-
 - C
 
 - raises the surface tension back up
-
 
 
 - D
@@ -677,19 +671,16 @@ The next slide explains every option (colors match the voting cards).
 - We add a surfactant to water. Above the critical micelle concentration (CMC), adding more:
 
 
-
 - A
 
 - keeps lowering the surface tension, linearly
 - WRONG. True below the CMC, not above it. The surface is already occupied, and new molecules have nowhere left to go on it.
 
 
-
 - B
 
 - forms micelles; the surface tension barely changes anymore
 - CORRECT. Above the CMC the monomer concentration stays almost constant, and the excess goes into micelles. Hence the characteristic kink in the σ vs log c plot — and that's how the CMC is measured.
-
 
 
 - C
@@ -711,7 +702,6 @@ CORRECT: B) forms micelles; the surface tension barely changes anymore
 - 2/2
 
 - We add a surfactant to water. Above the critical micelle concentration (CMC), adding more:
-
 
 
 - D
@@ -773,11 +763,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - We add a drop of dye to milk, then a drop of dish soap. What happens to the dye?
 
 
-
 - A
 
 - Nothing, dish soap is just soap
-
 
 
 - B
@@ -785,11 +773,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - The dye shoots away from the point of contact
 
 
-
 - C
 
 - The dye is pulled toward the soap
-
 
 
 - D
@@ -819,12 +805,10 @@ The next slide explains every option (colors match the voting cards).
 - We add a drop of dye to milk, then a drop of dish soap. What happens to the dye?
 
 
-
 - A
 
 - Nothing, dish soap is just soap
 - WRONG. Detergent is not “just soap” but a surfactant: it locally lowers the surface tension from ≈ 0.05 to 0.03 N/m, and that sets the liquid in motion.
-
 
 
 - B
@@ -833,12 +817,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Marangoni flow drives liquid from low σ (at the detergent) toward high σ and carries the dye along.
 
 
-
 - C
 
 - The dye is pulled toward the soap
 - WRONG. Reversed. The flow runs from the region of low σ, i.e. away from the detergent, not toward it.
-
 
 
 - D
@@ -943,17 +925,14 @@ Continuation of the bridge — the commentary and the question for the class are
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - Write down three relations that kept recurring for you in this course.
 
 
-
 - 2
 
 - Pick one question from the SZZ syllabus and write which relation you'd start deriving it from.
-
 
 
 - 3

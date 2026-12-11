@@ -28,11 +28,9 @@ Karel Berka
 - Which of these processes is spontaneous at 25 °C, yet has ΔS(system) < 0?
 
 
-
 - A
 
 - Ice melting at 25 °C
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - Water vapor condensing on a cold window
 
 
-
 - C
 
 - NaCl dissolving in water
-
 
 
 - D
@@ -79,12 +75,10 @@ The next slide explains every option (colors match the voting cards).
 - Which of these processes is spontaneous at 25 °C, yet has ΔS(system) < 0?
 
 
-
 - A
 
 - Ice melting at 25 °C
 - WRONG. Melting increases the system's entropy (ice → water). Correctly spontaneous, but it doesn't meet the second condition.
-
 
 
 - B
@@ -93,12 +87,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Vapor → liquid, the system becomes more ordered (ΔS < 0), but the heat released raises the surroundings' ΔS by more. The total balance is positive.
 
 
-
 - C
 
 - NaCl dissolving in water
 - WRONG. Dissolving NaCl increases entropy (lattice → free ions), even though hydration partly pulls it back down.
-
 
 
 - D
@@ -146,7 +138,6 @@ CORRECT: B) Water vapor condensing on a cold window
 
 ## The degree of order decreases with time
 
-- 7
 
 ---
 
@@ -183,7 +174,6 @@ $$\Delta S_{\mathrm{irrev}} > 0, \qquad \Delta S_{\mathrm{rev}} = 0$$
 
 $$\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$$
 
-- 9
 
 ---
 
@@ -195,7 +185,6 @@ $$\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$$
 
 ## Definition of the Third Law of Thermodynamics
 
-- 11
 
 ---
 
@@ -210,26 +199,34 @@ $$\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$$
 | Benzene | 173 |  |  |
 | Water | 70 |  |  |
 
-- 12
 
 ---
 
 ## Low temperatures – how to get there?
+
+<div class="cols">
+<div>
 
 - 200 K – Evaporative cooling, salting-out…
 - 4 K – The Joule–Thomson effect
   - expansion of gases into vacuum through a porous barrier
   - T(K) = 4 (He), 32 (H2), 126 (N2), 154 (O2)
 - 1 K – Evaporation of liquid He
-- 150 K – Laser cooling – Using the Doppler effect
+- 150 μK – Laser cooling – Using the Doppler effect
 - 20 nK – adiabatic demagnetization of e⁻ and nuclei
   - paramag. materials – unpaired. e⁻ are, without a magnetic field (B), randomly oriented; in B they align ► repeated application of B ► ↓S
 - 100 pK – Nuclear adiabatic demagnetization
 
 <!-- Source: original course schematic -->
+
+</div>
+<div>
+
 ![](img/04_thermodynamics_ii_iii/s13_img11.png)
 
-- 13
+</div>
+</div>
+
 
 ---
 
@@ -241,11 +238,6 @@ $$\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$$
 - Total enthalpy is conserved
 
 ![](img/04_thermodynamics_ii_iii/joule_thomson_liquefaction.png)
-
-
-
-
-
 
 
 - enthalpy
@@ -268,14 +260,22 @@ $$\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$$
 
 ## Zone refining
 
+<div class="cols">
+<div>
+
 - Impurities concentrate in the liquid
 - the material is purer after passing through the zone
 - Purification of Si to 1 ppb purity, 10-9
   - Computers, photovoltaics
 
+</div>
+<div>
+
 ![](img/04_thermodynamics_ii_iii/zone_refining.png)
 
-- 16
+</div>
+</div>
+
 
 ---
 
@@ -316,11 +316,10 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 | A = U - TS | G = H - TS |
 | dA = dU - (TdS + SdT) = = (dQ + dW) – TdS – SdT = = (TdS – pdV + dW*) – TdS – SdT = = -pdV + dW* – SdT | dG = dH - (TdS + SdT) = = (dU + pdV + dW) – TdS – SdT = = TdS – pdV + pdV + dW* – TdS – SdT = = dW* – SdT |
 | At constant T: dA = -pdV + dW* = dW | At constant T: dG = dW* |
-| A (Arbeit)  max. work | G  max. non-pV work |
+| A (Arbeit) → max. work | G → max. non-pV work |
 
 - dW* – non-pV work
 
-- 20
 
 ---
 
@@ -328,18 +327,6 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 
 | Internal energy adiabatic-isochoric process | Enthalpy adiabatic-isobaric process | Helmholtz energy isothermal-isochoric process | Gibbs energy isothermal-isobaric process |
 | --- | --- | --- | --- |
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 - non-pV work, e.g.
@@ -352,22 +339,11 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 ## Differentials of the thermodynamic potentials
 
 
-
-
-
 - Atkins 3.2.1
 
 ---
 
 ## Maxwell relations
-
-
-
-
-
-
-
-
 
 
 - Atkins 3.3.2.1
@@ -388,8 +364,8 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 
 ## Maxwell relations
 
-![](img/04_thermodynamics_ii_iii/maxwell_cyclic_relations_tree.png)
-
+<div class="cols">
+<div>
 
 - Maxwell relations
 
@@ -402,6 +378,14 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 
 - Atkins 3.3.2.1
 
+</div>
+<div>
+
+![](img/04_thermodynamics_ii_iii/maxwell_cyclic_relations_tree.png)
+
+</div>
+</div>
+
 ---
 
 ## Significance of the Gibbs energy
@@ -411,6 +395,9 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 ---
 
 ## Significance of the Gibbs energy
+
+<div class="cols">
+<div>
 
 - G = H – TS
 - (T,p = const) ΔG = ΔH - TΔS
@@ -422,7 +409,13 @@ $$\mathrm{d}y = \frac{\partial y}{\partial x_1}\mathrm{d}x_1 + \cdots + \frac{\p
 - ΔrG < 0 endoergic reaction
 - ΔrG > 0 exergic reaction
 
+</div>
+<div>
+
 ![](img/04_thermodynamics_ii_iii/gibbs_extent_equilibrium.png)
+
+</div>
+</div>
 
 <!--
 OBRAZEK
@@ -442,11 +435,9 @@ OBRAZEK
 - A reaction has ΔH > 0 and ΔS > 0 (both roughly temperature-independent). When is it spontaneous?
 
 
-
 - A
 
 - Never
-
 
 
 - B
@@ -454,11 +445,9 @@ OBRAZEK
 - Always
 
 
-
 - C
 
 - Above the temperature T = ΔH/ΔS
-
 
 
 - D
@@ -491,12 +480,10 @@ The next slide explains every option (colors match the voting cards).
 - A reaction has ΔH > 0 and ΔS > 0 (both roughly temperature-independent). When is it spontaneous?
 
 
-
 - A
 
 - Never
 - WRONG. Stays with 'endothermic = non-spontaneous'. That only holds at low temperatures.
-
 
 
 - B
@@ -505,12 +492,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Stays with 'ΔS > 0 = spontaneous'. The entropy term first has to outgrow the enthalpy term.
 
 
-
 - C
 
 - Above the temperature T = ΔH/ΔS
 - CORRECT. ΔG = ΔH − TΔS is a decreasing straight line in T; it crosses zero at T* = ΔH/ΔS.
-
 
 
 - D
@@ -532,7 +517,7 @@ CORRECT: C) Above the temperature T = ΔH/ΔS
 
 ## Applications of the Gibbs energy
 
-- HF + HF  (HF)2
+- HF + HF → (HF)2
 - Energetically, the dimer (H⋯F) is more favorable
 - Entropically, separate molecules are more favorable
 
@@ -549,7 +534,7 @@ CORRECT: C) Above the temperature T = ΔH/ΔS
 
 ## The Gibbs energy and equilibrium
 
-- A + B  C + D
+- A + B → C + D
 - μA = μ°A + RT ln aA
 - GA = G°A + RT ln [A]
 - ΔrG = ΔrG° + RT ln K
@@ -641,11 +626,9 @@ We should note that hydrophobicity (exclusion of the solute from solvent) act in
 - You stretch a rubber band and hold it to your lip. What do you feel, and what happens when you release it?
 
 
-
 - A
 
 - It warms on stretching, cools on release
-
 
 
 - B
@@ -653,11 +636,9 @@ We should note that hydrophobicity (exclusion of the solute from solvent) act in
 - It cools on stretching, warms on release
 
 
-
 - C
 
 - The temperature doesn't change, rubber is elastic
-
 
 
 - D
@@ -687,12 +668,10 @@ The next slide explains every option (colors match the voting cards).
 - You stretch a rubber band and hold it to your lip. What do you feel, and what happens when you release it?
 
 
-
 - A
 
 - It warms on stretching, cools on release
 - CORRECT. Stretching straightens the tangled polymer chains (ΔS < 0); under adiabatic conditions this shows up as heating, and on release the rubber cools.
-
 
 
 - B
@@ -701,12 +680,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Wrong sign. That is how a metal spring would respond, since its elasticity is energetic. Rubber is entropically elastic and behaves the opposite way.
 
 
-
 - C
 
 - The temperature doesn't change, rubber is elastic
 - WRONG. Elastic does not mean the temperature stays constant. On fast stretching the work changes the internal energy, hence the temperature — your lips can feel the difference.
-
 
 
 - D
@@ -762,12 +739,6 @@ CORRECT: A) It warms on stretching, cools on release
 ## Thermodynamic systems
 
 
-
-
-
-
-
-
 - energy
 
 - matter
@@ -815,13 +786,22 @@ CORRECT: A) It warms on stretching, cools on release
 
 ## Distribution of molecular states
 
+<div class="cols">
+<div>
+
 - How is energy distributed among the individual molecules?
   - an isolated system – N molecules, total energy (E) constant
   - we can track the population of states – the average number of molecules found in a given state – ni molecules in a state with discrete energies ei
   - at a given moment N0 molecules are in a state with energy e0, N1 molecules are in a state with energy e1, etc.
   - the set of populations {N0,N1,…} determines the instantaneous configuration of the system
 
+</div>
+<div>
+
 ![](img/04_thermodynamics_ii_iii/microstates_multiplicity.png)
+
+</div>
+</div>
 
 ---
 
@@ -869,11 +849,9 @@ CORRECT: A) It warms on stretching, cools on release
 - At 298 K, RT = 2.48 kJ mol⁻¹. Which of these levels is appreciably occupied at room temperature?
 
 
-
 - A
 
 - An electronically excited state, Δε = 300 kJ mol⁻¹
-
 
 
 - B
@@ -881,11 +859,9 @@ CORRECT: A) It warms on stretching, cools on release
 - A vibrational level, Δε = 25 kJ mol⁻¹
 
 
-
 - C
 
 - A rotational level, Δε = 1 kJ mol⁻¹
-
 
 
 - D
@@ -920,12 +896,10 @@ The next slide explains every option (colors match the voting cards).
 - At 298 K, RT = 2.48 kJ mol⁻¹. Which of these levels is appreciably occupied at room temperature?
 
 
-
 - A
 
 - An electronically excited state, Δε = 300 kJ mol⁻¹
 - WRONG. 300/RT ≈ 121, so exp(−121) ≈ 10⁻⁵³. Electronic states are completely frozen out at room temperature — that's why substances don't glow on their own and you have to irradiate them.
-
 
 
 - B
@@ -934,12 +908,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. 25/RT ≈ 10, a ratio of 4·10⁻⁵. Vibrations are almost frozen out, and that's exactly why a diatomic gas has Cv,m ≈ 5/2 R and not 7/2 R, as equipartition would want.
 
 
-
 - C
 
 - A rotational level, Δε = 1 kJ mol⁻¹
 - CORRECT. 1/RT ≈ 0.40, a ratio of exp(−0.40) = 0.67 — both levels are occupied comparably. Rotations therefore contribute fully to the heat capacity.
-
 
 
 - D
@@ -967,9 +939,9 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
 
 | process | ΔE | Ni/Nj |
 | --- | --- | --- |
-| Excitation | ~3eV (300 kJ/mol) | 298 K  e-120 (10-53) 10000 K  1/100 |
-| Vibration | ~10 kJ/mol | 298 K  1/60 |
-| Rotation | even smaller | 298 K  a great deal |
+| Excitation | ~3eV (300 kJ/mol) | 298 K → e-120 (10-53) 10000 K → 1/100 |
+| Vibration | ~10 kJ/mol | 298 K → 1/60 |
+| Rotation | even smaller | 298 K → a great deal |
 
 ---
 
@@ -1009,13 +981,9 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
   - Rotational
 
 
-
-
-
 - Energy
 
 ![](img/04_thermodynamics_ii_iii/molecular_energy_levels.png)
-
 
 
 - Atkins 15.1
@@ -1036,9 +1004,7 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
 - Number of microstates with energy εi
 
 
-
 - Atkins 15.2.1
-
 
 
 ---
@@ -1049,7 +1015,7 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
 - S – entropy [kcal/mol·K]
 - Microcanonical ensemble, an isolated system
   - The total energy is constant
-  - The system tends toward maximum entropy, i.e. maximum microstates  the most probable state
+  - The system tends toward maximum entropy, i.e. maximum microstates ⇔ the most probable state
 - Generalization for a canonical ensemble
   - sum over the energy levels, pi – probability of occupation of the i-th level
   - Boltzmann constant,
@@ -1058,18 +1024,11 @@ CORRECT: C) A rotational level, Δε = 1 kJ mol⁻¹
 $$S = k_{\mathrm{B}} \ln W \qquad (\text{Boltzmann's gravestone: } S = k \log W)$$
 
 
-
 - Atkins 15.2.2
 
 ---
 
 ## Entropy
-
-
-
-
-
-
 
 
 - Atkins 15.2.2
@@ -1086,13 +1045,6 @@ $$\mathrm{H_2(g)} \longrightarrow 2\,\mathrm{H(g)} \qquad D = 435.9\text{ kJ mol
 - probability of a microstate
 
 - probability of a macrostate
-
-
-
-
-
-
-
 
 
 - Helmholtz energy
@@ -1116,12 +1068,7 @@ $$\mathrm{H_2(g)} \longrightarrow 2\,\mathrm{H(g)} \qquad D = 435.9\text{ kJ mol
 - Entropy
 
 
-
-
 - Helmholtz energy
-
-
-
 
 
 ---
@@ -1132,11 +1079,9 @@ $$\mathrm{H_2(g)} \longrightarrow 2\,\mathrm{H(g)} \qquad D = 435.9\text{ kJ mol
 - 7 min work + 4 min presentations
 
 
-
 - S1 — Microstates by pencil and paper
 
 - Four distinguishable particles, levels 0, ε, 2ε, … The total energy is 2ε. List all possible configurations, calculate the weight W = N!/(n₀! n₁! …) for each, and say which is most probable and why.
-
 
 
 - S2 — What's frozen out and what isn't
@@ -1146,11 +1091,9 @@ $$\mathrm{H_2(g)} \longrightarrow 2\,\mathrm{H(g)} \qquad D = 435.9\text{ kJ mol
 - Set up the groups beforehand. Each group writes its working on the board, not just the result — the final oral exam asks specifically about the working.
 
 
-
 - S3 — Why NMR is so insensitive
 
 - A proton in an 11.7 T field has a transition frequency of 500 MHz, i.e. Δε = hν. Calculate n₁/n₀ at 298 K and determine how many nuclei out of a million make up the excess in the lower level. How would this change in a 23.5 T field?
-
 
 
 - S4 — A two-level system from zero to infinity
@@ -1202,7 +1145,6 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
   - dF = dU – TdS
   - Relation to equilibrium and entropy
 
-- 62
 
 ---
 
@@ -1231,17 +1173,14 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - Write down what the inversion temperature ΔH/ΔS is, and give one example from today's lecture.
 
 
-
 - 2
 
 - In one sentence: why isn't the system's entropy enough as a criterion for spontaneity?
-
 
 
 - 3
@@ -1270,11 +1209,6 @@ For next time: FCHX-05 slides 15–24 (the condition for phase equilibrium, Gibb
 ## Chemical potential – the effect of composition
 
 
-
-
-
-
-
 - Chemical work
 
 - Atkins 5.1.1
@@ -1283,8 +1217,6 @@ For next time: FCHX-05 slides 15–24 (the condition for phase equilibrium, Gibb
 - = the potential for chemical work
 
 ---
-
-
 
 
 - Dependence on pressure
@@ -1303,8 +1235,6 @@ For next time: FCHX-05 slides 15–24 (the condition for phase equilibrium, Gibb
   - in equilibrium and kinetics, what matters is not only the amount of substance but also its surroundings – the non-ideal behavior of solutions
 - Activity coefficient
 - Gases – fugacity (effective pressure)
-
-
 
 
 - Atkins 5.4

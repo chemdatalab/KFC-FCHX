@@ -28,11 +28,9 @@ Karel Berka
 - Does the half-life of a first-order reaction depend on the initial concentration?
 
 
-
 - A
 
 - Yes, it increases with [A]₀
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - No, it's constant for a given reaction and temperature
 
 
-
 - C
 
 - Yes, but only for pseudo-first order
-
 
 
 - D
@@ -79,19 +75,16 @@ The next slide explains every option (colors match the voting cards).
 - Does the half-life of a first-order reaction depend on the initial concentration?
 
 
-
 - A
 
 - Yes, it increases with [A]₀
 - WRONG. Carries over intuition from zero and second order, where t½ really does depend on [A]₀.
 
 
-
 - B
 
 - No, it's constant for a given reaction and temperature
 - CORRECT. t½ = ln2/k. It's exactly this independence that makes radioactive decay a usable clock.
-
 
 
 - C
@@ -113,7 +106,6 @@ CORRECT: B) No, it's constant for a given reaction and temperature
 - 2/2
 
 - Does the half-life of a first-order reaction depend on the initial concentration?
-
 
 
 - D
@@ -382,7 +374,6 @@ $$\int_0^x \frac{dx}{(c_{A0} - x)(c_{B0} - x)} = \int_0^t k\,dt \implies \frac{1
 
 - KFC/KFCH – kinetics
 
-- 17
 
 ---
 
@@ -430,11 +421,9 @@ $$\frac{dc_P}{dt} = k'\,c_A^{a'}$$
 - A reaction has EA = 50 kJ mol⁻¹. By what factor does it speed up when the temperature is raised from 25 to 35 °C?
 
 
-
 - A
 
 - 1.03×
-
 
 
 - B
@@ -442,11 +431,9 @@ $$\frac{dc_P}{dt} = k'\,c_A^{a'}$$
 - 1.9×
 
 
-
 - C
 
 - 10×
-
 
 
 - D
@@ -481,19 +468,16 @@ The next slide explains every option (colors match the voting cards).
 - A reaction has EA = 50 kJ mol⁻¹. By what factor does it speed up when the temperature is raised from 25 to 35 °C?
 
 
-
 - A
 
 - 1.03×
 - WRONG. Computes the ratio of absolute temperatures (308/298 = 1.03) instead of the exponential. The most common mistake.
 
 
-
 - B
 
 - 1.9×
 - CORRECT. ln(k₂/k₁) = (50000/8.314)(1/298.15 − 1/308.15) = 0.655 → 1.93. This is where the empirical “doubles every 10 degrees” rule comes from.
-
 
 
 - C
@@ -517,7 +501,6 @@ CORRECT: B) 1.9×
 - A reaction has EA = 50 kJ mol⁻¹. By what factor does it speed up when the temperature is raised from 25 to 35 °C?
 
 
-
 - D
 
 - 50×
@@ -535,6 +518,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 ## Reaction mechanism
 
+<div class="cols">
+<div>
+
 - A sequence of elementary reaction steps
 
 - 26.11.2024
@@ -543,7 +529,13 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 20
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/mechanism_no_o2.png)
+
+</div>
+</div>
 
 ---
 
@@ -567,6 +559,9 @@ $$\mathrm{A} \xrightarrow{k_1} \mathrm{B} \xrightarrow{k_2} \mathrm{C} \qquad \f
 ## Parallel reactions
 
 
+<div class="cols">
+<div>
+
 - 26.11.2024
 
 - KFC/KFCH – kinetics
@@ -575,12 +570,21 @@ $$\mathrm{A} \xrightarrow{k_1} \mathrm{B} \xrightarrow{k_2} \mathrm{C} \qquad \f
 
 $$\mathrm{A} \xrightarrow{k_1} \mathrm{B}, \quad \mathrm{A} \xrightarrow{k_2} \mathrm{C} \qquad \frac{dc_A}{dt} = -k_1 c_A - k_2 c_A, \quad \frac{dc_B}{dt} = k_1 c_A, \quad \frac{dc_C}{dt} = k_2 c_A$$
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/parallel_reactions_plot.png)
+
+</div>
+</div>
 
 ---
 
 ## Reversible parallel reactions
 
+
+<div class="cols">
+<div>
 
 - 26.11.2024
 
@@ -590,7 +594,13 @@ $$\mathrm{A} \xrightarrow{k_1} \mathrm{B}, \quad \mathrm{A} \xrightarrow{k_2} \m
 
 $$\mathrm{B} \underset{k_1}{\overset{k_{-1}}{\rightleftharpoons}} \mathrm{A} \underset{k_{-2}}{\overset{k_2}{\rightleftharpoons}} \mathrm{C} \qquad \frac{dc_A}{dt} = -(k_1 + k_2)c_A + k_{-1}c_B + k_{-2}c_C, \quad \frac{dc_B}{dt} = k_1 c_A - k_{-1}c_B, \quad \frac{dc_C}{dt} = k_2 c_A - k_{-2}c_C$$
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/reversible_parallel_plot.png)
+
+</div>
+</div>
 
 ---
 
@@ -623,11 +633,9 @@ $$\mathrm{B} \underset{k_1}{\overset{k_{-1}}{\rightleftharpoons}} \mathrm{A} \un
 - A catalyst added to an equilibrium reaction changes:
 
 
-
 - A
 
 - ΔrG°, and therefore the equilibrium composition
-
 
 
 - B
@@ -635,11 +643,9 @@ $$\mathrm{B} \underset{k_1}{\overset{k_{-1}}{\rightleftharpoons}} \mathrm{A} \un
 - the equilibrium constant K
 
 
-
 - C
 
 - the activation energy, and therefore the rate of both directions equally
-
 
 
 - D
@@ -674,19 +680,16 @@ The next slide explains every option (colors match the voting cards).
 - A catalyst added to an equilibrium reaction changes:
 
 
-
 - A
 
 - ΔrG°, and therefore the equilibrium composition
 - WRONG. ΔrG° is the difference between the states of the reactants and products. A catalyst changes the path between them, not their energy.
 
 
-
 - B
 
 - the equilibrium constant K
 - WRONG. If a catalyst changed K, you could build a perpetual-motion machine out of it: two catalysts with different K and a cycle between them.
-
 
 
 - C
@@ -708,7 +711,6 @@ CORRECT: C) the activation energy, and therefore the rate of both directions equ
 - 2/2
 
 - A catalyst added to an equilibrium reaction changes:
-
 
 
 - D
@@ -734,11 +736,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - Four groups work with real kinetic data. Each group must explain how it checked that it used the right model. (1/2)
 
 
-
 - S1 — Order of reaction from data
 
 - Data: t [min] = 0, 5, 10, 20, 30; [A] [mol/dm³] = 1.00; 0.607; 0.368; 0.135; 0.050. Determine the order and k. Show how you ruled out the other orders.
-
 
 
 - S2 — Radiocarbon dating
@@ -775,11 +775,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Four groups work with real kinetic data. Each group must explain how it checked that it used the right model. (2/2)
 
 
-
 - S3 — Lineweaver–Burk
 
 - Enzyme: [S] [mM] = 0.10; 0.25; 0.50; 1.00; 2.00; 5.00 and v [µmol/min] = 16.7; 33.3; 50.0; 66.7; 80.0; 90.9. Determine Vmax and Km. What does Km mean physically?
-
 
 
 - S4 — Fridge and freezer
@@ -797,7 +795,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 ## Briggs–Rauscher oscillating reaction
 
 - https://en.wikipedia.org/wiki/Briggs%E2%80%93Rauscher_reaction
-
 
 
 ![](img/10_chemical_kinetics/s37_iodine_clock_schematic.png)
@@ -859,11 +856,13 @@ $$\begin{aligned}
 
 - KFC/KFCH – kinetics
 
-- 28
 
 ---
 
 ## Catalysis
+
+<div class="cols">
+<div>
 
 - 26.11.2024
 
@@ -871,7 +870,13 @@ $$\begin{aligned}
 
 - IUPAC: Catalyst is a substance that increases the rate of a reaction without modifying the overall standard Gibbs energy change in the reaction; the process is called catalysis. The catalyst is both a reactant and product of the reaction.
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/catalysis_energy_profile.png)
+
+</div>
+</div>
 
 ---
 
@@ -916,6 +921,9 @@ $$\begin{aligned}
 
 ## Enzymatic catalysis
 
+<div class="cols">
+<div>
+
 - Catalysis by proteins
   - Protein
   - Cofactor – a non-protein group in the active site e.g. heme or NADP/NADPH+
@@ -926,7 +934,13 @@ $$\begin{aligned}
 
 - 32
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/enzyme_induced_fit.png)
+
+</div>
+</div>
 
 ---
 
@@ -967,7 +981,6 @@ $$\text{Quasi-steady-state approximation: } k_{\text{in}}[\mathrm{E}][\mathrm{S}
 
 - KFC/KFCH – kinetics
 
-- 34
 
 ---
 
@@ -979,11 +992,9 @@ $$\text{Quasi-steady-state approximation: } k_{\text{in}}[\mathrm{E}][\mathrm{S}
 - The reaction A → B has ΔrG° = −50 kJ mol⁻¹, and yet it doesn't run at room temperature. What explains this?
 
 
-
 - A
 
 - The ΔrG° calculation must be wrong — a reaction that favorable has to run
-
 
 
 - B
@@ -991,11 +1002,9 @@ $$\text{Quasi-steady-state approximation: } k_{\text{in}}[\mathrm{E}][\mathrm{S}
 - The activation barrier is so high that the rate is unobservably slow
 
 
-
 - C
 
 - The reaction is non-spontaneous, because spontaneity is decided by ΔrH, not ΔrG°
-
 
 
 - D
@@ -1030,19 +1039,16 @@ The next slide explains every option (colors match the voting cards).
 - The reaction A → B has ΔrG° = −50 kJ mol⁻¹, and yet it doesn't run at room temperature. What explains this?
 
 
-
 - A
 
 - The ΔrG° calculation must be wrong — a reaction that favorable has to run
 - WRONG. Relies on thermodynamics also predicting the rate. It doesn't — it only says where the system ends up if you wait long enough.
 
 
-
 - B
 
 - The activation barrier is so high that the rate is unobservably slow
 - CORRECT. ΔrG° is the difference between the starting and final states; the rate is set by the peak in between. A mixture of H₂ and O₂ in the room, diamond, nitrogen in the air — these are all the same situation.
-
 
 
 - C
@@ -1066,7 +1072,6 @@ CORRECT: B) The activation barrier is so high that the rate is unobservably slow
 - The reaction A → B has ΔrG° = −50 kJ mol⁻¹, and yet it doesn't run at room temperature. What explains this?
 
 
-
 - D
 
 - There's no catalyst, and without one the reaction is thermodynamically unfavorable
@@ -1084,6 +1089,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 ## Measuring reaction kinetics
 
+<div class="cols">
+<div>
+
 - Monitoring the course of the reaction
   - Slow and very slow reactions
 - Measuring a signal
@@ -1100,11 +1108,20 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 35
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/reaction_progress_beakers.png)
+
+</div>
+</div>
 
 ---
 
 ## Measuring reaction kinetics
+
+<div class="cols">
+<div>
 
 - quenched reaction – a method of stopping the reaction – simpler measurement – suitable for very slow reactions
 - Stopping the reaction – adding an inhibitor – freezing
@@ -1115,11 +1132,20 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 36
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/continuous_vs_quenched.png)
+
+</div>
+</div>
 
 ---
 
 ## Measuring reaction kinetics
+
+<div class="cols">
+<div>
 
 - Fast and very fast reactions
   - Flow methods
@@ -1131,7 +1157,13 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 37
 
+</div>
+<div>
+
 ![](img/10_chemical_kinetics/flow_vs_stopped_flow.png)
+
+</div>
+</div>
 
 ---
 
@@ -1143,11 +1175,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - Hydrogen peroxide sits in the medicine cabinet for years. Add a drop of KI and in three seconds it's foam. What changed?
 
 
-
 - A
 
 - Adding KI made the reaction thermodynamically favorable
-
 
 
 - B
@@ -1155,11 +1185,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - The activation barrier dropped; the thermodynamics was favorable the whole time
 
 
-
 - C
 
 - KI is a reactant and gets consumed
-
 
 
 - D
@@ -1189,12 +1217,10 @@ The next slide explains every option (colors match the voting cards).
 - Hydrogen peroxide sits in the medicine cabinet for years. Add a drop of KI and in three seconds it's foam. What changed?
 
 
-
 - A
 
 - Adding KI made the reaction thermodynamically favorable
 - WRONG. Thermodynamics did not change: ΔrG° = −206 kJ mol⁻¹ was negative before the KI was added. A catalyst does not affect whether a reaction proceeds, only how fast.
-
 
 
 - B
@@ -1203,12 +1229,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Iodide opened a path with a lower activation barrier (≈ 75 → 57 kJ mol⁻¹); the thermodynamics were favorable all along.
 
 
-
 - C
 
 - KI is a reactant and gets consumed
 - WRONG. I⁻ is regenerated in the reaction (I⁻ → IO⁻ → I⁻), so it is a catalyst, not a reactant. Only H₂O₂ is consumed.
-
 
 
 - D
@@ -1230,7 +1254,6 @@ CORRECT: B) The activation barrier dropped; the thermodynamics was favorable the
 
 - KFC/KFCH – kinetics
 
-- 38
 
 ---
 
@@ -1248,17 +1271,14 @@ CORRECT: B) The activation barrier dropped; the thermodynamics was favorable the
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - Write down how molecularity and the order of a reaction differ, and give an example where they don't match.
 
 
-
 - 2
 
 - In one sentence: why can't a catalyst change the equilibrium constant?
-
 
 
 - 3

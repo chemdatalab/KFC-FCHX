@@ -28,11 +28,9 @@ Karel Berka
 - How much electric charge is needed to deposit 1 mole of metallic copper from a Cu²⁺ solution?
 
 
-
 - A
 
 - 96,485 C
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - 193,000 C
 
 
-
 - C
 
 - 48,240 C
-
 
 
 - D
@@ -77,12 +73,10 @@ The next slide explains every option (colors match the voting cards).
 - How much electric charge is needed to deposit 1 mole of metallic copper from a Cu²⁺ solution?
 
 
-
 - A
 
 - 96,485 C
 - WRONG. Forgets z = 2. This is the charge for 1 mol of electrons, not for 1 mol of Cu²⁺.
-
 
 
 - B
@@ -91,12 +85,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Q = zF = 2·96,485 = 1.93·10⁵ C. For 1 mol of Ag⁺ it would be half that.
 
 
-
 - C
 
 - 48,240 C
 - WRONG. Divides instead of multiplying — F/z instead of zF.
-
 
 
 - D
@@ -118,6 +110,9 @@ CORRECT: B) 193,000 C
 
 ## Review of equilibria
 
+<div class="cols">
+<div>
+
   - Chemical equilibrium
     - The Guldberg–Waage law
     - The van't Hoff reaction isotherm
@@ -131,7 +126,13 @@ CORRECT: B) 193,000 C
 
 - 6
 
+</div>
+<div>
+
 ![](img/08_electrochemistry_bulk/s06_reaction_coordinate.png)
+
+</div>
+</div>
 
 ---
 
@@ -218,9 +219,8 @@ CORRECT: B) 193,000 C
 
 ## Conductivity of electrolyte solutions
 
-![](img/08_electrochemistry_bulk/s13_conductivity_cells.png)
-
-![](img/08_electrochemistry_bulk/s13_conductivity_concentration.png)
+<div class="cols">
+<div>
 
 - conductivity κ = f (T, c, ion type)
 - dependence on T – measured at a defined temperature
@@ -231,9 +231,19 @@ CORRECT: B) 193,000 C
 
 - conductivity κ = 1/ ρ [Ω-1.m-1, S.m-1]
 - conductometry – conductivity cell (calibration – cell constant C)
-- κxRx = κSRS = C
+- κx·Rx = κS·RS = C
 
 - Molar conductivity
+
+</div>
+<div>
+
+![](img/08_electrochemistry_bulk/s13_conductivity_cells.png)
+
+![](img/08_electrochemistry_bulk/s13_conductivity_concentration.png)
+
+</div>
+</div>
 
 ---
 
@@ -254,9 +264,9 @@ CORRECT: B) 193,000 C
 
 | water | conductivity |
 | --- | --- |
-| Olomouc tap water | 0.5 mScm-1 |
-| Demineralized (KFC) | <1 μScm-1 |
-| Deionized KACh | 0.05 μScm-1 |
+| Olomouc tap water | 0.5 mS·cm-1 |
+| Demineralized (KFC) | <1 μS·cm-1 |
+| Deionized KACh | 0.05 μS·cm-1 |
 
 ---
 
@@ -268,11 +278,9 @@ CORRECT: B) 193,000 C
 - We dilute an NaCl solution to half its concentration. What happens to the conductivity κ and to the molar conductivity Λ?
 
 
-
 - A
 
 - Both drop to half
-
 
 
 - B
@@ -280,11 +288,9 @@ CORRECT: B) 193,000 C
 - κ drops to roughly half, Λ increases slightly
 
 
-
 - C
 
 - Both increase
-
 
 
 - D
@@ -319,12 +325,10 @@ The next slide explains every option (colors match the voting cards).
 - We dilute NaCl solution to half. What happens to the conductivity κ and to the molar conductivity Λ?
 
 
-
 - A
 
 - Both drop to half
 - WRONG. Forgets that Λ = κ/c is already divided by concentration. If this were true, Λ would be independent of concentration.
-
 
 
 - B
@@ -333,12 +337,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. κ is per unit volume (fewer carriers → conducts less), Λ is per mole (ions shield each other less → each conducts better). Kohlrausch: Λ = Λ° − K√c.
 
 
-
 - C
 
 - Both increase
 - WRONG. Conductivity certainly doesn't increase on dilution — otherwise distilled water would conduct best.
-
 
 
 - D
@@ -365,6 +367,9 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 
 ## Activity in electrolyte solutions
 
+<div class="cols">
+<div>
+
 - non-ideal behavior of electrolyte solutions – electrostatic interactions between ions
 - correction for non-ideality: activity = corrected concentration
 - ai = γi·ci a± = γ±·c± mean activity
@@ -378,16 +383,25 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 
 - ionic strength
 
+</div>
+<div>
+
 ![](img/08_electrochemistry_bulk/s18_debye_huckel_activity_curves.png)
 
----
-
-## Debye–Hückel theory
-
+</div>
+</div>
 
 ---
 
 ## Debye–Hückel theory
+
+
+---
+
+## Debye–Hückel theory
+
+<div class="cols">
+<div>
 
 - Non-ideal behavior of ionic (electrolyte) solutions
   - Interaction of anions and cations
@@ -398,7 +412,14 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
   - Lowered by shielding
 
 <!-- Source: Wikimedia Commons (CC/PD) -->
+
+</div>
+<div>
+
 ![](img/08_electrochemistry_bulk/s20_img16.png)
+
+</div>
+</div>
 
 ---
 
@@ -455,7 +476,7 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 - where v = 1/c dilution
 
 
-- degree of dissociation 
+- degree of dissociation α
 
 
 ---
@@ -510,7 +531,7 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 - $2\mathrm{S} \rightleftharpoons \mathrm{SH}^+ + \mathrm{S}^-$
 - constant of autoprotolysis (ion product)
 - water, 25ºC
-- Kw = aH3O+aOH- = 1.008·10-14 or pKw = 14 (depends on T!)
+- Kw = aH3O+·aOH- = 1.008·10-14 or pKw = 14 (depends on T!)
 
 
 - The pH acidity scale
@@ -520,7 +541,6 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 - acidity scale of aqueous solutions
 - cannot be determined exactly practical pH scale
 - defined using standards
-
 
 
 ---
@@ -546,11 +566,9 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 - What is the pH of 0.010 M acetic acid? (Ka = 1.8·10⁻⁵)
 
 
-
 - A
 
 - 2.00
-
 
 
 - B
@@ -558,11 +576,9 @@ CORRECT: B) κ drops to roughly half, Λ increases slightly
 - 3.38
 
 
-
 - C
 
 - 4.74
-
 
 
 - D
@@ -595,12 +611,10 @@ The next slide explains every option (colors match the voting cards).
 - What is the pH of 0.010 M acetic acid? (Ka = 1.8·10⁻⁵)
 
 
-
 - A
 
 - 2.00
 - WRONG. Treats it like a strong acid (pH = −log c). That would mean α = 1, but α is only 0.042.
-
 
 
 - B
@@ -609,12 +623,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. [H₃O⁺] ≈ √(Ka·c) = 4.2·10⁻⁴ → pH = 3.38 (still 3.38 even solving the quadratic exactly).
 
 
-
 - C
 
 - 4.74
 - WRONG. That's pKa. The solution would reach that pH if it were half-neutralized — i.e. as a buffer, not as the pure acid.
-
 
 
 - D
@@ -682,7 +694,7 @@ CORRECT: B) 3.38
 
 - salt dissociation: NaHCO3 + H2O → Na+ + HCO3- + H2O
 - hydrolysis: $\mathrm{HCO_3}^- + \mathrm{H_2O} \rightleftharpoons \mathrm{H_2CO_3} + \mathrm{OH}^-$
-- pOH ≈ ½(14 - log 0.1 – 6.37)  4.3 pH  9.7
+- pOH ≈ ½(14 - log 0.1 – 6.37) ≈ 4.3 pH ≈ 9.7
 
 ---
 
@@ -714,7 +726,7 @@ CORRECT: B) 3.38
 
 - salt dissociation: NaHCO3 + H2O → Na+ + HCO3- + H2O
 - hydrolysis: HCO3- + H2O H2CO3 + OH-
-- pOH ≈ ½(14 - log 0.1 – 6.37)  4.3 pH  9.7
+- pOH ≈ ½(14 - log 0.1 – 6.37) ≈ 4.3 pH ≈ 9.7
 
 
 ---
@@ -725,6 +737,9 @@ CORRECT: B) 3.38
 ---
 
 ## Buffers
+
+<div class="cols">
+<div>
 
 - a buffer – a solution of a weak acid (base) and its salt with a strong base (acid),
 - maintaining a constant pH even when a strong acid or base is added
@@ -740,7 +755,13 @@ CORRECT: B) 3.38
 - electrolyte – potentiometric
 - determination of pK’
 
+</div>
+<div>
+
 ![](img/08_electrochemistry_bulk/s40_weak_acid_titration.png)
+
+</div>
+</div>
 
 ---
 
@@ -765,7 +786,7 @@ CORRECT: B) 3.38
 - composition not too far from ½ equiv.
 - universal buffers
 - contain several weak electrolytes
-- – buffer Britton–Robinson
+- buffer Britton–Robinson
 - phosphoric, acetic, and boric acid neutralized with NaOH
 
 - H2PO4-
@@ -790,11 +811,9 @@ CORRECT: B) 3.38
 - We add 1.0 ml of 1.0 M HCl to 100 ml of acetate buffer (0.10 M CH₃COOH + 0.10 M CH₃COONa) and to 100 ml of pure water. By how much does the pH change?
 
 
-
 - A
 
 - In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
-
 
 
 - B
@@ -802,11 +821,9 @@ CORRECT: B) 3.38
 - By about the same amount in the buffer and in water
 
 
-
 - C
 
 - Not at all in the buffer; in water from 7.0 to ≈ 2.0
-
 
 
 - D
@@ -841,12 +858,10 @@ The next slide explains every option (colors match the voting cards).
 - We add 1.0 ml of 1.0 M HCl to 100 ml of acetate buffer (0.10 M CH₃COOH + 0.10 M CH₃COONa) and to 100 ml of pure water. By how much does the pH change?
 
 
-
 - A
 
 - In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 - CORRECT. Buffer: the ratio changes from 1.00 to 0.090/0.110 = 0.818 → pH = 4.74 − 0.087 = 4.65. Water: [H⁺] = 0.0099 M → pH 2.00.
-
 
 
 - B
@@ -855,12 +870,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. The difference is almost a 50-fold change in pH. That's exactly what a buffer is for.
 
 
-
 - C
 
 - Not at all in the buffer; in water from 7.0 to ≈ 2.0
 - WRONG. A buffer isn't absolute — it has a finite capacity. The claim of “not at all” is a common textbook shortcut.
-
 
 
 - D
@@ -891,12 +904,11 @@ CORRECT: A) In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 - e.g. for AgCl: $\mathrm{AgCl(s)} \rightleftharpoons \mathrm{Ag^+(aq)} + \mathrm{Cl^-(aq)}$
 - because at equilibrium the chemical potential of AgCl must be the same in solution and in the undissolved residue:
 - μAgCl(s) = μAg+ + μCl-
-- μ0AgCl(s) = μ0Ag+ + μ0Cl- + RTln(aAg+aCl-)
-- solubility product KS(AgCl) = aAg+aCl-
-- general definition of the solubility product KS = a++a--
-- where + and - are the stoichiometric coefficients from the dissociation of the sparingly soluble compound
-- e.g. for Ca3(PO4)2 is KS = a a
-
+- μ0AgCl(s) = μ0Ag+ + μ0Cl- + RT·ln(aAg+·aCl-)
+- solubility product KS(AgCl) = aAg+·aCl-
+- general definition of the solubility product KS = a+ν+·a-ν-
+- where ν+ and ν- are the stoichiometric coefficients from the dissociation of the sparingly soluble compound
+- e.g. for Ca3(PO4)2 is KS = a ·a
 
 
 - Ca2 +
@@ -915,8 +927,8 @@ CORRECT: A) In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 
 - Expressing the solubility cs of a sparingly soluble compound
 
-- KS = a++ a-- = c++ c--  = (+cs)+  (-cs)-   = ++  --  cs  
-- where  = + + -
+- KS = a+ν+· a-ν- = c+ν+· c-ν-· γ±ν = (ν+·cs)ν+ · (ν-·cs)ν- · γ±ν = ν+ν+ · ν-ν- · csν · γ±ν
+- where ν = ν+ + ν-
 - solubility
 
 
@@ -926,10 +938,10 @@ CORRECT: A) In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 - Increase in solubility – addition of an indifferent
 - electrolyte
 
-- K´S(AgCl) = cAg+cCl-= 10-10 (mol/dm3)2
-- Cs =  10-10 = 10-5 mol/dm3
+- K´S(AgCl) = cAg+·cCl-= 10-10 (mol/dm3)2
+- Cs = √ 10-10 = 10-5 mol/dm3
 - Addition of 10-2 mol/dm3 solution of KCl
-- K´S(AgCl) = cAg+cCl-= cAg+ 10-2 = 10-10
+- K´S(AgCl) = cAg+·cCl-= cAg+· 10-2 = 10-10
 - cAg+= cs = 10-8 mol/dm3
 
 ---
@@ -942,11 +954,9 @@ CORRECT: A) In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 - Four groups, four standard problems in equilibrium electrochemistry. Each writes its working on the board, not just the number — the final oral exam asks specifically about the working.
 
 
-
 - S1 — Designing a buffer
 
 - Design a phosphate buffer at pH 7.40 from KH₂PO₄ and K₂HPO₄ (pKa₂ = 7.20), total concentration 0.10 M. What are the concentrations of the two components? Where would this buffer have its maximum capacity?
-
 
 
 - S2 — Hydrolysis of four salts
@@ -956,11 +966,9 @@ CORRECT: A) In the buffer by ≈ 0.09; in water from 7.0 to ≈ 2.0
 - Set up the groups beforehand. Each group writes its working on the board, not just the result — the final oral exam asks specifically about the working.
 
 
-
 - S3 — The solubility product
 
 - Ks(AgCl) = 1.8·10⁻¹⁰. Calculate the solubility in pure water and in 0.10 M NaCl. Then, qualitatively: what will 0.10 M KNO₃ do, and why?
-
 
 
 - S4 — Ka from conductivity (Ostwald)
@@ -995,11 +1003,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Rank by conductivity (lowest first): distilled water, tap water, 0.1 M CH₃COOH, 0.1 M NaCl.
 
 
-
 - A
 
 - distilled water < tap water < CH₃COOH < NaCl
-
 
 
 - B
@@ -1007,11 +1013,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - distilled water < CH₃COOH < tap water < NaCl
 
 
-
 - C
 
 - CH₃COOH < distilled water < tap water < NaCl
-
 
 
 - D
@@ -1041,12 +1045,10 @@ The next slide explains every option (colors match the voting cards).
 - Rank by conductivity (lowest first): distilled water, tap water, 0.1 M CH₃COOH, 0.1 M NaCl.
 
 
-
 - A
 
 - distilled water < tap water < CH₃COOH < NaCl
 - CORRECT. κ rises in the order 5.5·10⁻⁶ (distilled water) < 5·10⁻⁴ (tap) < 5.2·10⁻⁴ (CH₃COOH) < 1.07·10⁻² S/cm (NaCl).
-
 
 
 - B
@@ -1055,12 +1057,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Almost, but it swaps two nearly identical values: tap ≈ 5·10⁻⁴, CH₃COOH ≈ 5.2·10⁻⁴ S/cm. The point is that they are practically indistinguishable.
 
 
-
 - C
 
 - CH₃COOH < distilled water < tap water < NaCl
 - WRONG. A weak electrolyte conducts far better than distilled water. Even at 1.3 % dissociation, the κ of acetic acid is about a hundred times that of water autoprotolysis.
-
 
 
 - D
@@ -1103,17 +1103,14 @@ CORRECT: A) distilled water < tap water < CH₃COOH < NaCl
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - In one sentence: how do the “true” and “apparent” dissociation constants differ?
 
 
-
 - 2
 
 - Write down what buffer you'd choose for pH 9.0 and why (just the pKa is enough, you don't need to know the substance).
-
 
 
 - 3

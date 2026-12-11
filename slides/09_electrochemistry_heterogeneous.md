@@ -28,11 +28,9 @@ Karel Berka
 - We dilute a Cu²⁺ solution from 1.0 M to 0.010 M. By how much does the potential of the copper electrode change (25 °C)?
 
 
-
 - A
 
 - −59 mV
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - −30 mV
 
 
-
 - C
 
 - −118 mV
-
 
 
 - D
@@ -79,19 +75,16 @@ The next slide explains every option (colors match the voting cards).
 - We dilute a Cu²⁺ solution from 1.0 M to 0.010 M. By how much does the potential of the copper electrode change (25 °C)?
 
 
-
 - A
 
 - −59 mV
 - CORRECT. ΔE = (0.0592/2)·log(0.010) = 0.0296·(−2) = −0.0592 V.
 
 
-
 - B
 
 - −30 mV
 - WRONG. Forgot that log(0.010) = −2. Got 0.0296·(−1) instead.
-
 
 
 - C
@@ -113,7 +106,6 @@ CORRECT: A) −59 mV
 - 2/2
 
 - We dilute a Cu²⁺ solution from 1.0 M to 0.010 M. By how much does the potential of the copper electrode change (25 °C)?
-
 
 
 - D
@@ -173,7 +165,7 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 ---
 
-- Electrochemical potential  =  + zF
+- Electrochemical potential μ = μ + zFφ
 
 - ~
 
@@ -195,23 +187,32 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - right electrode = reduction
 
 - Cell diagram
-- ZnZnSO4CuSO4Cu
+- Zn|ZnSO4|CuSO4|Cu
 
 ---
 
-![](img/09_electrochemistry_heterogeneous/s11_cell_potential_profile.png)
+<div class="cols">
+<div>
 
 - Equilibrium cell voltage E
 
-- Equilibrium cell voltage ΔE  E = Eright – Eleft at equilibrium, which is the condition I = 0 A
+- Equilibrium cell voltage ΔE ≡ E = Eright – Eleft at equilibrium, which is the condition I = 0 A
 - the cell performs electrical work in the external circuit Wel = UIt = zFE
 - thanks to the chemical work corresponding to the progress of the cell reaction Wchem = - ΔG
 - thus - ΔG = zFE
-- - ΔG > 0 the cell performs work = galvanic cell and E > 0
-- - ΔG < 0 the cell consumes work = electrolyzer and E < 0
+  - ΔG > 0 the cell performs work = galvanic cell and E > 0
+  - ΔG < 0 the cell consumes work = electrolyzer and E < 0
 - because ΔG = ΔH –TΔS
-- Entropy ΔS = -( ΔG/ T)p = zF (E/T)p
-- Enthalpy ΔH = ΔG + TΔS = -zFE + zFT (E/T)p
+- Entropy ΔS = -(∂ ΔG/ ∂T)p = zF (∂E/∂T)p
+- Enthalpy ΔH = ΔG + TΔS = -zFE + zFT (∂E/∂T)p
+
+</div>
+<div>
+
+![](img/09_electrochemistry_heterogeneous/s11_cell_potential_profile.png)
+
+</div>
+</div>
 
 
 ---
@@ -256,15 +257,15 @@ Leave this slide projected longer and ask students where they've seen each relat
 
 - E(Mez+/Me) = Eo(Mez+/Me) + (RT/zF).ln aMez+
 
-- Generalized by Peters(on)  the Nernst–Peters equation
+- Generalized by Peters(on) → the Nernst–Peters equation
 
 - E(ox/red) = Eo(ox/red) + (RT/zF).ln aox/ared
 
 
 - The equation can be derived from the reaction isotherm for the reaction $a\mathrm{A} + b\mathrm{B} \rightleftharpoons c\mathrm{C} + d\mathrm{D}$
-- ΔG = ΔGo + RTln(aCcaDd)/(aAaaBb)] and at the same time ΔG = - zFE
-- E = Eo – RT/(zF)ln(aCcaDd)/(aAaaBb)]
-- IUPAC  electrode reaction written in the direction of reduction
+- ΔG = ΔGo + RT·ln[(aCc·aDd)/(aAa·aBb)] and at the same time ΔG = - zFE
+- E = Eo – RT/(zF)·ln[(aCc·aDd)/(aAa·aBb)]
+- IUPAC ⇒ electrode reaction written in the direction of reduction
 - $\mathrm{Cu^{2+}} + 2e^- \rightleftharpoons \mathrm{Cu}$ E = Eo - RT/(2F)ln(aCu/aCu2+)
 
 ---
@@ -273,15 +274,15 @@ Leave this slide projected longer and ask students where they've seen each relat
 
 - E(Mez+/Me) = Eo(Mez+/Me) + (RT/zF).ln aMez+
 
-- Generalized by Peters(on)  the Nernst–Peters equation
+- Generalized by Peters(on) → the Nernst–Peters equation
 
 - E(ox/red) = Eo(ox/red) + (RT/zF).ln aox/ared
 
 
 - The equation can be derived from the reaction isotherm for the reaction $a\mathrm{A} + b\mathrm{B} \rightleftharpoons c\mathrm{C} + d\mathrm{D}$
-- ΔG = ΔGo + RTln(aCcaDd)/(aAaaBb)] and at the same time ΔG = - zFE
-- E = Eo – RT/(zF)ln(aCcaDd)/(aAaaBb)]
-- IUPAC  electrode reaction written in the direction of reduction
+- ΔG = ΔGo + RT·ln[(aCc·aDd)/(aAa·aBb)] and at the same time ΔG = - zFE
+- E = Eo – RT/(zF)·ln[(aCc·aDd)/(aAa·aBb)]
+- IUPAC ⇒ electrode reaction written in the direction of reduction
 - $\mathrm{Cu^{2+}} + 2e^- \rightleftharpoons \mathrm{Cu}$ E = Eo - RT/(2F)ln(aCu/aCu2+)
 
 - Reversible electrodes
@@ -306,11 +307,9 @@ Leave this slide projected longer and ask students where they've seen each relat
 - The Daniell cell Zn|Zn²⁺||Cu²⁺|Cu. E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V. Which electrode is the anode, and what is E°(cell)?
 
 
-
 - A
 
 - Zn is the anode, E° = 1.10 V
-
 
 
 - B
@@ -318,11 +317,9 @@ Leave this slide projected longer and ask students where they've seen each relat
 - Cu is the anode, E° = 1.10 V
 
 
-
 - C
 
 - Zn is the anode, E° = −0.42 V
-
 
 
 - D
@@ -357,19 +354,16 @@ The next slide explains every option (colors match the voting cards).
 - The Daniell cell Zn|Zn²⁺||Cu²⁺|Cu. E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V. Which electrode is the anode, and what is E°(cell)?
 
 
-
 - A
 
 - Zn is the anode, E° = 1.10 V
 - CORRECT. Anode = oxidation = the more negative standard potential. E° = E(cathode) − E(anode) = 0.34 − (−0.76) = 1.10 V.
 
 
-
 - B
 
 - Cu is the anode, E° = 1.10 V
 - WRONG. Swaps the anode and the cathode. Memory aid: in a galvanic cell the anode is the negative terminal (electrons leave it into the circuit).
-
 
 
 - C
@@ -393,7 +387,6 @@ CORRECT: A) Zn is the anode, E° = 1.10 V
 - The Daniell cell Zn|Zn²⁺||Cu²⁺|Cu. E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V. Which electrode is the anode, and what is E°(cell)?
 
 
-
 - D
 
 - Zn is the anode, E° = 0.42 V
@@ -408,6 +401,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 -->
 
 ---
+
+<div class="cols">
+<div>
 
 - Reversible electrodes – electrodes of the first kind
 
@@ -425,10 +421,18 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - electrode for pH)
 - aH2 = pH2
 
+</div>
+<div>
 
 ![](img/09_electrochemistry_heterogeneous/s18_hydrogen_electrode.png)
 
+</div>
+</div>
+
 ---
+
+<div class="cols">
+<div>
 
 - Reversible electrodes – electrodes of the second kind
 
@@ -453,8 +457,13 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - E(AgCl/Ag) = Eo(AgCl/Ag) - (RT/F).ln aCl-
 
+</div>
+<div>
 
 ![](img/09_electrochemistry_heterogeneous/s19_agcl_electrode.png)
+
+</div>
+</div>
 
 ---
 
@@ -496,11 +505,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - A glass pH electrode at 25 °C. What voltage signal corresponds to a change of one pH unit?
 
 
-
 - A
 
 - 25.7 mV
-
 
 
 - B
@@ -508,11 +515,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - 59.2 mV
 
 
-
 - C
 
 - 96.5 mV
-
 
 
 - D
@@ -547,19 +552,16 @@ The next slide explains every option (colors match the voting cards).
 - A glass pH electrode at 25 °C. What voltage signal corresponds to a change of one pH unit?
 
 
-
 - A
 
 - 25.7 mV
 - WRONG. That's RT/F, the slope with a natural logarithm. For the decadic one you need to multiply by 2.303.
 
 
-
 - B
 
 - 59.2 mV
 - CORRECT. 2.303·RT/F = 59.2 mV at 25 °C (and 61.5 mV at 37 °C). That's why pH meters are calibrated at the measurement temperature.
-
 
 
 - C
@@ -581,7 +583,6 @@ CORRECT: B) 59.2 mV
 - 2/2
 
 - A glass pH electrode at 25 °C. What voltage signal corresponds to a change of one pH unit?
-
 
 
 - D
@@ -630,11 +631,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - Four groups. S1 and S2 apply the Nernst equation in two different worlds (lab and neuron), S3 and S4 apply it further. Each group leaves an equation, a number, and one sentence of interpretation on the board.
 
 
-
 - S1 — A cell under non-standard conditions
 
 - Calculate E and ΔrG for Zn|Zn²⁺(0.10 M)||Cu²⁺(0.0010 M)|Cu at 25 °C. Will the cell run as written?
-
 
 
 - S2 — A neuron's membrane potential
@@ -642,11 +641,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - [K⁺]inside = 140 mM, [K⁺]outside = 5 mM, T = 37 °C. Calculate the equilibrium potential for K⁺. The neuron's resting potential is −70 mV. Explain the difference.
 
 
-
 - S3 — Cathodic protection
 
 - A steel pipeline (Fe²⁺/Fe: −0.44 V) needs protection from corrosion. Choose a sacrificial anode from Zn (−0.76), Cu (+0.34), Mg (−2.37) and Sn (−0.14). Justify it, and explain why magnesium isn't always used.
-
 
 
 - S4 — Isoelectric focusing
@@ -683,7 +680,7 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 
 ![](img/09_electrochemistry_heterogeneous/s26_zeta_potential_profile.png)
 
--  = the zeta (electrokinetic) potential – responsible for electrokinetic phenomena (electrophoresis)
+- ζ = the zeta (electrokinetic) potential – responsible for electrokinetic phenomena (electrophoresis)
 
 ---
 
@@ -695,6 +692,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 ---
 
 ## Electrophoresis
+
+<div class="cols">
+<div>
 
 - Linear motion in a viscous medium
   - Acceleration in the electric field = drag of the medium
@@ -709,13 +709,22 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
     - ε0 is the permittivity of vacuum
     - η is the viscosity of the medium
 
+</div>
+<div>
+
 ![](img/09_electrochemistry_heterogeneous/s28_gel_electrophoresis_setup.png)
 
 ![](img/09_electrochemistry_heterogeneous/s28_electrophoresis_steps.png)
 
+</div>
+</div>
+
 ---
 
 ## Isoelectric focusing
+
+<div class="cols">
+<div>
 
 - Variable pH
   - substances focus to the point where they are electrically neutral
@@ -724,7 +733,13 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 
 $$\mathrm{p}I = \frac{\mathrm{p}K_1 + \mathrm{p}K_2}{2}$$
 
+</div>
+<div>
+
 ![](img/09_electrochemistry_heterogeneous/s29_isoelectric_focusing.png)
+
+</div>
+</div>
 
 ---
 
@@ -736,11 +751,9 @@ $$\mathrm{p}I = \frac{\mathrm{p}K_1 + \mathrm{p}K_2}{2}$$
 - SDS-PAGE separates proteins by molecular weight. Why, when electrophoresis is driven by charge?
 
 
-
 - A
 
 - SDS neutralizes the protein's charge, so charge plays no role
-
 
 
 - B
@@ -748,11 +761,9 @@ $$\mathrm{p}I = \frac{\mathrm{p}K_1 + \mathrm{p}K_2}{2}$$
 - SDS binds to the protein in proportion to its mass, so the charge-to-mass ratio is the same for every protein
 
 
-
 - C
 
 - The gel separates proteins mechanically; the electric field just supplies the energy
-
 
 
 - D
@@ -787,19 +798,16 @@ The next slide explains every option (colors match the voting cards).
 - SDS-PAGE separates proteins by molecular weight. Why, when electrophoresis is driven by charge?
 
 
-
 - A
 
 - SDS neutralizes the protein's charge, so charge plays no role
 - WRONG. SDS doesn't neutralize the charge — quite the opposite, it adds a strongly negative one. If it neutralized it, the protein wouldn't move at all.
 
 
-
 - B
 
 - SDS binds to the protein in proportion to its mass, so the charge-to-mass ratio is the same for every protein
 - CORRECT. SDS binds at roughly 1.4 g per 1 g of protein, so the driving force per unit mass is constant. The remaining difference in speed then comes only from the gel's sieving effect.
-
 
 
 - C
@@ -821,7 +829,6 @@ CORRECT: B) SDS binds to the protein in proportion to its mass, so the charge-to
 - 2/2
 
 - SDS-PAGE separates proteins by molecular weight. Why, when electrophoresis is driven by charge?
-
 
 
 - D
@@ -861,11 +868,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - A zinc and a copper strip in a lemon. Thermodynamics promises 1.10 V. What do you read on a voltmeter, and what under a load (an LED)?
 
 
-
 - A
 
 - 1.10 V both open-circuit and under load
-
 
 
 - B
@@ -873,11 +878,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - ≈ 0.9 V open-circuit, but it drops to tenths of a volt under load
 
 
-
 - C
 
 - 1.10 V open-circuit, 1.10 V under load, just a small current
-
 
 
 - D
@@ -907,12 +910,10 @@ The next slide explains every option (colors match the voting cards).
 - A zinc and a copper strip in a lemon. Thermodynamics promises 1.10 V. What do you read on a voltmeter, and what under a load (an LED)?
 
 
-
 - A
 
 - 1.10 V both open-circuit and under load
 - WRONG. Thermodynamics gives only a ceiling (1.10 V in the standard state). A real cell does not reach it even at open circuit, and under load it falls further.
-
 
 
 - B
@@ -921,12 +922,10 @@ The next slide explains every option (colors match the voting cards).
 - CORRECT. Open circuit ≈ 0.85–0.95 V (activities ≠ 1, hydrogen evolution also runs on Zn); under load only a few tenths of a volt (ohmic drop and overpotential).
 
 
-
 - C
 
 - 1.10 V open-circuit, 1.10 V under load, just a small current
 - WRONG. The voltage under load never equals the open-circuit voltage: current flows through the lemon's internal resistance (hundreds of Ω) and voltage is lost across it.
-
 
 
 - D
@@ -956,17 +955,14 @@ CORRECT: B) ≈ 0.9 V open-circuit, but it drops to tenths of a volt under load
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - Write, in one equation, how ΔrG, K and E are related.
 
 
-
 - 2
 
 - How many mV correspond to a tenfold change in activity for z = 1 and for z = 3?
-
 
 
 - 3

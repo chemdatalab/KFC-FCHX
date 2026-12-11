@@ -28,11 +28,9 @@ Karel Berka
 - We mix reactants and products into a reactor so that the reaction quotient Q is smaller than K. What happens?
 
 
-
 - A
 
 - The reaction runs forward, forming products
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - The reaction runs in reverse, forming reactants
 
 
-
 - C
 
 - The system is at equilibrium, nothing happens
-
 
 
 - D
@@ -79,19 +75,16 @@ The next slide explains every option (colors match the voting cards).
 - We mix reactants and products into a reactor so that the reaction quotient Q is smaller than K. What happens?
 
 
-
 - A
 
 - The reaction runs forward, forming products
 - CORRECT. ΔrG = RT ln(Q/K) < 0, so the direction is forward, until Q rises to K.
 
 
-
 - B
 
 - The reaction runs in reverse, forming reactants
 - WRONG. Wrong direction. Mnemonic: Q is “where I am”, K is “where I'm headed”; a small Q means a shortage of products.
-
 
 
 - C
@@ -115,7 +108,6 @@ CORRECT: A) The reaction runs forward, forming products
 - We mix reactants and products into a reactor so that the reaction quotient Q is smaller than K. What happens?
 
 
-
 - D
 
 - Can't be said without knowing ΔrH
@@ -133,6 +125,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 ## Review of solutions
 
+<div class="cols">
+<div>
+
 - Raoult's law – $p_i = p_i^\star x_i$
   - Distillation curves
   - Deviations – azeotropes
@@ -145,7 +140,13 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 - 3
 
+</div>
+<div>
+
 ![](img/07_chemical_equilibrium/s07_separatory_funnel.png)
+
+</div>
+</div>
 
 ---
 
@@ -163,7 +164,6 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - A
 
 - B
-
 
 
 ---
@@ -268,19 +268,28 @@ Continuation of the answer explanations — see the speaker notes on the previou
 
 ## dG vs dG° vs dG°′
 
+<div class="cols">
+<div>
+
 - dG – the actual Gibbs energy
 - dG° – standard Gibbs energy
   - aall=1, i.e. aH3O+ = 1 ◄► pH = 0
 - dG°′ – biochemical standard (pH = 7)
     - dG°′ = dG° + 7νRT ln10, where ν is the number of H3O+ in the reactants
 
+</div>
+<div>
+
 ![](img/07_chemical_equilibrium/s17_gibbs_endergonic.png)
 
 ![](img/07_chemical_equilibrium/s17_gibbs_exergonic.png)
 
+</div>
+</div>
+
 ---
 
-## HF + HF  (HF)2
+## HF + HF → (HF)2
 
 - Energetically, the dimer (H⋯F) is more favorable
 - Entropically, separate molecules are more favorable
@@ -351,11 +360,9 @@ We should note that hydrophobicity (exclusion of the solute from solvent) act in
 - A reaction has ΔrG° = +15 kJ mol⁻¹ at 298 K. What follows from this?
 
 
-
 - A
 
 - The reaction can't occur, it's non-spontaneous
-
 
 
 - B
@@ -363,11 +370,9 @@ We should note that hydrophobicity (exclusion of the solute from solvent) act in
 - K < 1, but the reaction proceeds if Q < K
 
 
-
 - C
 
 - The reaction proceeds, just slowly
-
 
 
 - D
@@ -402,19 +407,16 @@ The next slide explains every option (colors match the voting cards).
 - A reaction has ΔrG° = +15 kJ mol⁻¹ at 298 K. What follows from this?
 
 
-
 - A
 
 - The reaction can't occur, it's non-spontaneous
 - WRONG. The most widespread misconception in the whole course. ΔrG° applies to the standard state (all activities = 1), which is one specific point, not the general situation.
 
 
-
 - B
 
 - K < 1, but the reaction proceeds if Q < K
 - CORRECT. K = e^(−15000/2478) = 2.4·10⁻³. Starting from pure reactants, Q = 0 < K, so the reaction runs forward — it just stops early.
-
 
 
 - C
@@ -436,7 +438,6 @@ CORRECT: B) K < 1, but the reaction proceeds if Q < K
 - 2/2
 
 - A reaction has ΔrG° = +15 kJ mol⁻¹ at 298 K. What follows from this?
-
 
 
 - D
@@ -498,7 +499,6 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - entropy
 
 
-
 - Pavel Banáš
 
 - Extreme cases:
@@ -532,11 +532,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - We heat an exothermic reaction from 300 to 500 K. How do the equilibrium constant and the rate change?
 
 
-
 - A
 
 - K increases, rate increases
-
 
 
 - B
@@ -544,11 +542,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - K decreases, rate increases
 
 
-
 - C
 
 - K decreases, rate decreases
-
 
 
 - D
@@ -583,19 +579,16 @@ The next slide explains every option (colors match the voting cards).
 - We heat an exothermic reaction from 300 to 500 K. How do the equilibrium constant and the rate change?
 
 
-
 - A
 
 - K increases, rate increases
 - WRONG. Confuses “faster” with “more”. Rate and yield are two different things.
 
 
-
 - B
 
 - K decreases, rate increases
 - CORRECT. van't Hoff: d ln K/dT = ΔrH°/RT² < 0 for an exothermic reaction. Arrhenius: k always increases with T.
-
 
 
 - C
@@ -617,7 +610,6 @@ CORRECT: B) K decreases, rate increases
 - 2/2
 
 - We heat an exothermic reaction from 300 to 500 K. How do the equilibrium constant and the rate change?
-
 
 
 - D
@@ -644,7 +636,6 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - aA + bB
 
 - cC + dD
-
 
 
 - H2(g) + I2(g)
@@ -676,11 +667,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - An equilibrium mixture N₂ + 3 H₂ ⇌ 2 NH₃ is compressed to double the pressure. What happens?
 
 
-
 - A
 
 - K increases and the equilibrium shifts toward NH₃
-
 
 
 - B
@@ -688,11 +677,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - K doesn't change, but the equilibrium shifts toward NH₃
 
 
-
 - C
 
 - K doesn't change and neither does the composition — pressure has no effect on the equilibrium
-
 
 
 - D
@@ -727,19 +714,16 @@ The next slide explains every option (colors match the voting cards).
 - An equilibrium mixture N₂ + 3 H₂ ⇌ 2 NH₃ is compressed to double the pressure. What happens?
 
 
-
 - A
 
 - K increases and the equilibrium shifts toward NH₃
 - WRONG. Confuses a shift in equilibrium with a change in K. K is a function of temperature alone; pressure doesn't enter it, because it's defined from activities referred to the standard state.
 
 
-
 - B
 
 - K doesn't change, but the equilibrium shifts toward NH₃
 - CORRECT. K stays the same, but Kx = K·(p/p°)^(−Δν) changes, and since Δν(g) = 2 − 4 = −2, pressure pushes toward the side with fewer gas molecules — i.e., toward ammonia.
-
 
 
 - C
@@ -761,7 +745,6 @@ CORRECT: B) K doesn't change, but the equilibrium shifts toward NH₃
 - 2/2
 
 - An equilibrium mixture N₂ + 3 H₂ ⇌ 2 NH₃ is compressed to double the pressure. What happens?
-
 
 
 - D
@@ -789,11 +772,9 @@ Continuation of the answer explanations — see the speaker notes on the previou
 - Four groups. S1 and S4 are two ends of the same axis: thermodynamically favorable but kinetically dead, versus the reverse. Have them present back to back. (1/2)
 
 
-
 - S1 — Haber–Bosch from scratch
 
 - N₂ + 3 H₂ ⇌ 2 NH₃: ΔrH° = −92.2 kJ mol⁻¹, ΔrS° = −198.7 J K⁻¹ mol⁻¹. Calculate ΔrG°(298) and K(298), then K(700) via van't Hoff. Why is the process still run at 700 K and 200 bar?
-
 
 
 - S2 — A van't Hoff plot from data
@@ -830,11 +811,9 @@ Organization: 4 groups of 3–5 students, each gets a card with its own task. Ci
 - Four groups. S1 and S4 are two ends of the same axis: thermodynamically favorable but kinetically dead, versus the reverse. Have them present back to back. (2/2)
 
 
-
 - S3 — Ionic strength and the salt effect
 
 - Calculate I for 150 mM KCl, 50 mM MgCl₂, and 25 mM AlCl₃. Then find γ± from the Debye–Hückel limiting law, log γ± = −0.509 |z₊z₋| √I. What does this imply for the solubility of AgCl in a KNO₃ solution?
-
 
 
 - S4 — Diamonds
@@ -852,8 +831,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 ## Non-equilibrium thermodynamics
 
 
-- 24
-
 ---
 
 ## Non-equilibrium thermodynamics
@@ -864,7 +841,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 
 - 11.01.2025
 
-- 25
 
 ---
 
@@ -878,7 +854,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 
 - 11.01.2025
 
-- 26
 
 ---
 
@@ -886,7 +861,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 
 - 11.01.2025
 
-- 27
 
 ---
 
@@ -902,7 +876,6 @@ Continuation of the group tasks — the full solutions and organizational notes 
 
 - 11.01.2025
 
-- 28
 
 ---
 
@@ -944,6 +917,9 @@ $$d\mu = RT\,d\ln f$$
 
 ## Debye–Hückel theory
 
+<div class="cols">
+<div>
+
 - Non-ideal behavior of ionic (electrolyte) solutions
   - Interaction of anions and cations
   - Anions are more often found near cations, and vice versa
@@ -953,7 +929,14 @@ $$d\mu = RT\,d\ln f$$
   - Lowered by shielding
 
 <!-- Source: Wikimedia Commons (CC/PD) -->
+
+</div>
+<div>
+
 ![](img/07_chemical_equilibrium/s47_img18.png)
+
+</div>
+</div>
 
 ---
 
@@ -1043,11 +1026,9 @@ $$\log(\gamma_i) = -\frac{A z_i^2 \sqrt{I}}{1 + B a \sqrt{I}}$$
 - A sealed tube holds the equilibrium 2 NO₂(brown) ⇌ N₂O₄(colorless). How does the color change in hot water and in ice water?
 
 
-
 - A
 
 - Hot darker (brown), ice water lighter
-
 
 
 - B
@@ -1055,11 +1036,9 @@ $$\log(\gamma_i) = -\frac{A z_i^2 \sqrt{I}}{1 + B a \sqrt{I}}$$
 - Hot lighter, ice water darker
 
 
-
 - C
 
 - The color doesn't change, it's a physical change
-
 
 
 - D
@@ -1089,12 +1068,10 @@ The next slide explains every option (colors match the voting cards).
 - A sealed tube holds the equilibrium 2 NO₂(brown) ⇌ N₂O₄(colorless). How does the color change in hot water and in ice water?
 
 
-
 - A
 
 - Hot darker (brown), ice water lighter
 - CORRECT. Dimerization is exothermic, so heating shifts the equilibrium toward NO₂ (brown) and cooling toward N₂O₄ (colorless).
-
 
 
 - B
@@ -1103,12 +1080,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Wrong direction of the shift. Ice water favors the exothermic dimerization, so the ampule gets lighter, not darker.
 
 
-
 - C
 
 - The color doesn't change, it's a physical change
 - WRONG. The color change is exactly the evidence of a chemical change: the NO₂ : N₂O₄ ratio, i.e. the composition of the equilibrium, changes, not just the temperature.
-
 
 
 - D
@@ -1130,6 +1105,9 @@ CORRECT: A) Hot darker (brown), ice water lighter
 
 ## Summary
 
+<div class="cols">
+<div>
+
   - Chemical equilibrium
     - The Guldberg–Waage law
     - The van't Hoff reaction isotherm
@@ -1143,7 +1121,13 @@ CORRECT: A) Hot darker (brown), ice water lighter
 
 - 41
 
+</div>
+<div>
+
 ![](img/07_chemical_equilibrium/s58_reaction_coordinate.png)
+
+</div>
+</div>
 
 ---
 
@@ -1161,17 +1145,14 @@ CORRECT: A) Hot darker (brown), ice water lighter
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - In one sentence: why aren't ΔrG° = −RT ln K and ΔrG = ΔrG° + RT ln Q the same thing?
 
 
-
 - 2
 
 - Give one example where thermodynamics and kinetics pull in opposite directions.
-
 
 
 - 3

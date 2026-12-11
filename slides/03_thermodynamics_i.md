@@ -28,11 +28,9 @@ Karel Berka
 - A reaction in a bomb calorimeter (constant volume) releases 100 kJ. Which quantity did we just measure?
 
 
-
 - A
 
 - ΔH
-
 
 
 - B
@@ -40,11 +38,9 @@ Karel Berka
 - ΔU
 
 
-
 - C
 
 - ΔG
-
 
 
 - D
@@ -75,19 +71,16 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - A reaction in a bomb calorimeter (constant volume) releases 100 kJ. Which quantity did we measure?
 
 
-
 - A
 
 - ΔH
 - WRONG. The most common mix-up. ΔH = Qp holds at constant pressure; the bomb holds volume constant.
 
 
-
 - B
 
 - ΔU
 - CORRECT. At V = const, W(vol) = 0, so ΔU = QV. Getting ΔH needs a correction of Δn(g)RT.
-
 
 
 - C
@@ -138,6 +131,9 @@ CORRECT: B) ΔU
 
 ## Arnold Sommerfeld's motto
 
+<div class="cols">
+<div>
+
 - Thermodynamics is a funny subject.
 - The first time you go through it, you don't understand it at all.
 - The second time you go through it, you think you understand it, except for one or two small points.
@@ -146,11 +142,21 @@ CORRECT: B) ΔU
 - 8
 
 <!-- Source: PD -->
+
+</div>
+<div>
+
 ![](img/03_thermodynamics_i/s08_img06.webp)
+
+</div>
+</div>
 
 ---
 
 ## What thermodynamics can and can't explain
+
+<div class="cols">
+<div>
 
 - What it explains
 - the energetics of chemical reactions
@@ -163,7 +169,13 @@ CORRECT: B) ΔU
 
 - 9
 
+</div>
+<div>
+
 ![](img/03_thermodynamics_i/s09_thermo_vs_kinetics.png)
+
+</div>
+</div>
 
 ---
 
@@ -184,7 +196,7 @@ CORRECT: B) ΔU
 ## Laws of thermodynamics
 
 - 0th law of TD (temperature)
-- Associativity of temperature – T1 = T2  T2 = T3 => T1 = T3
+- Associativity of temperature – T1 = T2 ⇔ T2 = T3 => T1 = T3
 - 1st law of TD (conservation of energy)
 - The decrease in the internal energy of a closed system equals the amount of energy released to the surroundings as heat and/or as work done by the system on its surroundings
 - ΔU = q + w
@@ -193,7 +205,6 @@ CORRECT: B) ΔU
 - 3rd law of TD (absolute zero, 0 K)
 - it is impossible to reach absolute zero by any finite number of processes
 
-- 11
 
 ---
 
@@ -207,7 +218,7 @@ CORRECT: B) ΔU
 
 - The 0th law of thermodynamics
 - Associativity of temperature
-- if T1 = T2  T2 = T3 => T1 = T3
+- if T1 = T2 ⇔ T2 = T3 => T1 = T3
 - A statistical quantity depending on ensembles of particles
   - E.g., the Sun
     - interior — fusion ~ 15×106 K
@@ -297,19 +308,26 @@ CORRECT: B) ΔU
 - W, Q > 0 – the system received work or heat
 - W, Q < 0 – the system did work, released heat
 
-- 18
 
 ---
 
 ## Internal energy
 
+<div class="cols">
+<div>
+
 - Internal energy of the system U (a state function)
 - U = ΣEk + Ep
 - for the particles contained in the system, not for the motion of the system as a whole
 
+</div>
+<div>
+
 ![](img/03_thermodynamics_i/s19_internal_energy_components.png)
 
-- 19
+</div>
+</div>
+
 
 ---
 
@@ -407,7 +425,6 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 
 - Heat engine
 
-- 23
 
 ---
 
@@ -419,11 +436,9 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 - An ideal gas expands from 1 dm³ to 10 dm³ into a vacuum (pex = 0), thermally isolated. What holds?
 
 
-
 - A
 
 - W < 0, the system does work
-
 
 
 - B
@@ -431,11 +446,9 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 - W = 0, because pex = 0
 
 
-
 - C
 
 - W = −nRT ln(10/1)
-
 
 
 - D
@@ -468,12 +481,10 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - An ideal gas expands from 1 dm³ to 10 dm³ into a vacuum (pex = 0), thermally isolated. What holds?
 
 
-
 - A
 
 - W < 0, the system does work
 - WRONG. “It expands, so it does work.” But work is done against something. Against a vacuum, there's nothing to push against.
-
 
 
 - B
@@ -482,12 +493,10 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - CORRECT. W = −∫pex dV = 0. At the same time Q = 0, so ΔU = 0, and for an ideal gas ΔT = 0 too.
 
 
-
 - C
 
 - W = −nRT ln(10)
 - WRONG. Reached for the formula for a reversible isothermal expansion. That only holds for a path where pex = the system's own pressure.
-
 
 
 - D
@@ -520,7 +529,6 @@ CORRECT: B) W = 0, because pex = 0
 - dH = dQ
 - Heat is, at constant pressure, introduced as a state function via enthalpy
 
-- 26
 
 ---
 
@@ -558,15 +566,17 @@ standard states
 
 - Heat effects in chemical reactions and processes
 - Laplace
-- ΔHr = - ΔHr
+- ΔHr→ = - ΔHr←
 - Hess
 - ΔrH = ΣΔrHsteps
 
-- 29
 
 ---
 
 ## Heat of formation and combustion
+
+<div class="cols">
+<div>
 
 - of formation
 - ΔHsl (ΔHf)
@@ -574,9 +584,14 @@ standard states
 - ΔHsp (ΔHc)
 - ΔrH = ΔHsl,prod - ΔHsl,reac = - ΔHsp,prod - (- ΔHsp,reac)
 
+</div>
+<div>
+
 ![](img/03_thermodynamics_i/s30_hess_law_cycle.png)
 
-- 30
+</div>
+</div>
+
 
 ---
 
@@ -600,11 +615,9 @@ standard states
 - You know the combustion enthalpies ΔcH(C, graphite) and ΔcH(CO). How do you get ΔrH for C + ½ O₂ → CO from them?
 
 
-
 - A
 
 - ΔcH(C) + ΔcH(CO)
-
 
 
 - B
@@ -612,11 +625,9 @@ standard states
 - ΔcH(C) − ΔcH(CO)
 
 
-
 - C
 
 - ΔcH(CO) − ΔcH(C)
-
 
 
 - D
@@ -649,12 +660,10 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - You know the combustion enthalpies ΔcH(C, graphite) and ΔcH(CO). How do you get ΔrH for C + ½ O₂ → CO?
 
 
-
 - A
 
 - ΔcH(C) + ΔcH(CO)
 - WRONG. Adds two paths that run in the same direction. One of them has to be reversed (Laplace).
-
 
 
 - B
@@ -663,12 +672,10 @@ Procedure: if 30–70% answer correctly, move into pair discussion. Below 30%, g
 - CORRECT. C → CO₂ minus CO → CO₂ gives C → CO. The cycle closes through CO₂.
 
 
-
 - C
 
 - ΔcH(CO) − ΔcH(C)
 - WRONG. Sign flipped — you'd get ΔrH for CO → C + ½ O₂ instead.
-
 
 
 - D
@@ -698,11 +705,9 @@ CORRECT: B) ΔcH(C) − ΔcH(CO)
 - Four groups, four thermochemistry problems — each draws its own cycle or graph, not just the result.
 
 
-
 - S1 — Hess cycle
 
 - Calculate ΔrH for the combustion of methane. ΔfH: CH₄ −74.6; CO₂ −393.5; H₂O(l) −285.8 kJ mol⁻¹. Draw the cycle.
-
 
 
 - S2 — Kirchhoff's law
@@ -710,11 +715,9 @@ CORRECT: B) ΔcH(C) − ΔcH(CO)
 - N₂ + 3 H₂ → 2 NH₃: ΔrH°(298) = −92.2 kJ mol⁻¹, ΔCp ≈ −45 J K⁻¹ mol⁻¹. What is ΔrH at 700 K? What does that mean for the Haber–Bosch process?
 
 
-
 - S3 — Calibrating a calorimeter
 
 - 1.00 g of benzoic acid (ΔcH = −26.4 kJ g⁻¹) raised the bomb's temperature by 2.10 K. Then 0.50 g of an unknown sample gave ΔT = 1.20 K. What is the ΔcH of the sample?
-
 
 
 - S4 — Adiabatic flame temperature
@@ -835,7 +838,6 @@ $$\Delta_r H^\circ(T_2) = \Delta_r H^\circ(T_1) + \int_{T_1}^{T_2} \Delta c_p\,\
 
 $$\Delta c_p = \sum_{\text{prod}} (c_p)_{\text{prod}} - \sum_{\text{react}} (c_p)_{\text{react}}$$
 
-- 40
 
 ---
 
@@ -844,7 +846,7 @@ $$\Delta c_p = \sum_{\text{prod}} (c_p)_{\text{prod}} - \sum_{\text{react}} (c_p
 - Maximum temperature during combustion
   - Adiabatic = no heat losses
   - The reaction heats the products
-  - X + O2  XOy
+  - X + O2 → XOy
   - Cp = ΔrH / ΔT
   - ΔT = ΔrH / ΣCp, prod
 
@@ -866,7 +868,6 @@ $$\Delta c_p = \sum_{\text{prod}} (c_p)_{\text{prod}} - \sum_{\text{react}} (c_p
 | C4H10 | Air | 1970 |
 | wood | Air | 1980 |
 
-- 41
 
 ---
 
@@ -926,15 +927,24 @@ $$\Delta H = \int_{T_1}^{T_2} C_{p,\mathrm{ex}}\,\mathrm{d}T$$
 
 ## Isothermal titration calorimetry (ITC)
 
+<div class="cols">
+<div>
+
 - Titration of a given aliquot of ligand
 - Measured against a reference cell to cancel ΔT
 - Strength of the ligand–protein binding (K, ΔH, ΔS, ΔG)
 
 - 44
 
+</div>
+<div>
+
 ![](img/03_thermodynamics_i/s44_itc_overview.png)
 
 ![](img/03_thermodynamics_i/s44_itc_instrument_schematic.png)
+
+</div>
+</div>
 
 ---
 
@@ -971,11 +981,9 @@ $$\Delta H = \int_{T_1}^{T_2} C_{p,\mathrm{ex}}\,\mathrm{d}T$$
 - A cold pack contains NH₄NO₃, a hot pack CaCl₂. What are the signs of their dissolution enthalpies?
 
 
-
 - A
 
 - NH₄NO₃ ΔH > 0; CaCl₂ ΔH < 0
-
 
 
 - B
@@ -983,11 +991,9 @@ $$\Delta H = \int_{T_1}^{T_2} C_{p,\mathrm{ex}}\,\mathrm{d}T$$
 - NH₄NO₃ ΔH < 0; CaCl₂ ΔH > 0
 
 
-
 - C
 
 - Both ΔH > 0, the difference is in entropy
-
 
 
 - D
@@ -1017,12 +1023,10 @@ The next slide explains every option (colors match the voting cards).
 - A cold pack contains NH₄NO₃, a hot pack CaCl₂. What are the signs of their dissolution enthalpies?
 
 
-
 - A
 
 - NH₄NO₃ ΔH > 0; CaCl₂ ΔH < 0
 - CORRECT. For NH₄NO₃, breaking the lattice costs more energy than hydration returns (+25.7 kJ mol⁻¹); for CaCl₂ the hydration of Ca²⁺ wins (−81.3 kJ mol⁻¹).
-
 
 
 - B
@@ -1031,12 +1035,10 @@ The next slide explains every option (colors match the voting cards).
 - WRONG. Reversed. The cold pack cools precisely because dissolving draws heat from the surroundings, i.e. ΔH > 0 for NH₄NO₃.
 
 
-
 - C
 
 - Both ΔH > 0, the difference is in entropy
 - WRONG. Entropy decides spontaneity, not the sign of the heat. The hot pack warms up when it dissolves, so ΔH(CaCl₂) must be negative.
-
 
 
 - D
@@ -1061,7 +1063,6 @@ CORRECT: A) NH₄NO₃ ΔH > 0; CaCl₂ ΔH < 0
 - 0th law of TD temperature
 - 1st law of TD conservation of energy, internal energy, enthalpy, thermochemistry
 
-- 49
 
 ---
 
@@ -1073,17 +1074,14 @@ CORRECT: A) NH₄NO₃ ΔH > 0; CaCl₂ ΔH < 0
 - Write it on a card, hand it in on your way out. No name.
 
 
-
 - 1
 
 - In one sentence: why doesn't ΔrH depend on the path, while Q does?
 
 
-
 - 2
 
 - Write down one situation where ΔU is the right quantity to use, and one where it's ΔH.
-
 
 
 - 3

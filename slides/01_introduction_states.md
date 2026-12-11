@@ -53,11 +53,9 @@ Doplnit dle Maruščina emailu
 - Zašroubovaná termoska s horkým čajem je z hlediska termodynamiky soustava:
 
 
-
 - A
 
 - izolovaná
-
 
 
 - B
@@ -65,11 +63,9 @@ Doplnit dle Maruščina emailu
 - uzavřená
 
 
-
 - C
 
 - otevřená
-
 
 
 - D
@@ -152,7 +148,7 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
   - práce (W) – na základě silového působení mezi systémem a okolím
 - znaménková konvence:
   - + energie dodaná do systému (energie přechází z okolí do systému)
-  - - energie odebraná (převod energie ze systému do okolí)
+    - energie odebraná (převod energie ze systému do okolí)
 - příklady:
   - W > 0 práce dodaná do systému, Q > 0 endotermický děj
   - W < 0 systém koná práci, Q < 0 exotermický děj
@@ -173,7 +169,6 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 - Hranice – oddělují soustavu od okolí
 - Druhy soustav:
 
-- 12
 
 ---
 
@@ -188,7 +183,6 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
   - definovaná chemickým složením a atomovým uspořádáním
   - při změně teploty, tlaku a složení mohou fáze vznikat a zanikat, přeměňovat se jedna ve druhou
 
-- 13
 
 ---
 
@@ -226,7 +220,6 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
     - molární (na jednotku látkového množství)
     - měrné (na jednotku hmotnosti)
 
-- 15
 
 ---
 
@@ -238,11 +231,9 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 - Smícháme 1 l vody o 20 °C a 1 l vody o 60 °C (tepelně izolovaně). Co platí?
 
 
-
 - A
 
 - V = 2 l, T = 80 °C
-
 
 
 - B
@@ -250,11 +241,9 @@ podle typu interakce mezi systemem a okolim = prace objemova, elektricka, povrch
 - V ≈ 2 l, T ≈ 40 °C
 
 
-
 - C
 
 - V = 1 l, T = 40 °C
-
 
 
 - D
@@ -316,7 +305,6 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - Izochorický (V = konst)
 - Adiabatický (dQ = 0)
 
-- 19
 
 ---
 
@@ -328,11 +316,9 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - Který z těchto dějů je (téměř) reverzibilní?
 
 
-
 - A
 
 - Rychlé stlačení plynu pístem
-
 
 
 - B
@@ -340,11 +326,9 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - Expanze plynu do vakua
 
 
-
 - C
 
 - Tání ledu při 0 °C a 101 325 Pa
-
 
 
 - D
@@ -446,9 +430,6 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - tuhá látka
 
 
-
-
-
 - sublimace
 
 - desublimace
@@ -462,11 +443,6 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - kondenzace
 
 
-
-
-
-
-
 - ±DHV
 
 - ±DHT
@@ -478,9 +454,7 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
   - Až na znaménko shodné s teplem, které se uvolní při opačné skupenské přeměně
 
 
-
 - plazma
-
 
 
 - ionizace
@@ -514,7 +488,7 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 ---
 
 - FD je reálně složitější
-- - led může existovat ve více modifikacích – tzv. polymorfie fází
+  - led může existovat ve více modifikacích – tzv. polymorfie fází
 
 - Fázový diagram vody II
 
@@ -539,11 +513,9 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - Na Sněžce (1603 m, tlak ≈ 83 kPa) vaříme vodu. Při jaké teplotě se rozvaří?
 
 
-
 - A
 
 - 88 °C
-
 
 
 - B
@@ -551,11 +523,9 @@ Postup: pokud správně odpoví 30–70 %, jde se do sousedské diskuse. Pod 30 
 - 94 °C
 
 
-
 - C
 
 - 100 °C
-
 
 
 - D
@@ -585,11 +555,9 @@ Postup: nejdřív hlasování bez počítání (30 s), zapište rozložení hlas
 - Fázový diagram vody jako mapa. Každá skupina dostane jednu technologii, nakreslí v p–T diagramu cestu soustavy a vysvětlí ji ze sklonu příslušné křivky. Na tabuli zůstane všechny čtyři cesty v jednom diagramu.
 
 
-
 - S1 — Tlakový hrnec
 
 - Nakreslete cestu vody v hrnci od pokojové teploty k varu při 2 barech. Proč se v něm vaří rychleji, když je teplota varu jen o 20 K vyšší?
-
 
 
 - S2 — Lyofilizace (sušení mrazem)
@@ -597,11 +565,9 @@ Postup: nejdřív hlasování bez počítání (30 s), zapište rozložení hlas
 - Nakreslete cestu, kterou vede káva ze zmrazeného roztoku k prášku. Proč se materiál nesmí dostat nad trojný bod?
 
 
-
 - S3 — Zkapalňování CO₂
 
 - Kritická teplota CO₂ je 304 K. Lze ho zkapalnit stlačením při 40 °C? A při 20 °C? Zakreslete oba pokusy.
-
 
 
 - S4 — Brusle na ledu
@@ -650,17 +616,14 @@ Organizace: 4 skupiny po 3–5 studentech, každá dostane kartičku se svým za
 - Napište na kartičku, odevzdejte při odchodu. Bez podpisu.
 
 
-
 - 1
 
 - Jednou větou: proč je klasifikace soustavy vždy otázkou volby hranice?
 
 
-
 - 2
 
 - Napište jednu veličinu extenzivní a jednu intenzivní, které jste dnes použili.
-
 
 
 - 3
